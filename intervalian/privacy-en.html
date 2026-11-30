@@ -22,7 +22,7 @@
   <div class="lang-switch"><a href="privacy.html">日本語</a></div>
 
   <h1>Intervalian Privacy Policy</h1>
-  <p class="updated">Last updated: July 20, 2026</p>
+  <p class="updated">Last updated: November 27, 2026</p>
 
   <p>H Labs Works ("we", "us", or "our") operates the mobile application "Intervalian" ("the App"). This privacy policy describes how we collect, use, and protect your information.</p>
 
@@ -39,8 +39,9 @@
     <tr><td>Execution history and usage counts</td><td>Showing past runs</td><td>On device only</td></tr>
     <tr><td>App settings (voice, vibration, theme, language, etc.)</td><td>App configuration</td><td>On device only</td></tr>
     <tr><td>Purchase state (whether ads are removed)</td><td>Applying the one-time purchase</td><td>On device only</td></tr>
+    <tr><td>Heart rate settings (birth year, maximum heart rate, identifier and name of the registered heart rate monitor)</td><td>Calculating heart rate zones and showing heart rate during a run (see 2.3)</td><td>On device only</td></tr>
   </table>
-  <p><strong>About backups:</strong> The export/import feature in Settings lets you save or restore the above data to a local file or via your device's share sheet, entirely at your initiative. We never receive this data.</p>
+  <p><strong>About backups:</strong> The export/import feature in Settings lets you save or restore your menus, execution history, and app settings to a local file or via your device's share sheet, entirely at your initiative. Purchase state and heart rate settings are not included in backups. We never receive this data.</p>
 
   <h3>2.2 Information collected by third-party services</h3>
   <p>The App uses the following third-party services, each of which may collect information independently.</p>
@@ -49,13 +50,15 @@
   <ul>
     <li>To display ads, Google may collect the advertising ID (iOS: IDFA / Android: AAID), device information, approximate location, and app usage data.</li>
     <li>On iOS, the advertising ID is used for tracking only if you grant consent via App Tracking Transparency (ATT). If you decline, non-personalized ads are shown.</li>
-    <li>Ads appear only on the menu list / editor screens and after a menu completes. No ads are shown during timer execution.</li>
+    <li>Banner ads appear at the bottom of the menu list, menu editor, routine list, routine editor, and public menu (catalog) list and detail screens, and at the top of the timer run screen. They are shown only to users who have not made the one-time purchase; after the purchase they are not shown. No ads appear on other screens (such as Settings and History) or on the run completion screen.</li>
+    <li>Rewarded video ads play only when you choose to watch one.</li>
+    <li>In regions where consent is required (such as the European Economic Area and the UK), a Google consent form (UMP) is shown. You can change your choice at any time from "Privacy options" in the app's Settings (this entry appears only in regions where a way to change consent is required).</li>
     <li>Details: <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
   </ul>
 
   <h4>GitHub Pages (public menu catalog delivery)</h4>
   <ul>
-    <li>The App's "public menu" feature fetches static files (the menu catalog) that we publish on GitHub Pages (github.io, operated by GitHub, Inc.).</li>
+    <li>The App's "public menu" feature fetches static files (the menu catalog) that we publish on our site, hlabsworks.com. This site is hosted on GitHub Pages (operated by GitHub, Inc.).</li>
     <li>Fetches happen only when you open the catalog screen. The App never sends your account information, on-device data, or any other personal information — only plain HTTPS GET requests, the same as viewing a web page.</li>
     <li>As with any web access, connection information such as your IP address may be logged by GitHub's servers. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>.</li>
   </ul>
@@ -66,8 +69,20 @@
     <li>Purchase management and refunds follow each store's policies.</li>
   </ul>
 
-  <h2>3. Location, Camera, and Microphone</h2>
-  <p>The App does not request location, camera, or microphone permissions.</p>
+  <h3>2.3 Heart rate monitor (Bluetooth)</h3>
+  <ul>
+    <li>The App can connect to a Bluetooth LE heart rate monitor that you choose (such as a chest strap or sports watch that supports the standard heart rate service) and show your heart rate during a timer run. It also uses the heart rate for voice announcements when your heart rate zone changes.</li>
+    <li>Heart rate values are handled in memory only for display and voice announcements. They are not saved, not sent, and not shared with third parties, including advertising providers.</li>
+    <li>Your birth year, maximum heart rate (if you enter one), and the identifier and name of the registered heart rate monitor are stored only on your device. They are not included in backups (export) and are never sent to our servers.</li>
+    <li>How to delete: on the "Heart rate monitor" screen in Settings, "Disconnect and forget" removes the registered monitor. Birth year and maximum heart rate are removed by clearing their input fields. "Delete heart rate settings" removes your birth year, maximum heart rate, and registered monitor from the device all at once.</li>
+  </ul>
+
+  <h2>3. Location, Camera, Microphone, and Bluetooth</h2>
+  <ul>
+    <li>The App does not request camera or microphone permissions.</li>
+    <li>Location: on Android 11 and earlier only, searching for a Bluetooth heart rate monitor requires the location permission (an OS requirement for Bluetooth scanning). The App requests it only when you search for or connect to a heart rate monitor, never at app launch. The App does not obtain or use your location.</li>
+    <li>On Android 12 and later, no location permission is requested; the "Nearby devices" (Bluetooth) permission is used instead. On iOS, the Bluetooth permission is used.</li>
+  </ul>
 
   <h2>4. Crash and Usage Analytics</h2>
   <p>The App does not use any crash-reporting or usage-analytics service (such as Firebase), and does not collect data for those purposes.</p>
@@ -84,12 +99,14 @@
   <ul>
     <li><strong>iOS:</strong> Settings → Privacy &amp; Security → Tracking → turn off "Allow Apps to Request to Track".</li>
     <li><strong>Android:</strong> Settings → Google → Ads → enable "Opt out of Ads Personalization".</li>
+    <li>In regions where consent is required (such as the European Economic Area and the UK), you can change your choice from "Privacy options" in the app's Settings.</li>
     <li>You can also remove ads entirely via the one-time purchase.</li>
   </ul>
 
   <h2>7. Data Retention and Deletion</h2>
   <ul>
-    <li>All data the App stores (menus, history, settings, purchase state) is kept on your device.</li>
+    <li>All data the App stores (menus, history, settings, purchase state, heart rate settings and the registered heart rate monitor) is kept on your device.</li>
+    <li>Heart rate settings can be deleted from the "Heart rate monitor" screen in Settings (see 2.3).</li>
     <li>Uninstalling the App deletes all local data.</li>
     <li>Deletion of data collected by Google AdMob follows Google's privacy policy.</li>
   </ul>

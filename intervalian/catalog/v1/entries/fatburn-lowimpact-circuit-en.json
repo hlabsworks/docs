@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-circuit-m1",
+    "name": "Fat-Burn Low-Impact Circuit",
+    "sets": 3,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 60,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-circuit-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "No jumping, nice and quiet. Sit back and bend the knees",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-circuit-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-circuit-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Forward lunges",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Step forward, return softly. Alternate sides",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-circuit-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-circuit-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers (slow)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Quietly bring each knee toward the chest",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-circuit-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-circuit-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Plank to stand",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Rise quietly from plank, then repeat",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-circuit-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-circuit-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "High marching in place",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "No jumping. Knees high, arms swinging",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-circuit-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-circuit-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Glute bridges",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On your back, lift the hips and lower slowly",
+        "illustrationId": "glute-bridge-supine"
+      }
+    ],
+    "description": "One minute to prepare, then six moves (40 seconds each, 20-second rests) for three rounds with a 1-minute break between rounds, and a 1-minute cooldown. Every move is jump-free and quiet. Stop right away if you feel pain or unwell."
+  }
+}

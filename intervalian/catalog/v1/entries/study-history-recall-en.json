@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-hist-m1",
+    "name": "History & Memorization: Read → Hide → Write",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-hist-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Read the timeline and terms",
+        "durationSeconds": 480,
+        "type": 1,
+        "description": "Link each event to its order and its cause",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Hide it and write it out",
+        "durationSeconds": 420,
+        "type": 1,
+        "description": "From memory, as much as you can, in order",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "Step away and stretch"
+      },
+      {
+        "id": "cat-hist-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Check your answers",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Mark gaps and order mistakes",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Reread only the marked parts",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Attach a story or mnemonic to each",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Close your eyes and breathe"
+      },
+      {
+        "id": "cat-hist-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Write it out again",
+        "durationSeconds": 420,
+        "type": 1,
+        "description": "Everything, from the top. More than last time?",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Final check",
+        "durationSeconds": 120,
+        "type": 1,
+        "description": "Note what still slips for tomorrow",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then read (8 min), write from memory (7), break, check (5), reread (5), break, write again (7), and final check (2). Recalling beats rereading, so spend your effort on the writing passes."
+  }
+}

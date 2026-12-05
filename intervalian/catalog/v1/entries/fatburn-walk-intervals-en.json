@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-walk-m1",
+    "name": "Fat-Burn Walking Intervals",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 180,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-walk-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Easy walk (warm-up)",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Conversation pace; let the heart rate rise a little",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-walk-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Brisk walk",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Breathing harder; aim for fat-burning zone 2",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-walk-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Easy walk",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Slow down and settle your breathing"
+      },
+      {
+        "id": "cat-walk-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Brisk walk",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Breathing harder; aim for fat-burning zone 2",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-walk-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Easy walk",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Slow down and settle your breathing"
+      },
+      {
+        "id": "cat-walk-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Brisk walk",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Breathing harder; aim for fat-burning zone 2",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-walk-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Easy walk",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Slow down and settle your breathing"
+      },
+      {
+        "id": "cat-walk-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Brisk walk",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Breathing harder; aim for fat-burning zone 2",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-walk-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Easy walk",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Slow down and settle your breathing"
+      },
+      {
+        "id": "cat-walk-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Brisk walk",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Breathing harder; aim for fat-burning zone 2",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-walk-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Easy walk",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Slow down and settle your breathing"
+      },
+      {
+        "id": "cat-walk-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Brisk walk",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Breathing harder; aim for fat-burning zone 2",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, a 3-minute easy warm-up, then 3 minutes brisk and 2 minutes easy, repeated, ending on a brisk block, and a 3-minute cooldown. Brisk means you can talk but not sing."
+  }
+}

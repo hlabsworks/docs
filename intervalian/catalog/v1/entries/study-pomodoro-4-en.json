@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-pomo-m1",
+    "name": "Pomodoro ×4",
+    "sets": 4,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 300,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-pomo-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Focus on one task",
+        "durationSeconds": 1500,
+        "type": 1,
+        "description": "One task only. Silence notifications, stay seated",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then four rounds of 25 minutes of focus and 5 minutes of rest (no rest after the last round). When the timer sounds, stop at a clean break, and really leave your seat during each rest."
+  }
+}

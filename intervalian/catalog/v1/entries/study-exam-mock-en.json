@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-exam-m1",
+    "name": "Exam Prep: Past Paper + Review",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-exam-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Sit a past paper under exam conditions",
+        "durationSeconds": 3600,
+        "type": 1,
+        "description": "Clock and pencil only, in exam order",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "Step away and drink some water"
+      },
+      {
+        "id": "cat-exam-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Mark it",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Right or wrong only; tally by topic",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Read the explanations for the misses",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "Why the answer is right and why yours was wrong",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Weak-spot notes",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "Topics you dropped and what to review next",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then past paper (60 min), break (5), marking (5), explanations (15), and weak-spot notes (4). Put away books and your phone during the paper so you practice real pacing."
+  }
+}

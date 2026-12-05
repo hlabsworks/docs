@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-shadow-m1",
+    "name": "Language: Listening & Shadowing",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-shadow-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Listen all the way through",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "No script. Catch the gist",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadow-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Repeat with the script",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Stay one word behind the audio",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadow-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Rest your voice"
+      },
+      {
+        "id": "cat-shadow-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Shadow without the script",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Say what you hear. Keep going",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadow-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Drink some water"
+      },
+      {
+        "id": "cat-shadow-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Record and compare",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "Fix one difference from the original",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then listen (3 min), repeat with script (5), break, shadow (5), break, record and compare (4). Pick a clip of one or two minutes so you can loop it easily."
+  }
+}

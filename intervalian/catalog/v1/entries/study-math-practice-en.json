@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-mathp-m1",
+    "name": "Math: Worked Example → Solo → Redo",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-mathp-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Read the worked example",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Follow why each step leads to the next",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Solve on your own",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "No hints. Stay with a hard one for 3 minutes",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "Step away and drink some water"
+      },
+      {
+        "id": "cat-mathp-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Check answers and redo",
+        "durationSeconds": 600,
+        "type": 1,
+        "description": "Close the answer key and redo the misses",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Try similar problems",
+        "durationSeconds": 660,
+        "type": 1,
+        "description": "Same pattern, new numbers: does it stick?",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Close your eyes and breathe"
+      },
+      {
+        "id": "cat-mathp-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Review notes",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Write what tripped you up and what's next",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then example (5 min), solo solving (15), break, redo (10), similar problems (11), break, and review notes (3). Resist peeking at the answers during the solo block; struggling is what makes it stick."
+  }
+}

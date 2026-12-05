@@ -621,6 +621,14 @@ class MenuAndSegmentTest(LintCase):
     def test_work_segment_needs_illustration_id(self):
         self.red_green(lambda: self.edit_entry(SINGLE, lambda d: self.segment(d).pop("illustrationId")), "illustration-id", "no illustrationId")
 
+    def test_explicit_null_illustration_id_on_work_is_allowed(self):
+        self.edit_entry(SINGLE, lambda d: self.segment(d).update(illustrationId=None))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.restore()
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
     def test_blank_illustration_id_counts_as_missing(self):
         self.red_green(lambda: self.edit_entry(SINGLE, lambda d: self.segment(d).update(illustrationId="  ")), "illustration-id", "no illustrationId")
 

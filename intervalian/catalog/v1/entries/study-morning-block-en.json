@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-studyblk-r1",
+    "name": "Study Block: Vocabulary → Math → History",
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-studyblk-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-studyblk-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-studyblk-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-studyblk-m2",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-studyblk-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-studyblk-m3",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-studyblk-m1",
+      "name": "Language: Vocabulary Cycle",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 5,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 5,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 5,
+      "createdAt": "2026-12-05T00:00:00Z",
+      "updatedAt": "2026-12-05T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-studyblk-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Read new words aloud",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "About 20 words, sound and meaning together",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Hide the meanings and test",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Mark every word you could not recall",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "Stand up and roll your shoulders"
+        },
+        {
+          "id": "cat-studyblk-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "Write the marked words",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Spelling plus one example sentence each",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "Test again",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Marked words only. Erase the mark when you get it",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "Drink some water"
+        },
+        {
+          "id": "cat-studyblk-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "Make your own sentences aloud",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Use the words you still missed",
+          "illustrationId": null
+        }
+      ],
+      "description": "One minute to prepare, then read aloud (5 min), test (5), break, write (5), retest (5), break, and sentence-making (5). Keep it to about 20 words so every pass stays quick."
+    },
+    {
+      "id": "cat-studyblk-m2",
+      "name": "Math: Worked Example → Solo → Redo",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 5,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 5,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 5,
+      "createdAt": "2026-12-05T00:00:00Z",
+      "updatedAt": "2026-12-05T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-studyblk-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Read the worked example",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Follow why each step leads to the next",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Solve on your own",
+          "durationSeconds": 900,
+          "type": 1,
+          "description": "No hints. Stay with a hard one for 3 minutes",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m2-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 180,
+          "type": 2,
+          "description": "Step away and drink some water"
+        },
+        {
+          "id": "cat-studyblk-m2-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "Check answers and redo",
+          "durationSeconds": 600,
+          "type": 1,
+          "description": "Close the answer key and redo the misses",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m2-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "Try similar problems",
+          "durationSeconds": 660,
+          "type": 1,
+          "description": "Same pattern, new numbers: does it stick?",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m2-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "Close your eyes and breathe"
+        },
+        {
+          "id": "cat-studyblk-m2-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "Review notes",
+          "durationSeconds": 180,
+          "type": 1,
+          "description": "Write what tripped you up and what's next",
+          "illustrationId": null
+        }
+      ],
+      "description": "One minute to prepare, then example (5 min), solo solving (15), break, redo (10), similar problems (11), break, and review notes (3). Resist peeking at the answers during the solo block; struggling is what makes it stick."
+    },
+    {
+      "id": "cat-studyblk-m3",
+      "name": "History & Memorization: Read → Hide → Write",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 5,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 5,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 5,
+      "createdAt": "2026-12-05T00:00:00Z",
+      "updatedAt": "2026-12-05T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-studyblk-m3-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Read the timeline and terms",
+          "durationSeconds": 480,
+          "type": 1,
+          "description": "Link each event to its order and its cause",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m3-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Hide it and write it out",
+          "durationSeconds": 420,
+          "type": 1,
+          "description": "From memory, as much as you can, in order",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m3-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 180,
+          "type": 2,
+          "description": "Step away and stretch"
+        },
+        {
+          "id": "cat-studyblk-m3-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "Check your answers",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Mark gaps and order mistakes",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m3-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "Reread only the marked parts",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "Attach a story or mnemonic to each",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m3-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "Close your eyes and breathe"
+        },
+        {
+          "id": "cat-studyblk-m3-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "Write it out again",
+          "durationSeconds": 420,
+          "type": 1,
+          "description": "Everything, from the top. More than last time?",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-studyblk-m3-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "Final check",
+          "durationSeconds": 120,
+          "type": 1,
+          "description": "Note what still slips for tomorrow",
+          "illustrationId": null
+        }
+      ],
+      "description": "One minute to prepare, then read (8 min), write from memory (7), break, check (5), reread (5), break, write again (7), and final check (2). Recalling beats rereading, so spend your effort on the writing passes."
+    }
+  ]
+}

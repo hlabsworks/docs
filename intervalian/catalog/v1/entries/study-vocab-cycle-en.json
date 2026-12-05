@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-vocab-m1",
+    "name": "Language: Vocabulary Cycle",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-vocab-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Read new words aloud",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "About 20 words, sound and meaning together",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Hide the meanings and test",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Mark every word you could not recall",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Stand up and roll your shoulders"
+      },
+      {
+        "id": "cat-vocab-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Write the marked words",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Spelling plus one example sentence each",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Test again",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Marked words only. Erase the mark when you get it",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Drink some water"
+      },
+      {
+        "id": "cat-vocab-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Make your own sentences aloud",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Use the words you still missed",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then read aloud (5 min), test (5), break, write (5), retest (5), break, and sentence-making (5). Keep it to about 20 words so every pass stays quick."
+  }
+}

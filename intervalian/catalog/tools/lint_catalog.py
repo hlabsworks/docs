@@ -61,7 +61,7 @@ MAX_ILLUSTRATION_ID_LENGTH = 40
 JA_WORK_DESCRIPTION_MAX = 40
 
 # Tags used by the entries published so far; a new tag is only a WARN.
-TAG_VOCABULARY = frozenset({"cardio", "hiit", "strength", "mobility", "cycling"})
+TAG_VOCABULARY = frozenset({"cardio", "hiit", "strength", "mobility", "cycling", "study"})
 
 # BackupDocumentParser.parseMenu defaults for omitted keys.
 MENU_INT_DEFAULTS = {
@@ -527,6 +527,7 @@ def parse_segment(raw, position: int, menu_where: str, label: str, report: Repor
         "type": seg_type,
         "description": trimmed_or_none(raw.get("description")),
         "illustrationId": illustration,
+        "illustrationOptOut": "illustrationId" in raw and raw["illustrationId"] is None,
     }
 
 
@@ -552,7 +553,10 @@ def check_segment_content(menu: dict, entry: dict, label: str, known_poses, repo
         illustration = segment["illustrationId"]
         if segment["type"] == SEGMENT_WORK:
             if illustration is None:
-                report.error(label, "illustration-id", f"{seg_where}: work segment has no illustrationId")
+                # An explicit `"illustrationId": null` is an intentional "no figure" (the app's
+                # BackupDocumentParser.illustrationIdOrNull accepts null); a missing key is a slip.
+                if not segment["illustrationOptOut"]:
+                    report.error(label, "illustration-id", f"{seg_where}: work segment has no illustrationId")
             elif known_poses is not None and illustration not in known_poses:
                 report.error(
                     label,

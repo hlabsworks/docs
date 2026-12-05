@@ -1,7 +1,560 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-11-14T00:00:00Z",
+  "updatedAt": "2026-12-05T00:00:00Z",
   "entries": [
+    {
+      "id": "study-morning-block",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "学習ブロック: 暗記→演習→暗記(2時間)",
+        "en": "Study Block: Vocabulary → Math → History (120 min)"
+      },
+      "description": {
+        "ja": "単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。暗記・演習・暗記と頭の使い方を切り替えるので飽きにくく、休憩は各メニュー内に入っています。",
+        "en": "30 minutes of vocabulary, 50 minutes of math practice, then 40 minutes of history memorization in one run. Switching between memorizing and problem-solving keeps your mind fresh, and breaks are built into each menu."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 7200,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "study-vocab-cycle",
+        "study-math-practice",
+        "study-history-recall"
+      ],
+      "language": "ja",
+      "entryPath": "entries/study-morning-block.json"
+    },
+    {
+      "id": "study-morning-block-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Study Block: Vocabulary → Math → History (120 min)"
+      },
+      "description": {
+        "en": "30 minutes of vocabulary, 50 minutes of math practice, then 40 minutes of history memorization in one run. Switching between memorizing and problem-solving keeps your mind fresh, and breaks are built into each menu."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 7200,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "study-vocab-cycle-en",
+        "study-math-practice-en",
+        "study-history-recall-en"
+      ],
+      "language": "en",
+      "translationOf": "study-morning-block",
+      "entryPath": "entries/study-morning-block-en.json"
+    },
+    {
+      "id": "study-pomodoro-4",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ポモドーロ 4セット(116分)",
+        "en": "Pomodoro ×4 (116 min)"
+      },
+      "description": {
+        "ja": "25分の集中と5分の休憩を4セット繰り返すポモドーロ。通知を切り、1つの課題に絞って取り組むための学習メニューです。単体メニュー版(無料で取得できます)。",
+        "en": "The classic Pomodoro: four rounds of 25 minutes of focus and 5 minutes of rest. Silence notifications and stick to one task. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 6960,
+      "language": "ja",
+      "entryPath": "entries/study-pomodoro-4.json"
+    },
+    {
+      "id": "study-pomodoro-4-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Pomodoro ×4 (116 min)"
+      },
+      "description": {
+        "en": "The classic Pomodoro: four rounds of 25 minutes of focus and 5 minutes of rest. Silence notifications and stick to one task. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 6960,
+      "language": "en",
+      "translationOf": "study-pomodoro-4",
+      "entryPath": "entries/study-pomodoro-4-en.json"
+    },
+    {
+      "id": "study-math-practice",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "数学: 例題→自力→解き直し(50分)",
+        "en": "Math: Worked Example → Solo → Redo (50 min)"
+      },
+      "description": {
+        "ja": "例題で解き方をつかみ、自力で解き、間違いを解き直して類題で定着させる50分の数学演習メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 50-minute math session: learn the method from a worked example, solve on your own, redo your mistakes, then confirm with similar problems. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 3000,
+      "language": "ja",
+      "entryPath": "entries/study-math-practice.json"
+    },
+    {
+      "id": "study-math-practice-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Math: Worked Example → Solo → Redo (50 min)"
+      },
+      "description": {
+        "en": "A 50-minute math session: learn the method from a worked example, solve on your own, redo your mistakes, then confirm with similar problems. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 3000,
+      "language": "en",
+      "translationOf": "study-math-practice",
+      "entryPath": "entries/study-math-practice-en.json"
+    },
+    {
+      "id": "study-vocab-cycle",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "語学: 単語暗記サイクル(30分)",
+        "en": "Language: Vocabulary Cycle (30 min)"
+      },
+      "description": {
+        "ja": "読む→テスト→書く→再テスト→例文作りの順に単語を定着させる30分の語学メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 30-minute vocabulary cycle: read, test, write, retest, then use the words in your own sentences. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1800,
+      "language": "ja",
+      "entryPath": "entries/study-vocab-cycle.json"
+    },
+    {
+      "id": "study-vocab-cycle-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Language: Vocabulary Cycle (30 min)"
+      },
+      "description": {
+        "en": "A 30-minute vocabulary cycle: read, test, write, retest, then use the words in your own sentences. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1800,
+      "language": "en",
+      "translationOf": "study-vocab-cycle",
+      "entryPath": "entries/study-vocab-cycle-en.json"
+    },
+    {
+      "id": "study-shadowing",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "語学: リスニング&シャドーイング(20分)",
+        "en": "Language: Listening & Shadowing (20 min)"
+      },
+      "description": {
+        "ja": "聞く→スクリプト付き復唱→シャドーイング→録音比較で耳と口を鍛える20分の語学メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 20-minute listening and speaking drill: listen, repeat with the script, shadow, then record and compare. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1200,
+      "language": "ja",
+      "entryPath": "entries/study-shadowing.json"
+    },
+    {
+      "id": "study-shadowing-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Language: Listening & Shadowing (20 min)"
+      },
+      "description": {
+        "en": "A 20-minute listening and speaking drill: listen, repeat with the script, shadow, then record and compare. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1200,
+      "language": "en",
+      "translationOf": "study-shadowing",
+      "entryPath": "entries/study-shadowing-en.json"
+    },
+    {
+      "id": "study-history-recall",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "歴史・暗記: 読む→隠す→書く(40分)",
+        "en": "History & Memorization: Read → Hide → Write (40 min)"
+      },
+      "description": {
+        "ja": "読む→隠して書く→答え合わせ→再び書き出す流れで、歴史や用語を思い出す力を鍛える40分の暗記メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 40-minute memorization session: read, hide and write from memory, check, then write it out again. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2400,
+      "language": "ja",
+      "entryPath": "entries/study-history-recall.json"
+    },
+    {
+      "id": "study-history-recall-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "History & Memorization: Read → Hide → Write (40 min)"
+      },
+      "description": {
+        "en": "A 40-minute memorization session: read, hide and write from memory, check, then write it out again. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2400,
+      "language": "en",
+      "translationOf": "study-history-recall",
+      "entryPath": "entries/study-history-recall-en.json"
+    },
+    {
+      "id": "study-exam-mock",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "資格試験: 過去問演習+復習(90分)",
+        "en": "Exam Prep: Past Paper + Review (90 min)"
+      },
+      "description": {
+        "ja": "過去問を本番形式で60分解き、採点・解説・弱点メモまでをひと続きで行う90分の試験対策メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 90-minute exam prep session: a 60-minute past paper under exam conditions, followed by marking, explanations, and weak-spot notes. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 5400,
+      "language": "ja",
+      "entryPath": "entries/study-exam-mock.json"
+    },
+    {
+      "id": "study-exam-mock-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Exam Prep: Past Paper + Review (90 min)"
+      },
+      "description": {
+        "en": "A 90-minute exam prep session: a 60-minute past paper under exam conditions, followed by marking, explanations, and weak-spot notes. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 5400,
+      "language": "en",
+      "translationOf": "study-exam-mock",
+      "entryPath": "entries/study-exam-mock-en.json"
+    },
+    {
+      "id": "study-reading-summary",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "読書: 集中読書と要約(45分)",
+        "en": "Reading: Focused Reading & Summary (45 min)"
+      },
+      "description": {
+        "ja": "集中して読み、休憩をはさんで読み進め、最後に3行で要約する45分の読書メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 45-minute reading session: read with focus, take a short break, keep reading, and finish with a three-line summary. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2700,
+      "language": "ja",
+      "entryPath": "entries/study-reading-summary.json"
+    },
+    {
+      "id": "study-reading-summary-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Reading: Focused Reading & Summary (45 min)"
+      },
+      "description": {
+        "en": "A 45-minute reading session: read with focus, take a short break, keep reading, and finish with a three-line summary. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2700,
+      "language": "en",
+      "translationOf": "study-reading-summary",
+      "entryPath": "entries/study-reading-summary-en.json"
+    },
+    {
+      "id": "study-kids-homework",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "子どもの宿題タイム(30分)",
+        "en": "Kids' Homework Time (30 min)"
+      },
+      "description": {
+        "ja": "宿題を10分ずつ2回に区切り、休憩と音読で締める30分の子ども向け学習メニュー。単体メニュー版(無料で取得できます)。",
+        "en": "A 30-minute homework routine for kids: two 10-minute work blocks with breaks, finished with reading aloud. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1800,
+      "language": "ja",
+      "entryPath": "entries/study-kids-homework.json"
+    },
+    {
+      "id": "study-kids-homework-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Kids' Homework Time (30 min)"
+      },
+      "description": {
+        "en": "A 30-minute homework routine for kids: two 10-minute work blocks with breaks, finished with reading aloud. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "study"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1800,
+      "language": "en",
+      "translationOf": "study-kids-homework",
+      "entryPath": "entries/study-kids-homework-en.json"
+    },
+    {
+      "id": "fatburn-tabata-2r",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "脂肪燃焼タバタ 2ラウンド(12分)",
+        "en": "Fat-Burn Tabata, 2 Rounds (12 min)"
+      },
+      "description": {
+        "ja": "20秒全力+10秒休憩を8本、これを2ラウンド行う脂肪燃焼タバタ。ジャンプ種目は跳ばない低衝撃アレンジが可能です。単体メニュー版(無料で取得できます)。",
+        "en": "Two rounds of eight 20-second all-out efforts with 10-second rests. Jumping moves have low-impact options. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "hiit",
+        "cardio"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 700,
+      "language": "ja",
+      "entryPath": "entries/fatburn-tabata-2r.json"
+    },
+    {
+      "id": "fatburn-tabata-2r-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Fat-Burn Tabata, 2 Rounds (12 min)"
+      },
+      "description": {
+        "en": "Two rounds of eight 20-second all-out efforts with 10-second rests. Jumping moves have low-impact options. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "hiit",
+        "cardio"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 700,
+      "language": "en",
+      "translationOf": "fatburn-tabata-2r",
+      "entryPath": "entries/fatburn-tabata-2r-en.json"
+    },
+    {
+      "id": "fatburn-walk-intervals",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "脂肪燃焼ウォーキング インターバル(35分)",
+        "en": "Fat-Burn Walking Intervals (35 min)"
+      },
+      "description": {
+        "ja": "早歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。単体メニュー版(無料で取得できます)。",
+        "en": "Walking intervals for fat burning: 3 minutes brisk, 2 minutes easy, repeated, with no jumping. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "cardio"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2100,
+      "language": "ja",
+      "entryPath": "entries/fatburn-walk-intervals.json"
+    },
+    {
+      "id": "fatburn-walk-intervals-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Fat-Burn Walking Intervals (35 min)"
+      },
+      "description": {
+        "en": "Walking intervals for fat burning: 3 minutes brisk, 2 minutes easy, repeated, with no jumping. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "cardio"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2100,
+      "language": "en",
+      "translationOf": "fatburn-walk-intervals",
+      "entryPath": "entries/fatburn-walk-intervals-en.json"
+    },
+    {
+      "id": "fatburn-lowimpact-circuit",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "脂肪燃焼 低衝撃サーキット(21分)",
+        "en": "Fat-Burn Low-Impact Circuit (21 min)"
+      },
+      "description": {
+        "ja": "ジャンプなし・静かに行える全身サーキット。集合住宅でも安心の脂肪燃焼メニューです。単体メニュー版(無料で取得できます)。",
+        "en": "A no-jump, quiet whole-body circuit that is apartment-friendly. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "hiit",
+        "cardio",
+        "strength"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1260,
+      "language": "ja",
+      "entryPath": "entries/fatburn-lowimpact-circuit.json"
+    },
+    {
+      "id": "fatburn-lowimpact-circuit-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Fat-Burn Low-Impact Circuit (21 min)"
+      },
+      "description": {
+        "en": "A no-jump, quiet whole-body circuit that is apartment-friendly. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "hiit",
+        "cardio",
+        "strength"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 1260,
+      "language": "en",
+      "translationOf": "fatburn-lowimpact-circuit",
+      "entryPath": "entries/fatburn-lowimpact-circuit-en.json"
+    },
+    {
+      "id": "fatburn-bike-z2",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "脂肪燃焼 自転車 Z2 ライド(40分)",
+        "en": "Fat-Burn Bike Zone 2 Ride (40 min)"
+      },
+      "description": {
+        "ja": "会話できる強さ(Z2)で長く漕ぎ、脂肪燃焼を狙う40分の自転車メニュー。屋外でもローラー台でも使えます。単体メニュー版(無料で取得できます)。",
+        "en": "A 40-minute bike ride at conversation pace (zone 2) aimed at fat burning. Works outdoors or on a trainer. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "cycling",
+        "cardio"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2400,
+      "language": "ja",
+      "entryPath": "entries/fatburn-bike-z2.json"
+    },
+    {
+      "id": "fatburn-bike-z2-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Fat-Burn Bike Zone 2 Ride (40 min)"
+      },
+      "description": {
+        "en": "A 40-minute bike ride at conversation pace (zone 2) aimed at fat burning. Works outdoors or on a trainer. Standalone menu version (free to get)."
+      },
+      "tags": [
+        "cycling",
+        "cardio"
+      ],
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-05",
+      "estimatedSeconds": 2400,
+      "language": "en",
+      "translationOf": "fatburn-bike-z2",
+      "entryPath": "entries/fatburn-bike-z2-en.json"
+    },
     {
       "id": "bike-training-30min",
       "type": "routine",

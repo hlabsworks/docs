@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-bikez2-m1",
+    "name": "Fat-Burn Bike Zone 2 Ride",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-bikez2-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Easy spin",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "Light gear, spin easy, warm up",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Zone 2 cruise 1",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "Conversation pace; 60-70% of max heart rate",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Cadence lift",
+        "durationSeconds": 120,
+        "type": 1,
+        "description": "Same light gear, faster legs",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Zone 2 cruise 2",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "Same effort as block 1, relax the upper body",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Easy spin (cool-down)",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Ease off and settle your breathing",
+        "illustrationId": "cycling-riding"
+      }
+    ],
+    "description": "One minute to prepare, then easy spin (4 min), zone 2 (15), cadence lift (2), zone 2 (15), and easy spin (3). Stay at a pace where you can talk; shift lighter if it gets hard."
+  }
+}

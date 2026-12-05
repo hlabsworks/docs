@@ -32,7 +32,7 @@ ERROR(ビルド失敗):
 - サイズ: index 512 KiB、各 entry 256 KiB を超えない(75% 超は WARN)(`size-limit`)
 - entry ファイル: `schemaVersion` が整数で index の `minSchemaVersion` 以下(`schema-version`)。menu / routine / segment の必須項目と型はアプリの `BackupDocumentParser` と同じ(`menu-field`, `segment-field`, `routine-field`, `routine-items`)
 - segment: id が menu 内で一意、`orderIndex` が 0 からの連番、`durationSeconds` が正の整数、`type` が 1(work)か 2(rest)(`segment-id`, `order-index`, `duration`, `segment-type`)
-- 図解: work の `illustrationId` が `known-pose-ids.txt` に存在、rest には付けない(`illustration-id`, `illustration-on-rest`)
+- 図解: work の `illustrationId` が `known-pose-ids.txt` に存在(キー欠落は ERROR、`"illustrationId": null` を明示した work は図なしとして許可)、rest には付けない(`illustration-id`, `illustration-on-rest`)
 - id の一意性: segment / menu / routine / routine item の id がカタログ全体で重複しない(`translationOf` で結ばれた翻訳版どうしは同じ id を共有してよい)(`duplicate-*-id`)
 - `estimatedSeconds`: アプリの所要時間計算(準備 + sets × segment 合計 + (sets-1) × セット間休憩 + クールダウン、routine は各 item の `setsOverride ?? sets` で合算)と一致。routine は構成 menu エントリの合計とも一致(`estimated-seconds`)
 - routine 内の menu が単体エントリと同内容(name・id・日時以外)(`inline-menu-mismatch`, `routine-menu-mismatch`)

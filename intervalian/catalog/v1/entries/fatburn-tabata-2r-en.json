@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tabata-m1",
+    "name": "Fat-Burn Tabata, 2 Rounds",
+    "sets": 2,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 120,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tabata-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Jump squats",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Squats without the jump are fine. All out",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-tabata-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "High knees",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Run in place. Marching is fine if it is too hard",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tabata-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Hands on a chair if your wrists complain",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-tabata-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Skater hops",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Step side to side instead of hopping if needed",
+        "illustrationId": "skater-hop"
+      },
+      {
+        "id": "cat-tabata-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Jump squats",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Squats without the jump are fine. All out",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-tabata-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "High knees",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Run in place. Marching is fine if it is too hard",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tabata-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Hands on a chair if your wrists complain",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-tabata-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Skater hops",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Step side to side instead of hopping if needed",
+        "illustrationId": "skater-hop"
+      }
+    ],
+    "description": "One minute to prepare, then eight rounds of 20 seconds all-out and 10 seconds rest, a 2-minute break, a second round, and a 1-minute cooldown. Swap jumps for squats or marching if needed. Stop right away if you feel pain or unwell."
+  }
+}

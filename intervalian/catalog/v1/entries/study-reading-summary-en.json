@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-read-m1",
+    "name": "Reading: Focused Reading & Summary",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-read-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Read with focus",
+        "durationSeconds": 1200,
+        "type": 1,
+        "description": "Flag passages, don't reread. Keep moving",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-read-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "Rest your eyes on something far away"
+      },
+      {
+        "id": "cat-read-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Keep reading",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "Watch for your flags and the conclusion",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-read-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Write a summary",
+        "durationSeconds": 360,
+        "type": 1,
+        "description": "Three lines: the claim and your takeaway",
+        "illustrationId": null
+      }
+    ],
+    "description": "One minute to prepare, then focused reading (20 min), break (3), more reading (15), and summary (6). Do not go back while reading; flag and move on, then put it in your own words in the summary."
+  }
+}

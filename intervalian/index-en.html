@@ -14,7 +14,10 @@
     .lang-switch a { color: #1a73e8; }
     .tagline { color: #555; font-size: 1.05em; }
     .badges { margin: 1.5em 0; }
-    .badges .badge-placeholder { display: inline-block; border: 1px dashed #ccc; border-radius: 8px; padding: 10px 18px; color: #999; font-size: 0.85em; margin-right: 10px; }
+    .badges a { display: inline-block; border: 1px solid #1a73e8; border-radius: 8px; padding: 10px 18px; font-size: 0.95em; margin: 0 10px 10px 0; }
+    .badges a:hover { background: #f0f5ff; text-decoration: none; }
+    dt { font-weight: bold; margin-top: 1em; }
+    dd { margin: 0.3em 0 0 1em; }
     .link-card { border: 1px solid #ddd; border-radius: 8px; padding: 16px 20px; margin: 1em 0; display: block; color: #333; }
     .link-card:hover { background: #f8f9fa; text-decoration: none; }
     .link-card h3 { margin: 0 0 6px; color: #1a73e8; }
@@ -26,35 +29,49 @@
   <div class="lang-switch"><a href="index.html">日本語</a></div>
 
   <h1>Intervalian</h1>
-  <p class="tagline">Build and run interval-style menus that bring rhythm and focus to your daily activities — training, study, or work — by breaking time into segments.</p>
+  <p class="tagline">An interval timer where you build your own menus. Combine action and rest steps down to the second — from workouts and HIIT to "focus 25 min, rest 5 min" study sessions — and bring rhythm and focus to your day.</p>
 
-  <!-- Store badges: replace with the real App Store / Google Play badge images and links after release -->
   <div class="badges">
-    <span class="badge-placeholder">App Store (coming soon)</span>
-    <span class="badge-placeholder">Google Play (coming soon)</span>
+    <a href="https://apps.apple.com/app/id6795600024" rel="noopener">App Store (iPhone / iPad)</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play (Android)</a>
   </div>
 
   <h2>What it does</h2>
   <ul>
-    <li><strong>Menu &amp; segment editor</strong> — combine time blocks ("segments") into a menu and save it</li>
-    <li><strong>Voice-guided timer</strong> — Bluetooth headset support, countdown before each segment ends, vibration, and notifications keep you on rhythm</li>
-    <li><strong>Routines</strong> — chain multiple menus together and run them in sequence (viewing/running is free; creating/editing requires Premium)</li>
-    <li><strong>Execution history</strong> — review your past runs</li>
-    <li><strong>20 languages</strong> — Japanese, English, Chinese (Simplified/Traditional), Korean, Arabic (RTL supported), and more</li>
+    <li><strong>Build your own menus</strong> — arrange action and rest steps freely and set each duration to the second. Repeat sets are supported, so it works for training and study schedules alike</li>
+    <li><strong>Import published menus</strong> — start right away with menus and routines from the menu catalog, including study and fat-burn menus</li>
+    <li><strong>Heart-rate zones</strong> — connect a Bluetooth heart-rate monitor to see your heart rate and zone (such as the fat-burn zone) color-coded while you run a menu</li>
+    <li><strong>Voice guide</strong> — announces each step and counts down before it ends, automatically lowering any music that is playing. Works in the background and with the screen locked</li>
+    <li><strong>Routines</strong> — run several menus back to back (viewing and running are free; creating and editing require Premium)</li>
+    <li><strong>Pose illustrations, run history, dark theme, and 19 languages</strong></li>
   </ul>
 
   <h2>Pricing</h2>
-  <p>The App is free to use with ads, and all core features are available for free. A one-time Premium purchase unlocks:</p>
+  <p>The App is free to use with ads. Running a menu uses points, which refill over time or instantly by watching a short video. A one-time Premium purchase unlocks:</p>
   <ul>
     <li>No ads</li>
+    <li>No points needed to run menus</li>
     <li>Unlimited saved menus</li>
     <li>Creating and editing Routines</li>
   </ul>
-  <p>The App works fully offline — all menus, history, and settings you create are stored on your device.</p>
+  <p>No account is required. All menus, history, and settings you create are stored on your device.</p>
+
+  <h2>Support</h2>
+  <p>For questions, bug reports, or purchase issues, please email <a href="mailto:hlabsworks@gmail.com">hlabsworks@gmail.com</a>. Including your device, OS version, and the app version (shown on the Settings screen) helps us respond faster.</p>
+
+  <h3>FAQ</h3>
+  <dl>
+    <dt>Premium disappeared after I changed phones or reinstalled the App</dt>
+    <dd>Tap "Restore purchase" on the Settings screen. You need to be signed in with the same Apple Account or Google account you used for the purchase.</dd>
+    <dt>How do I move my menus to another device?</dt>
+    <dd>Use "Export backup" on the Settings screen, then "Import backup" on the new device. Your data is stored only on your device, so we recommend exporting a backup before uninstalling.</dd>
+    <dt>Which heart-rate monitors work?</dt>
+    <dd>Chest straps and sports watches that broadcast heart rate using the standard Bluetooth LE heart-rate profile (turn on heart-rate broadcasting on the watch). Apple Watch and Galaxy Watch are not supported because they require a dedicated companion app.</dd>
+  </dl>
 
   <a href="privacy-en.html" class="link-card">
     <h3>🔒 Privacy Policy</h3>
-    <p>What the App collects and how third-party services (Google AdMob) are used.</p>
+    <p>What the App handles and how third-party services (such as Google AdMob) are used.</p>
   </a>
 
   <div class="footer">

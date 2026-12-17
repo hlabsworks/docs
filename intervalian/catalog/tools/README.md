@@ -27,6 +27,8 @@ ERROR(ビルド失敗):
 - index.json: UTF-8 の正しい JSON・重複キーなし。`catalogVersion` = 1、`updatedAt` が日時として解釈可能(`index-field`, `catalog-version`, `json`, `utf8`)
 - index の各エントリ: アプリの `CatalogEntry.fromJson` と同じ必須項目と型。title / description は `en` 必須、`language` が `ja` なら `ja` も必須(`index-field`, `locale-text`)
 - id の重複なし(`duplicate-id`)
+- 任意項目 `category`(`hiit` / `strength` / `cardio` / `stretch` / `study` / `life`)と `level`(`beginner` / `intermediate` / `advanced`): 付いているときだけ、この値のどれかであること(`index-category`, `index-level`)。アプリの `CatalogEntry.fromJson` は未知のキーを無視するので、古いアプリには影響しない。既存エントリには付けていない(2026-12-17 追加分の menu から付与)
+- 翻訳版(`translationOf` あり)と元エントリの `category` / `level` が一致すること(`translation-metadata`)
 - `entryPath`: 相対パス、`..`・スキーム・`//`・`%` 等を含まない、`entries/` 配下の実在ファイル(大文字小文字も一致)(`entry-path`)
 - routine: `menuEntryIds` が実在する menu の id だけを指し、`menuCount` と件数が一致(`menu-entry-ids`, `routine-refs-menus`, `menu-count`)
 - サイズ: index 512 KiB、各 entry 256 KiB を超えない(75% 超は WARN)(`size-limit`)
@@ -41,7 +43,7 @@ WARN(ビルドは失敗しない):
 
 - 日本語エントリの work segment の `description` が 40 文字超(実行画面で 2 行に収まらず切れる)(`ja-description-length`)
 - title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`)
-- 既存エントリにないタグ(`tag-vocabulary`)
+- 既存エントリにないタグ(`tag-vocabulary`。語彙は `cardio` `hiit` `strength` `mobility` `cycling` `study` `life`。`life` は片付け・目の休憩・呼吸など運動でも学習でもないメニュー用に 2026-12-17 に追加)
 - 1 セットの menu が work 以外で終わる(`last-segment`)、listing 順が orderIndex 順でない、index から参照されない entries ファイル、など
 
 文言や医療表現の妥当性は検査しない。

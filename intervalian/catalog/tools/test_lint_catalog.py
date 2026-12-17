@@ -192,6 +192,60 @@ class IndexEntryFieldTest(LintCase):
     def red_entry(self, entry_id, fn, rule, contains=""):
         self.red_green(lambda: self.edit_index_entry(entry_id, fn), rule, contains)
 
+    def test_category_and_level_are_optional_on_existing_entries(self):
+        self.assertNotIn("category", self.index_entry(SINGLE))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    def test_valid_category_and_level_pass(self):
+        self.edit_index_entry(SINGLE, lambda e: e.update(category="life", level="advanced"))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    SOURCE = "bike-training-30min"
+
+    def tag_pair(self, source_values, translation_values):
+        self.edit_index_entry(self.SOURCE, lambda e: e.update(**source_values))
+        self.edit_index_entry(TRANSLATION, lambda e: e.update(**translation_values))
+
+    def test_translation_with_same_category_and_level_passes(self):
+        self.tag_pair(dict(category="cardio", level="beginner"), dict(category="cardio", level="beginner"))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    def test_translation_category_must_match_source(self):
+        self.red_green(
+            lambda: self.tag_pair(dict(category="cardio", level="beginner"), dict(category="hiit", level="beginner")),
+            "translation-metadata",
+            "category",
+        )
+
+    def test_translation_level_must_match_source(self):
+        self.red_green(
+            lambda: self.tag_pair(dict(category="cardio", level="beginner"), dict(category="cardio", level="advanced")),
+            "translation-metadata",
+            "level",
+        )
+
+    def test_translation_missing_level_when_source_has_it(self):
+        self.red_green(
+            lambda: self.tag_pair(dict(level="beginner"), {}),
+            "translation-metadata",
+            "level",
+        )
+
+    def test_unknown_category(self):
+        self.red_entry(SINGLE, lambda e: e.update(category="yoga"), "index-category", "yoga")
+
+    def test_category_must_be_string(self):
+        self.red_entry(SINGLE, lambda e: e.update(category=["hiit"]), "index-category", "category")
+
+    def test_unknown_level(self):
+        self.red_entry(SINGLE, lambda e: e.update(level="expert"), "index-level", "expert")
+
+    def test_level_null_is_rejected(self):
+        self.red_entry(SINGLE, lambda e: e.update(level=None), "index-level", "level")
+
     def test_missing_required_fields(self):
         for key in ("id", "type", "author", "entryPath", "publishedAt", "tags", "title", "description", "minSchemaVersion", "estimatedSeconds"):
             with self.subTest(key=key):
@@ -724,7 +778,7 @@ class WarningTest(LintCase):
 
     def test_interval_menu_ending_on_rest_is_accepted(self):
         _, out = self.lint()
-        self.assertNotIn("[last-segment]", out)
+        self.assertNotRegex(out, rf"{INTERVAL_MENU}(-en)?\.json: \[last-segment\]")
 
     def test_japanese_work_description_over_40_characters_warns(self):
         self.edit_entry(STANDALONE, lambda d: d["menu"]["segments"][0].update(description="あ" * 41))
@@ -747,7 +801,9 @@ class WarningTest(LintCase):
 
     def test_title_minutes_round_half_up(self):
         _, out = self.lint()
-        self.assertNotIn("[title-minutes]", out)
+        # tidy-up-15 is intentionally named for its 15-minute block, not its 18-minute total.
+        unexpected = [l for l in out.splitlines() if "[title-minutes]" in l and "entry tidy-up-15:" not in l]
+        self.assertEqual(unexpected, [], out)
 
     def test_unknown_tag_warns(self):
         self.edit_index_entry(SINGLE, lambda e: e["tags"].append("yoga"))

@@ -61,7 +61,12 @@ MAX_ILLUSTRATION_ID_LENGTH = 40
 JA_WORK_DESCRIPTION_MAX = 40
 
 # Tags used by the entries published so far; a new tag is only a WARN.
-TAG_VOCABULARY = frozenset({"cardio", "hiit", "strength", "mobility", "cycling", "study"})
+TAG_VOCABULARY = frozenset({"cardio", "hiit", "strength", "mobility", "cycling", "study", "life"})
+
+# Optional index fields for catalog browsing. CatalogEntry.fromJson ignores unknown
+# keys, so older apps are unaffected; when present the value must be one of these.
+CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life"})
+LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
 
 # BackupDocumentParser.parseMenu defaults for omitted keys.
 MENU_INT_DEFAULTS = {
@@ -292,6 +297,9 @@ def parse_index_entry(raw, position: int, report: Report):
 
     if raw.get("menuCount") is not None and not is_int(raw.get("menuCount")):
         fail("index-field", "menuCount must be an int or null")
+    for key, allowed, rule in (("category", CATEGORY_VALUES, "index-category"), ("level", LEVEL_VALUES, "index-level")):
+        if key in raw and not (isinstance(raw[key], str) and raw[key] in allowed):
+            fail(rule, f"{key} must be one of {sorted(allowed)} when present, got {raw[key]!r}")
     for key in ("language", "translationOf"):
         value = raw.get(key)
         if value is not None and not is_nonempty_str(value):
@@ -340,6 +348,8 @@ def parse_index_entry(raw, position: int, report: Report):
         "entryPath": raw["entryPath"],
         "language": language,
         "translationOf": raw.get("translationOf"),
+        "category": raw.get("category"),
+        "level": raw.get("level"),
         "menuEntryIds": menu_entry_ids or [],
     }
 
@@ -866,6 +876,14 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
     source = entry["translationOf"]
     if source is not None and (source == entry["id"] or source not in by_id):
         report.warn(label, "translation-of", f"{where}: translationOf {source!r} is not another index id")
+    elif source is not None:
+        for key in ("category", "level"):
+            if entry[key] != by_id[source][key]:
+                report.error(
+                    label,
+                    "translation-metadata",
+                    f"{where}: {key} {entry[key]!r} differs from its source {source!r} ({by_id[source][key]!r})",
+                )
 
 
 def lint(root: Path, pose_ids_path: Path):

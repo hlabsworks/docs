@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tidy-up-15-m1",
+    "name": "15分片付けタイマー",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tidy-up-15-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "片付け",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "タイマーが鳴るまで、1か所ずつ片付ける",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-tidy-up-15-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "座って水分補給。次に片付ける場所を決める"
+      }
+    ],
+    "description": "片付け15分→休憩3分(合計18分)。名前の15分は片付けブロックの長さです。重い物を持つときは無理をしないでください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

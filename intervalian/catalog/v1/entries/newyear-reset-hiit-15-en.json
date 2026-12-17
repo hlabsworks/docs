@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-newyear-reset-hiit-15-m1",
+    "name": "New Year Reset HIIT 15",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Warm-up",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "Warm up with marching and arm swings",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Jogging in place",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Jog lightly in place. Marching is fine",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Feet shoulder-width. Push your hips back and lower",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Push-ups",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Keep a straight line and bend your elbows. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hands under shoulders; drive your knees to your chest in turn",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Lunges",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Step out, bend the front knee, return. Alternate sides",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Jogging in place",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Jog lightly in place. Marching is fine",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Feet shoulder-width. Push your hips back and lower",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "Push-ups",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Keep a straight line and bend your elbows. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hands under shoulders; drive your knees to your chest in turn",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "Lunges",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Step out, bend the front knee, return. Alternate sides",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "Cool-down",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Walk to settle your breathing and stretch lightly"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "Deep breaths",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Breathe in through the nose, out slowly through the mouth"
+      }
+    ],
+    "description": "1-minute warm-up, 6 exercises (40 seconds each with 20 seconds rest) twice, 1-minute cool-down, and 1 minute of breathing (15 minutes in total). After time off, keep the intensity comfortable. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

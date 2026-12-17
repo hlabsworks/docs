@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-breathing-5-m1",
+    "name": "Breathing 5",
+    "sets": 30,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-breathing-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Inhale",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "Breathe in slowly through your nose for 4 seconds",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-breathing-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Exhale",
+        "durationSeconds": 6,
+        "type": 2,
+        "description": "Breathe out slowly through your mouth for 6 seconds"
+      }
+    ],
+    "description": "A 4-second inhale and a 6-second exhale, 30 times (5 minutes in total). If you feel strained or dizzy, stop and return to normal breathing. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

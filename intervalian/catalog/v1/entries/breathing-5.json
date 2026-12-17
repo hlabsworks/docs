@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-breathing-5-m1",
+    "name": "呼吸・瞑想 5分",
+    "sets": 30,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-breathing-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "吸う",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "4秒かけて、鼻からゆっくり吸う",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-breathing-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "吐く",
+        "durationSeconds": 6,
+        "type": 2,
+        "description": "6秒かけて、口からゆっくり吐く"
+      }
+    ],
+    "description": "吸う4秒+吐く6秒を30回(合計5分)。苦しさやめまいを感じたら中止し、普段の呼吸に戻ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

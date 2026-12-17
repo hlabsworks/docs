@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-chair-yoga-5-m1",
+    "name": "Chair Yoga 5",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-chair-yoga-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Seated reach",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Sit tall, clasp your hands, and reach up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Neck rolls",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Roll your neck slowly, within a pain-free range",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Shoulder circles",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Roll your shoulders back in big, slow circles",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Side bends",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Seated, reach one arm up and lean sideways. Alternate sides",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Seated forward fold",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Seated, exhale and fold your upper body forward",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Deep breaths",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Breathe in through the nose, out slowly through the mouth",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "Six moves (40 seconds each with 10 seconds rest, 5 minutes in total). Use a stable chair without wheels, sit on its front edge, and move without bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

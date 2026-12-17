@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-interval-run-30-m1",
+    "name": "インターバル走 30分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-interval-run-30-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ウォームアップ",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "ゆっくり走るか歩いて体を温める",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "速く",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "会話が途切れる程度の速さで走る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ゆっくり",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ゆっくり走るか歩いて息を整える"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "速く",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "会話が途切れる程度の速さで走る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ゆっくり",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ゆっくり走るか歩いて息を整える"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "速く",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "会話が途切れる程度の速さで走る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "ゆっくり",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ゆっくり走るか歩いて息を整える"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "速く",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "会話が途切れる程度の速さで走る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "ゆっくり",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ゆっくり走るか歩いて息を整える"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "クールダウン",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "歩いて呼吸と心拍を落ち着かせる"
+      }
+    ],
+    "description": "ウォームアップ5分→(速く3分+ゆっくり2分)×4→クールダウン5分(合計30分)。速くは会話が途切れる程度の速さが目安です。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

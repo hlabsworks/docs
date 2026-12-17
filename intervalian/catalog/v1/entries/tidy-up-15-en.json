@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tidy-up-15-m1",
+    "name": "Tidy-Up Timer 15",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tidy-up-15-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Tidy up",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "Tidy one spot at a time until the timer ends",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-tidy-up-15-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "Sit, drink some water, and pick the next spot"
+      }
+    ],
+    "description": "15 minutes of tidying, then a 3-minute break (18 minutes in total). The 15 in the name is the length of the tidying block. Do not strain yourself with heavy items. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

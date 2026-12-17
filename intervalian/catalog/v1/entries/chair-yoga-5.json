@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-chair-yoga-5-m1",
+    "name": "椅子ヨガ・デスクストレッチ 5分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-chair-yoga-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "座って背伸び",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座って両手を組み、上へ伸ばす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "首回し",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "首をゆっくり大きく回す。痛みのない範囲で",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "肩回し",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肩を大きく後ろへ回す。力まずゆっくり",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "体側伸ばし",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座って片手を上げ、体を横に倒す。左右交互に",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "座って前屈",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座ったまま息を吐き、上体を前へ倒す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "深呼吸",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "鼻から吸って、口からゆっくり吐く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-chair-yoga-5-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "6種目(各40秒+休憩10秒、合計5分)。キャスターのない安定した椅子に浅く座り、反動をつけず痛みのない範囲で行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

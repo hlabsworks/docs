@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-upper-body-circuit-12-m1",
+    "name": "Upper Body Circuit 12",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-upper-body-circuit-12-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Push-ups",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Keep a straight line and bend your elbows. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Chair dips",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Use a stable chair without wheels; hands on its edge, bend and straighten the elbows",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Pike push-ups",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hips high; lower your head toward the floor",
+        "illustrationId": "pike-push-up"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Superman",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Face down; lift arms and legs together and hold",
+        "illustrationId": "superman-prone"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Shoulder taps",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "From plank, tap each opposite shoulder in turn",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "Six moves (40 seconds each with 20 seconds rest), twice through (12 minutes in total). Stop if your wrists or shoulders hurt. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

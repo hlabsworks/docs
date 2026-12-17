@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-legs-circuit-12-m1",
+    "name": "Legs Circuit 12",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-legs-circuit-12-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Feet shoulder-width. Push your hips back and lower",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Lunge (right)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Step the right foot forward, bend the knee, return",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Lunge (left)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Step the left foot forward, bend the knee, return",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Calf raises",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Rise onto your toes and lower; steady yourself on a wall",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Glute bridges",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On your back with knees bent, lift your hips and lower",
+        "illustrationId": "glute-bridge-supine"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Wall sit",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Back against a wall, hold a seated position",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "Six moves (40 seconds each with 20 seconds rest), twice through (12 minutes in total). If your knees hurt, make the move smaller or stop. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

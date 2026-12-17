@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-upper-body-circuit-12-m1",
+    "name": "上半身サーキット 12分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-upper-body-circuit-12-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "体を一直線に保ち肘を曲げる。つらければ膝をついて",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "椅子ディップス",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "キャスターのない安定した椅子の端に手をつき、肘を曲げ伸ばし",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "パイクプッシュアップ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "腰を高く上げた姿勢で、頭を床へ近づける",
+        "illustrationId": "pike-push-up"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "スーパーマン",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "うつ伏せで腕と脚を同時に持ち上げて静止",
+        "illustrationId": "superman-prone"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "肩タップ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "プランクの姿勢で片手ずつ反対の肩に触れる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-upper-body-circuit-12-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "6種目(各40秒+休憩20秒)を2周(合計12分)。手首や肩に痛みを感じたら中止してください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

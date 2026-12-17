@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-interval-run-30-m1",
+    "name": "Interval Run 30",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-interval-run-30-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Warm-up",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "Jog or walk slowly to warm up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Fast",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Run fast enough that talking gets broken up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Easy",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Jog or walk slowly to recover"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Fast",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Run fast enough that talking gets broken up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Easy",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Jog or walk slowly to recover"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Fast",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Run fast enough that talking gets broken up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Easy",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Jog or walk slowly to recover"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Fast",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Run fast enough that talking gets broken up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-run-30-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Easy",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Jog or walk slowly to recover"
+      },
+      {
+        "id": "cat-interval-run-30-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Cool-down",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "Walk until your breathing and heart rate settle"
+      }
+    ],
+    "description": "5-minute warm-up, then 4 rounds of 3 minutes fast and 2 minutes easy, and a 5-minute cool-down (30 minutes in total). Fast means hard enough that talking gets broken up. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-eye-rest-20-20-20-m1",
+    "name": "目の休憩 20-20-20",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-eye-rest-20-20-20-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "作業",
+        "durationSeconds": 1200,
+        "type": 1,
+        "description": "いつもの作業を続ける。時間が来たら知らせる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-eye-rest-20-20-20-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "遠くを見る",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "遠くを見てください。約6m先を眺める"
+      }
+    ],
+    "description": "作業20分→遠くを見る20秒(合計20分20秒)。20秒の間は画面から目を離し、遠くを見てください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

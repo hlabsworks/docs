@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-emom-10-m1",
+    "name": "EMOM 10分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-emom-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "スクワット10回",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "10回を30秒以内に行う。終わったら休む",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-emom-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "残りの時間は休んで次に備える"
+      },
+      {
+        "id": "cat-emom-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ8回",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "8回を30秒以内に行う。膝をついてもOK",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-emom-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "残りの時間は休んで次に備える"
+      },
+      {
+        "id": "cat-emom-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ランジ左右5回ずつ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左右5回ずつを30秒以内に行う",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-emom-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "残りの時間は休んで次に備える"
+      },
+      {
+        "id": "cat-emom-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "プランク30秒",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "30秒キープ。つらければ膝をついて",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-emom-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "残りの時間は休んで次に備える"
+      },
+      {
+        "id": "cat-emom-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "バーピー6回",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "6回を30秒以内に行う。つらければ歩いて",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-emom-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "残りの時間は休んで次に備える"
+      }
+    ],
+    "description": "1分ごとに種目を行い、残りは休むEMOM形式を「動作30秒+休憩30秒」で近似しています。5種目を2周(合計10分)。回数を30秒以内に終えられない場合は回数を減らしてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-exam-final-60-10-m1",
+    "name": "受験直前 過去問スプリント 60/10",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-exam-final-60-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "集中",
+        "durationSeconds": 3600,
+        "type": 1,
+        "description": "過去問を本番と同じ条件で解く。時間を守る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-final-60-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 600,
+        "type": 2,
+        "description": "答え合わせはしない。画面から離れて目を休める"
+      }
+    ],
+    "description": "集中60分→休憩10分(合計70分)。休憩中は答え合わせをせず、画面から離れてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

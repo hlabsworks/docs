@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-eye-rest-20-20-20-m1",
+    "name": "Eye Rest 20-20-20",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-eye-rest-20-20-20-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Work",
+        "durationSeconds": 1200,
+        "type": 1,
+        "description": "Keep working as usual. You will be told when time is up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-eye-rest-20-20-20-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Look far away",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Look into the distance, about 6 m (20 ft) away"
+      }
+    ],
+    "description": "20 minutes of work, then 20 seconds looking far away (20 minutes 20 seconds in total). During those 20 seconds, look away from the screen into the distance. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

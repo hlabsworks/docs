@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-exam-final-60-10-m1",
+    "name": "Exam Final Sprint 60/10",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-exam-final-60-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Focus",
+        "durationSeconds": 3600,
+        "type": 1,
+        "description": "Work a past paper under exam conditions. Keep to time",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-final-60-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 600,
+        "type": 2,
+        "description": "Do not check answers. Step away from screens and rest your eyes"
+      }
+    ],
+    "description": "60 minutes of focus, then a 10-minute break (70 minutes in total). Do not check answers during the break; step away from screens. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-newyear-reset-hiit-15-m1",
+    "name": "正月リセットHIIT 15分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ウォームアップ",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "足踏みと腕回しで体を温める",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "その場ジョグ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "その場で軽く走る。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "体を一直線に保ち肘を曲げる。つらければ膝をついて",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "手を肩の下につき、膝を交互に胸へ引き寄せる",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "ランジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "その場ジョグ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "その場で軽く走る。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "体を一直線に保ち肘を曲げる。つらければ膝をついて",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "手を肩の下につき、膝を交互に胸へ引き寄せる",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "ランジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "クールダウン",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "歩いて呼吸を整え、軽く体を伸ばす"
+      },
+      {
+        "id": "cat-newyear-reset-hiit-15-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "深呼吸",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "鼻から吸って、口からゆっくり吐く"
+      }
+    ],
+    "description": "ウォームアップ1分→6種目(各40秒+休憩20秒)を2周→クールダウン1分→深呼吸1分(合計15分)。久しぶりの運動なので、無理のない強度で。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

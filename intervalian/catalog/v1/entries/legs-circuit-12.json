@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-legs-circuit-12-m1",
+    "name": "脚トレ サーキット 12分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-legs-circuit-12-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ランジ右",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "右足を大きく前に出し、前の膝を曲げて戻る",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ランジ左",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "左足を大きく前に出し、前の膝を曲げて戻る",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "カーフレイズ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "つま先立ちでかかとを上げ下げする。壁に手を添える",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "グルートブリッジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで膝を立て、お尻を持ち上げて下ろす",
+        "illustrationId": "glute-bridge-supine"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "壁座り",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁に背をつけ、膝を曲げた姿勢で静止する",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-legs-circuit-12-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "6種目(各40秒+休憩20秒)を2周(合計12分)。膝に痛みを感じたら動作を小さくするか中止してください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

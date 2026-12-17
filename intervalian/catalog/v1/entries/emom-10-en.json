@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-emom-10-m1",
+    "name": "EMOM 10",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-emom-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "10 squats",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Do 10 reps within 30 seconds, then rest",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-emom-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Rest for the remaining time and get ready for the next move"
+      },
+      {
+        "id": "cat-emom-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "8 push-ups",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Do 8 reps within 30 seconds. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-emom-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Rest for the remaining time and get ready for the next move"
+      },
+      {
+        "id": "cat-emom-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "5 lunges each side",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Do 5 reps per side within 30 seconds",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-emom-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Rest for the remaining time and get ready for the next move"
+      },
+      {
+        "id": "cat-emom-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "30-second plank",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Hold for 30 seconds. Knees down if needed",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-emom-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Rest for the remaining time and get ready for the next move"
+      },
+      {
+        "id": "cat-emom-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "6 burpees",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Do 6 reps within 30 seconds. Step it if too hard",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-emom-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Rest for the remaining time and get ready for the next move"
+      }
+    ],
+    "description": "EMOM style, approximated as 30 seconds of work and 30 seconds of rest per minute. Five moves, twice through (10 minutes in total). If you cannot finish the reps in 30 seconds, lower the count. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

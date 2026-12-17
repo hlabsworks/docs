@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-exam-sprint-50-10-m1",
+    "name": "Exam Sprint 50/10",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-exam-sprint-50-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Focus",
+        "durationSeconds": 3000,
+        "type": 1,
+        "description": "Work one past-paper set against the clock",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-sprint-50-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 600,
+        "type": 2,
+        "description": "Step away from screens, rest your eyes, and drink water"
+      }
+    ],
+    "description": "50 minutes of focus, then a 10-minute break (60 minutes in total). Step away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

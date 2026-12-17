@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-beginner-circuit-10-m1",
+    "name": "Beginner Circuit 10",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-beginner-circuit-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Marching in place",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Lift your knees and step in place at an easy rhythm",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Chair squats",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Use a stable chair without wheels; sit and stand slowly",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Wall push-ups",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Hands on a wall; bring your chest in, then push back",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Heel raises",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Hold a wall or chair and raise and lower your heels",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Knee lifts",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Lift each knee toward hip height in turn",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Shoulder circles",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Roll your shoulders back in big, slow circles",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Side bends",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Reach one arm up and lean sideways. Alternate sides",
+        "illustrationId": "side-bend-standing"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Neck rolls",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Roll your neck slowly, within a pain-free range",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "Marching in place",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Lift your knees and step in place at an easy rhythm",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "Chair squats",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Use a stable chair without wheels; sit and stand slowly",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "Eight moves (30 seconds each with 30 seconds rest), then the first two once more, for 10 minutes in total. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

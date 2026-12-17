@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-morning-mobility-6-m1",
+    "name": "Morning Mobility 6",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-morning-mobility-6-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Opening breaths",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Breathe slowly and check in with your body"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Cat-cow",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On hands and knees, round then arch your back with your breath",
+        "illustrationId": "cat-cow-quadruped"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Hip circles",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hands on hips; draw big circles with your pelvis",
+        "illustrationId": "hip-circle-standing"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Ankle circles",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Lift one foot slightly and rotate the ankle slowly",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Side bends",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Reach one arm up and lean sideways. Alternate sides",
+        "illustrationId": "side-bend-standing"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Shoulder circles",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Roll your shoulders back in big, slow circles",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Deep breaths",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Breathe in through the nose, out slowly through the mouth",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Closing breaths",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Breathe slowly and check in with your body"
+      }
+    ],
+    "description": "30 seconds of breathing, 6 moves (40 seconds each with 10 seconds rest), then 30 seconds of breathing (6 minutes in total). Your body can be stiff just after waking, so start slow and small. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

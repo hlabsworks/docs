@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-sleep-stretch-10-m1",
+    "name": "Bedtime Stretch 10",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-sleep-stretch-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Neck rolls",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "Roll your neck slowly, within a pain-free range",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Release the shoulders",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "Raise the shoulders slightly, then let go as you exhale",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Forward fold",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "Stand and fold forward as you exhale. Soft knees are fine",
+        "illustrationId": "hamstring-fold-standing"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Wide-leg fold",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "Sit with legs apart and fold forward with a long back",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Knee hug",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "On your back, hug both knees toward your chest",
+        "illustrationId": "knee-hug-supine"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Twist (right)",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "On your back, drop knees to the right, face the other way",
+        "illustrationId": "supine-twist"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Twist (left)",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "On your back, drop knees to the left, face the other way",
+        "illustrationId": "supine-twist"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Ankle circles",
+        "durationSeconds": 50,
+        "type": 1,
+        "description": "Rotate each ankle slowly, both sides",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-sleep-stretch-10-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "Deep breathing",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "Close your eyes and breathe out slowly and fully"
+      }
+    ],
+    "description": "8 moves (50 seconds each with 10 seconds rest), then 2 minutes of deep breathing (10 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

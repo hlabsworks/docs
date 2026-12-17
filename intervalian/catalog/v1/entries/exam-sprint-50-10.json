@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-exam-sprint-50-10-m1",
+    "name": "受験スプリント 50/10",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-exam-sprint-50-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "集中",
+        "durationSeconds": 3000,
+        "type": 1,
+        "description": "過去問を1セット、時間を測って解く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-sprint-50-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 600,
+        "type": 2,
+        "description": "画面から離れて目を休める。席を立って水分補給"
+      }
+    ],
+    "description": "集中50分→休憩10分(合計60分)。休憩中は画面から離れてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

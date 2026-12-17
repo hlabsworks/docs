@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-interval-walking-30-m1",
+    "name": "インターバルウォーキング 30分",
+    "sets": 5,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-interval-walking-30-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "速歩",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾むが会話はできる程度の速さで歩く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-interval-walking-30-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "ゆっくり",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "ゆっくり歩いて呼吸を整える"
+      }
+    ],
+    "description": "速歩3分+ゆっくり歩き3分を5セット(合計30分)。速歩は息が弾むが会話はできる程度の速さで。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

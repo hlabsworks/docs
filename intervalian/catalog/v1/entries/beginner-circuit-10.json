@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-beginner-circuit-10-m1",
+    "name": "初心者サーキット 10分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-beginner-circuit-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "その場足踏み",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "その場でリズムよく足を上げて踏む",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "椅子スクワット",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "キャスターのない安定した椅子で、座って立つをゆっくり繰り返す",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "壁腕立て",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "壁に手をつき、胸を近づけて押し返す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "かかと上げ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "壁や椅子に手を添え、かかとを上げ下げする",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "膝上げ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "その場で膝を腰の高さまで交互に上げる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "肩回し",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "肩を大きく後ろへ回す。力まずゆっくり",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "体側伸ばし",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "片手を上げて体を横に倒す。左右交互に",
+        "illustrationId": "side-bend-standing"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "首回し",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "首をゆっくり大きく回す。痛みのない範囲で",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "その場足踏み",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "その場でリズムよく足を上げて踏む",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "椅子スクワット",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "キャスターのない安定した椅子で、座って立つをゆっくり繰り返す",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-beginner-circuit-10-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "8種目(各30秒+休憩30秒)に、最初の2種目をもう1周して合計10分。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

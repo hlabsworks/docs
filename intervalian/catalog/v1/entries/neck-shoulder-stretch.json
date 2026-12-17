@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-neck-shoulder-stretch-m1",
+    "name": "肩こり・首ストレッチ 8分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "はじめの深呼吸",
+        "durationSeconds": 40,
+        "type": 2,
+        "description": "肩の力を抜いて、ゆっくり呼吸する"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "首を右へ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "右へゆっくり首を倒す。反動をつけない",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "首を左へ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "左へゆっくり首を倒す。反動をつけない",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "肩をすくめて落とす",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肩を耳に近づけ、ストンと力を抜いて落とす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "胸を開く",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両手を後ろで組み、胸を張って肩を後ろへ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "肩甲骨寄せ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両肘を後ろへ引き、肩甲骨を寄せる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "腕を回す",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両腕を大きくゆっくり回す",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "背伸び",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両手を組んで上へ伸ばし、背筋を伸ばす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "深呼吸",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "鼻から吸って、口からゆっくり吐く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-neck-shoulder-stretch-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "終わりの深呼吸",
+        "durationSeconds": 40,
+        "type": 2,
+        "description": "肩の力を抜いて、ゆっくり呼吸する"
+      }
+    ],
+    "description": "深呼吸40秒→8種目(各40秒+休憩10秒)→深呼吸40秒(合計8分)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

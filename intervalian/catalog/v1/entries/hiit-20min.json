@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-hiit-20min-m1",
+    "name": "HIIT脂肪燃焼 20分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-hiit-20min-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ウォームアップ",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "足踏みや腕回しで体を温める",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hiit-20min-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "ジャンピングジャック",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hiit-20min-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "ランジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "バーピー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "ロシアンツイスト",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座って上体を少し倒し、手を左右へ振る",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "ジャンピングジャック",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hiit-20min-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "ランジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "バーピー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "ロシアンツイスト",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座って上体を少し倒し、手を左右へ振る",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "ジャンピングジャック",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hiit-20min-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s28",
+        "orderIndex": 27,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s29",
+        "orderIndex": 28,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s30",
+        "orderIndex": 29,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s31",
+        "orderIndex": 30,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s32",
+        "orderIndex": 31,
+        "sourceTemplateId": null,
+        "name": "ランジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s33",
+        "orderIndex": 32,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s34",
+        "orderIndex": 33,
+        "sourceTemplateId": null,
+        "name": "バーピー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s35",
+        "orderIndex": 34,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s36",
+        "orderIndex": 35,
+        "sourceTemplateId": null,
+        "name": "ロシアンツイスト",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座って上体を少し倒し、手を左右へ振る",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s37",
+        "orderIndex": 36,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-hiit-20min-m1-s38",
+        "orderIndex": 37,
+        "sourceTemplateId": null,
+        "name": "クールダウン",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "歩いて呼吸を整え、軽く体を伸ばす"
+      }
+    ],
+    "description": "ウォームアップ1分→6種目(各40秒+休憩20秒)を3周→クールダウン1分(合計20分)。ジャンプが難しければ跳ばずに行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

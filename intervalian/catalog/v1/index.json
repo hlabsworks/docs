@@ -1,7 +1,459 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-05T00:00:00Z",
+  "updatedAt": "2026-12-17T00:00:00Z",
   "entries": [
+    {
+      "id": "tabata-basic",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "タバタ式ベーシック",
+        "en": "Tabata Basic"
+      },
+      "description": {
+        "ja": "準備10秒のあと、全力20秒と休憩10秒を8本。スクワット・腕立て伏せ・マウンテンクライマー・バーピーを2周する、短時間で追い込みたい人向けの4分メニューです。心臓に不安がある人は避けてください。体調に合わせて調整してください。",
+        "en": "After a 10-second get-ready, eight rounds of 20 seconds all-out and 10 seconds rest: squats, push-ups, mountain climbers, and burpees, twice through. A 4-minute menu for people who want a short, hard session. Avoid it if you have heart concerns. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "hiit"
+      ],
+      "category": "hiit",
+      "level": "advanced",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 250,
+      "language": "ja",
+      "entryPath": "entries/tabata-basic.json"
+    },
+    {
+      "id": "tabata-basic-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Tabata Basic"
+      },
+      "description": {
+        "en": "After a 10-second get-ready, eight rounds of 20 seconds all-out and 10 seconds rest: squats, push-ups, mountain climbers, and burpees, twice through. A 4-minute menu for people who want a short, hard session. Avoid it if you have heart concerns. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "hiit"
+      ],
+      "category": "hiit",
+      "level": "advanced",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 250,
+      "language": "en",
+      "translationOf": "tabata-basic",
+      "entryPath": "entries/tabata-basic-en.json"
+    },
+    {
+      "id": "hiit-20min",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "HIIT脂肪燃焼 20分",
+        "en": "HIIT Fat-Burn 20"
+      },
+      "description": {
+        "ja": "ウォームアップ1分のあと、6種目(各40秒+休憩20秒)を3周してクールダウン1分。宅トレ中級者向けの20分HIITです。体調に合わせて調整してください。",
+        "en": "A 1-minute warm-up, then 6 exercises (40 seconds each with 20 seconds rest) three times through, and a 1-minute cool-down. A 20-minute HIIT for intermediate home workouts. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "hiit",
+        "cardio"
+      ],
+      "category": "hiit",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 1200,
+      "language": "ja",
+      "entryPath": "entries/hiit-20min.json"
+    },
+    {
+      "id": "hiit-20min-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "HIIT Fat-Burn 20"
+      },
+      "description": {
+        "en": "A 1-minute warm-up, then 6 exercises (40 seconds each with 20 seconds rest) three times through, and a 1-minute cool-down. A 20-minute HIIT for intermediate home workouts. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "hiit",
+        "cardio"
+      ],
+      "category": "hiit",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 1200,
+      "language": "en",
+      "translationOf": "hiit-20min",
+      "entryPath": "entries/hiit-20min-en.json"
+    },
+    {
+      "id": "beginner-circuit-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "初心者サーキット 10分",
+        "en": "Beginner Circuit 10"
+      },
+      "description": {
+        "ja": "その場足踏みから首回しまで、30秒動いて30秒休む。8種目に最初の2種目をもう1周して10分。運動を始めたばかりの人向けです。痛みが出たら中止してください。体調に合わせて調整してください。",
+        "en": "Eight easy moves, 30 seconds each with 30 seconds rest, plus the first two again for 10 minutes. For people just starting to exercise. Stop if you feel pain. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/beginner-circuit-10.json"
+    },
+    {
+      "id": "beginner-circuit-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Beginner Circuit 10"
+      },
+      "description": {
+        "en": "Eight easy moves, 30 seconds each with 30 seconds rest, plus the first two again for 10 minutes. For people just starting to exercise. Stop if you feel pain. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "beginner-circuit-10",
+      "entryPath": "entries/beginner-circuit-10-en.json"
+    },
+    {
+      "id": "interval-walking-30",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "インターバルウォーキング 30分",
+        "en": "Interval Walking 30"
+      },
+      "description": {
+        "ja": "速歩3分とゆっくり歩き3分を5回繰り返す30分。運動不足の人や中高年の人向けです。速歩は息が弾むが会話はできる程度が目安です。体調に合わせて調整してください。",
+        "en": "Five rounds of 3 minutes brisk walking and 3 minutes easy walking, 30 minutes in total. For older adults and people who are out of practice with exercise. Brisk means breathing harder but still able to talk. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "cardio"
+      ],
+      "category": "cardio",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 1800,
+      "language": "ja",
+      "entryPath": "entries/interval-walking-30.json"
+    },
+    {
+      "id": "interval-walking-30-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Interval Walking 30"
+      },
+      "description": {
+        "en": "Five rounds of 3 minutes brisk walking and 3 minutes easy walking, 30 minutes in total. For older adults and people who are out of practice with exercise. Brisk means breathing harder but still able to talk. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "cardio"
+      ],
+      "category": "cardio",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 1800,
+      "language": "en",
+      "translationOf": "interval-walking-30",
+      "entryPath": "entries/interval-walking-30-en.json"
+    },
+    {
+      "id": "neck-shoulder-stretch",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "肩こり・首ストレッチ 8分",
+        "en": "Neck & Shoulder Stretch"
+      },
+      "description": {
+        "ja": "首を右へ・左へ、肩をすくめて落とす、胸を開くなど8種目を40秒ずつ。デスクワークの合間に首や肩まわりを動かしたい人向けの8分メニューです。体調に合わせて調整してください。",
+        "en": "Eight moves for 40 seconds each, from neck tilts and shoulder shrugs to opening the chest. An 8-minute menu for desk workers who want to move the neck and shoulders. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "mobility"
+      ],
+      "category": "stretch",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 480,
+      "language": "ja",
+      "entryPath": "entries/neck-shoulder-stretch.json"
+    },
+    {
+      "id": "neck-shoulder-stretch-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Neck & Shoulder Stretch"
+      },
+      "description": {
+        "en": "Eight moves for 40 seconds each, from neck tilts and shoulder shrugs to opening the chest. An 8-minute menu for desk workers who want to move the neck and shoulders. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "mobility"
+      ],
+      "category": "stretch",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 480,
+      "language": "en",
+      "translationOf": "neck-shoulder-stretch",
+      "entryPath": "entries/neck-shoulder-stretch-en.json"
+    },
+    {
+      "id": "morning-mobility-6",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "朝のモビリティ 6分",
+        "en": "Morning Mobility 6"
+      },
+      "description": {
+        "ja": "猫と牛のポーズ、股関節回し、足首回しなど6種目を40秒ずつ。起きてすぐに体をほぐしたい人向けの6分メニューです。体調に合わせて調整してください。",
+        "en": "Six moves for 40 seconds each, including cat-cow, hip circles, and ankle circles. A 6-minute menu for people who like to loosen up after getting out of bed. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "mobility"
+      ],
+      "category": "stretch",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 360,
+      "language": "ja",
+      "entryPath": "entries/morning-mobility-6.json"
+    },
+    {
+      "id": "morning-mobility-6-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Morning Mobility 6"
+      },
+      "description": {
+        "en": "Six moves for 40 seconds each, including cat-cow, hip circles, and ankle circles. A 6-minute menu for people who like to loosen up after getting out of bed. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "mobility"
+      ],
+      "category": "stretch",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 360,
+      "language": "en",
+      "translationOf": "morning-mobility-6",
+      "entryPath": "entries/morning-mobility-6-en.json"
+    },
+    {
+      "id": "core-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "コア10分",
+        "en": "Core 10"
+      },
+      "description": {
+        "ja": "プランク、デッドバグ、サイドプランク左右、バードドッグの5種目を40秒+休憩20秒で2周する10分。体幹に取り組みたい人向けです。体調に合わせて調整してください。",
+        "en": "Five core moves (plank, dead bug, side planks on each side, and bird dog), 40 seconds each with 20 seconds rest, twice through for 10 minutes. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/core-10.json"
+    },
+    {
+      "id": "core-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Core 10"
+      },
+      "description": {
+        "en": "Five core moves (plank, dead bug, side planks on each side, and bird dog), 40 seconds each with 20 seconds rest, twice through for 10 minutes. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "core-10",
+      "entryPath": "entries/core-10-en.json"
+    },
+    {
+      "id": "pomodoro-25-5",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ポモドーロ勉強 25/5",
+        "en": "Pomodoro Study 25/5"
+      },
+      "description": {
+        "ja": "25分の集中と5分の休憩を1回行う学習タイマー。受験や資格の勉強に取り組む人向けで、続けて使うときは繰り返して実行します。体調に合わせて調整してください。",
+        "en": "One round of 25 minutes of focus and 5 minutes of rest, for people studying for exams or certifications. Run it again to keep going. Adjust it to how you feel."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 1800,
+      "language": "ja",
+      "entryPath": "entries/pomodoro-25-5.json"
+    },
+    {
+      "id": "pomodoro-25-5-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Pomodoro Study 25/5"
+      },
+      "description": {
+        "en": "One round of 25 minutes of focus and 5 minutes of rest, for people studying for exams or certifications. Run it again to keep going. Adjust it to how you feel."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 1800,
+      "language": "en",
+      "translationOf": "pomodoro-25-5",
+      "entryPath": "entries/pomodoro-25-5-en.json"
+    },
+    {
+      "id": "exam-sprint-50-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "受験スプリント 50/10",
+        "en": "Exam Sprint 50/10"
+      },
+      "description": {
+        "ja": "50分の集中と10分の休憩。50分は過去問1セットの目安で、長時間の勉強に取り組む人向けです。体調に合わせて調整してください。",
+        "en": "50 minutes of focus and a 10-minute break. 50 minutes is a rough guide for one past-paper set, for people who study for long stretches. Adjust it to how you feel."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 3600,
+      "language": "ja",
+      "entryPath": "entries/exam-sprint-50-10.json"
+    },
+    {
+      "id": "exam-sprint-50-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Exam Sprint 50/10"
+      },
+      "description": {
+        "en": "50 minutes of focus and a 10-minute break. 50 minutes is a rough guide for one past-paper set, for people who study for long stretches. Adjust it to how you feel."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 3600,
+      "language": "en",
+      "translationOf": "exam-sprint-50-10",
+      "entryPath": "entries/exam-sprint-50-10-en.json"
+    },
+    {
+      "id": "sleep-stretch-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "睡眠前ストレッチ 10分",
+        "en": "Bedtime Stretch 10"
+      },
+      "description": {
+        "ja": "首回しから足首回しまで8種目を50秒ずつ行い、最後に深呼吸2分。就寝前にゆっくり体を動かしたい人向けの10分メニューです。体調に合わせて調整してください。",
+        "en": "Eight slow moves from neck rolls to ankle circles, 50 seconds each, ending with 2 minutes of deep breathing. A 10-minute menu for people who like to move gently before bed. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "mobility"
+      ],
+      "category": "stretch",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/sleep-stretch-10.json"
+    },
+    {
+      "id": "sleep-stretch-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Bedtime Stretch 10"
+      },
+      "description": {
+        "en": "Eight slow moves from neck rolls to ankle circles, 50 seconds each, ending with 2 minutes of deep breathing. A 10-minute menu for people who like to move gently before bed. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "mobility"
+      ],
+      "category": "stretch",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-17",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "sleep-stretch-10",
+      "entryPath": "entries/sleep-stretch-10-en.json"
+    },
     {
       "id": "study-morning-block",
       "type": "routine",

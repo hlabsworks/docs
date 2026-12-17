@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-core-10-m1",
+    "name": "コア10分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-core-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-core-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-core-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "デッドバグ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで腕と脚を上げ、対角の手足を伸ばす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-core-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-core-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "サイドプランク右",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "右肘をつき、体を横向きに一直線に保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-core-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-core-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "サイドプランク左",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "左肘をつき、体を横向きに一直線に保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-core-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-core-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "バードドッグ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "四つ這いで対角の腕と脚をまっすぐ伸ばす",
+        "illustrationId": "bird-dog-quadruped"
+      },
+      {
+        "id": "cat-core-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "5種目(各40秒+休憩20秒)を2周(合計10分)。腰が反ってつらいときは動作を小さくするか、種目を飛ばしてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

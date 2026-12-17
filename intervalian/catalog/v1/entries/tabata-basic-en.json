@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tabata-basic-m1",
+    "name": "Tabata Basic",
+    "sets": 2,
+    "prepareSeconds": 10,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tabata-basic-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Feet shoulder-width. Push your hips back and lower",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Push-ups",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Keep a straight line and bend your elbows. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Hands under shoulders; drive your knees to your chest in turn",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Burpees",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "Squat, hands down, come back up. Step it if too hard",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-tabata-basic-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "10 seconds to get ready, then 20 seconds all-out and 10 seconds rest across 4 exercises, twice (8 rounds). This is all-out exercise. Avoid it if you have heart concerns. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

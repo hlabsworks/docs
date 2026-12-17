@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-pomodoro-25-5-m1",
+    "name": "Pomodoro Study 25/5",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-pomodoro-25-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Focus",
+        "durationSeconds": 1500,
+        "type": 1,
+        "description": "Silence notifications and stick to one task",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-pomodoro-25-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "Look away from screens, stand up, sip some water"
+      }
+    ],
+    "description": "25 minutes of focus, then a 5-minute break (30 minutes in total). Look away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

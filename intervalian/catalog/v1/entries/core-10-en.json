@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-core-10-m1",
+    "name": "Core 10",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-core-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-core-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-core-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Dead bug",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On your back, extend opposite arm and leg, then switch",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-core-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-core-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Side plank (right)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Right elbow down; keep your body in one line",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-core-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-core-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Side plank (left)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Left elbow down; keep your body in one line",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-core-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-core-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Bird dog",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On hands and knees, extend opposite arm and leg",
+        "illustrationId": "bird-dog-quadruped"
+      },
+      {
+        "id": "cat-core-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "Five moves (40 seconds each with 20 seconds rest), twice through (10 minutes in total). If your lower back arches and hurts, make the move smaller or skip it. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+  }
+}

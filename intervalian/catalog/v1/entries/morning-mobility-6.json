@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-morning-mobility-6-m1",
+    "name": "朝のモビリティ 6分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-17T00:00:00Z",
+    "updatedAt": "2026-12-17T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-morning-mobility-6-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "はじめの深呼吸",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "ゆっくり呼吸して、体の感覚を確かめる"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "猫と牛のポーズ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "四つ這いで背中を丸め、次に反らす。息に合わせて",
+        "illustrationId": "cat-cow-quadruped"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "股関節回し",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両手を腰に当て、骨盤で大きく円を描く",
+        "illustrationId": "hip-circle-standing"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "足首回し",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "片足を軽く浮かせ、足首をゆっくり回す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "体側伸ばし",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "片手を上げて体を横に倒す。左右交互に",
+        "illustrationId": "side-bend-standing"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "肩回し",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肩を大きく後ろへ回す。力まずゆっくり",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "深呼吸",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "鼻から吸って、口からゆっくり吐く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-morning-mobility-6-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "終わりの深呼吸",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "ゆっくり呼吸して、体の感覚を確かめる"
+      }
+    ],
+    "description": "深呼吸30秒→6種目(各40秒+休憩10秒)→深呼吸30秒(合計6分)。起き抜けは体が硬いので、ゆっくり小さな動きから始めてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

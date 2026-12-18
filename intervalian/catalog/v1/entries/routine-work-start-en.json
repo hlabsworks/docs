@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-work-start-r1",
+    "name": "Work Start Routine",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-work-start-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-work-start-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-work-start-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-work-start-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-work-start-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-routine-work-start-m2",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-work-start-m1",
+      "name": "Posture Reset 3",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 5,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-work-start-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Neck side stretch",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "15 seconds each side. Keep your shoulders down",
+          "illustrationId": "neck-side-stretch"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "Shoulder rolls",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "Roll your shoulders in big circles backward",
+          "illustrationId": "arm-circles-standing"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "Chest opener",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "Clasp your hands behind you, open your chest, look up",
+          "illustrationId": "chest-stretch-doorway"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "Side bend",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "Reach one arm up and bend to the side, 15 seconds each",
+          "illustrationId": "side-bend-standing"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "Deep breaths",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "Breathe in through your nose, out slowly through your mouth"
+        }
+      ],
+      "description": "4 stretches (30 seconds each with 10 seconds rest), then 20 seconds of deep breathing (3 minutes in total). Can be done seated. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    },
+    {
+      "id": "cat-routine-work-start-gap",
+      "name": "Break 10 s",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-work-start-gap-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Drink some water and get ready for the next menu"
+        }
+      ],
+      "description": "A short break between the menus of this routine."
+    },
+    {
+      "id": "cat-routine-work-start-m2",
+      "name": "Pomodoro Study 25/5",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-work-start-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Focus",
+          "durationSeconds": 1500,
+          "type": 1,
+          "description": "Silence notifications and stick to one task",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-work-start-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 300,
+          "type": 2,
+          "description": "Look away from screens, stand up, sip some water"
+        }
+      ],
+      "description": "25 minutes of focus, then a 5-minute break (30 minutes in total). Look away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    }
+  ]
+}

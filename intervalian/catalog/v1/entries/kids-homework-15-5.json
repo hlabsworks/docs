@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-kids-homework-15-5-m1",
+    "name": "宿題集中 15/5",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-kids-homework-15-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "集中",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "宿題を1つ決めて取り組む。机の上は宿題だけに",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kids-homework-15-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "席を立って体を動かす。水を一口"
+      }
+    ],
+    "description": "集中15分→休憩5分(合計20分)。開始と休憩を音声で知らせます。"
+  }
+}

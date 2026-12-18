@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-balance-8-m1",
+    "name": "バランス訓練 転倒予防 8分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-balance-8-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "片脚立ち 右",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "右脚で立つ。壁や椅子に手を添えてよい",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "片脚立ち 左",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "左脚で立つ。壁や椅子に手を添えてよい",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "つま先立ち",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "かかとを上げてつま先立ち、ゆっくり下ろす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "かかと歩き",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "かかとで小さく歩く。壁の近くで行う",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      }
+    ],
+    "description": "4種目(各40秒+休憩20秒)を2周(合計8分)。椅子や壁の近くで行ってください。ふらついたら中止してください。無理をせず、痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

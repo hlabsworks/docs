@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-abs-8-m1",
+    "name": "腹筋集中 8分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-abs-8-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "クランチ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "膝を立てて仰向け。肩甲骨が浮くまで上体を起こす",
+        "illustrationId": "crunch-supine"
+      },
+      {
+        "id": "cat-abs-8-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-abs-8-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "レッグレイズ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで脚をそろえて上げ下げ。腰は床につけたまま",
+        "illustrationId": "leg-raise-supine"
+      },
+      {
+        "id": "cat-abs-8-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-abs-8-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ロシアンツイスト",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "座って上体を少し倒し、手を左右へ振る",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-abs-8-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-abs-8-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-abs-8-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "4種目(各40秒+休憩20秒)を2周(合計8分)。腰が反ってつらいときは動作を小さくしてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

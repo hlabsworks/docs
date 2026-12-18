@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-kids-homework-15-5-m1",
+    "name": "Homework Focus 15/5",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-kids-homework-15-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Focus",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "Pick one assignment and work on it. Only that on the desk",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kids-homework-15-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Break",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "Get up and move around. Have a sip of water"
+      }
+    ],
+    "description": "Focus for 15 minutes, then a 5-minute break (20 minutes in total). The start and the break are announced by voice."
+  }
+}

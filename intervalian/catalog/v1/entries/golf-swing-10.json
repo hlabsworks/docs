@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-golf-swing-10-m1",
+    "name": "ゴルフ素振り 10分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-golf-swing-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ハーフスイング",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "腰から腰の振り幅で、リズムよく素振り",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "クラブを置いて肩を回す"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "フルスイング ゆっくり",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "ゆっくり大きく振り、フィニッシュで止まる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "クラブを置いて肩を回す"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "フォーム確認 アドレス",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "鏡や窓で構えを確認。前傾と肩の向き",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "クラブを置いて肩を回す"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "フルスイング リズム",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "1、2、3のリズムで振る。力まない",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "クラブを置いて肩を回す"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "ターゲットを決めて素振り",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "目標を決め、方向を意識して振る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "クラブを置いて肩を回す"
+      }
+    ],
+    "description": "5種類(各40秒+休憩20秒)を2周(合計10分)。周囲に人や物がないことを確認してから振ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

@@ -1,0 +1,1371 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-voice-flashcards-en-50-m1",
+    "name": "Voice Flashcards: 50 English Words",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "apple",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "りんご",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "book",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "本",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "cat",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "猫",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "dog",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "犬",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "water",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "水",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "school",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "学校",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "friend",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "友達",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "time",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "時間",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "day",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "日",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s28",
+        "orderIndex": 27,
+        "sourceTemplateId": null,
+        "name": "night",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s29",
+        "orderIndex": 28,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s30",
+        "orderIndex": 29,
+        "sourceTemplateId": null,
+        "name": "夜",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s31",
+        "orderIndex": 30,
+        "sourceTemplateId": null,
+        "name": "morning",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s32",
+        "orderIndex": 31,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s33",
+        "orderIndex": 32,
+        "sourceTemplateId": null,
+        "name": "朝",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s34",
+        "orderIndex": 33,
+        "sourceTemplateId": null,
+        "name": "house",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s35",
+        "orderIndex": 34,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s36",
+        "orderIndex": 35,
+        "sourceTemplateId": null,
+        "name": "家",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s37",
+        "orderIndex": 36,
+        "sourceTemplateId": null,
+        "name": "car",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s38",
+        "orderIndex": 37,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s39",
+        "orderIndex": 38,
+        "sourceTemplateId": null,
+        "name": "車",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s40",
+        "orderIndex": 39,
+        "sourceTemplateId": null,
+        "name": "train",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s41",
+        "orderIndex": 40,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s42",
+        "orderIndex": 41,
+        "sourceTemplateId": null,
+        "name": "電車",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s43",
+        "orderIndex": 42,
+        "sourceTemplateId": null,
+        "name": "station",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s44",
+        "orderIndex": 43,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s45",
+        "orderIndex": 44,
+        "sourceTemplateId": null,
+        "name": "駅",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s46",
+        "orderIndex": 45,
+        "sourceTemplateId": null,
+        "name": "food",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s47",
+        "orderIndex": 46,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s48",
+        "orderIndex": 47,
+        "sourceTemplateId": null,
+        "name": "食べ物",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s49",
+        "orderIndex": 48,
+        "sourceTemplateId": null,
+        "name": "rice",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s50",
+        "orderIndex": 49,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s51",
+        "orderIndex": 50,
+        "sourceTemplateId": null,
+        "name": "ごはん",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s52",
+        "orderIndex": 51,
+        "sourceTemplateId": null,
+        "name": "fish",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s53",
+        "orderIndex": 52,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s54",
+        "orderIndex": 53,
+        "sourceTemplateId": null,
+        "name": "魚",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s55",
+        "orderIndex": 54,
+        "sourceTemplateId": null,
+        "name": "bird",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s56",
+        "orderIndex": 55,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s57",
+        "orderIndex": 56,
+        "sourceTemplateId": null,
+        "name": "鳥",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s58",
+        "orderIndex": 57,
+        "sourceTemplateId": null,
+        "name": "tree",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s59",
+        "orderIndex": 58,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s60",
+        "orderIndex": 59,
+        "sourceTemplateId": null,
+        "name": "木",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s61",
+        "orderIndex": 60,
+        "sourceTemplateId": null,
+        "name": "flower",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s62",
+        "orderIndex": 61,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s63",
+        "orderIndex": 62,
+        "sourceTemplateId": null,
+        "name": "花",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s64",
+        "orderIndex": 63,
+        "sourceTemplateId": null,
+        "name": "sun",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s65",
+        "orderIndex": 64,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s66",
+        "orderIndex": 65,
+        "sourceTemplateId": null,
+        "name": "太陽",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s67",
+        "orderIndex": 66,
+        "sourceTemplateId": null,
+        "name": "rain",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s68",
+        "orderIndex": 67,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s69",
+        "orderIndex": 68,
+        "sourceTemplateId": null,
+        "name": "雨",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s70",
+        "orderIndex": 69,
+        "sourceTemplateId": null,
+        "name": "snow",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s71",
+        "orderIndex": 70,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s72",
+        "orderIndex": 71,
+        "sourceTemplateId": null,
+        "name": "雪",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s73",
+        "orderIndex": 72,
+        "sourceTemplateId": null,
+        "name": "wind",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s74",
+        "orderIndex": 73,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s75",
+        "orderIndex": 74,
+        "sourceTemplateId": null,
+        "name": "風",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s76",
+        "orderIndex": 75,
+        "sourceTemplateId": null,
+        "name": "sea",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s77",
+        "orderIndex": 76,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s78",
+        "orderIndex": 77,
+        "sourceTemplateId": null,
+        "name": "海",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s79",
+        "orderIndex": 78,
+        "sourceTemplateId": null,
+        "name": "mountain",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s80",
+        "orderIndex": 79,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s81",
+        "orderIndex": 80,
+        "sourceTemplateId": null,
+        "name": "山",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s82",
+        "orderIndex": 81,
+        "sourceTemplateId": null,
+        "name": "river",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s83",
+        "orderIndex": 82,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s84",
+        "orderIndex": 83,
+        "sourceTemplateId": null,
+        "name": "川",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s85",
+        "orderIndex": 84,
+        "sourceTemplateId": null,
+        "name": "city",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s86",
+        "orderIndex": 85,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s87",
+        "orderIndex": 86,
+        "sourceTemplateId": null,
+        "name": "町",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s88",
+        "orderIndex": 87,
+        "sourceTemplateId": null,
+        "name": "road",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s89",
+        "orderIndex": 88,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s90",
+        "orderIndex": 89,
+        "sourceTemplateId": null,
+        "name": "道",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s91",
+        "orderIndex": 90,
+        "sourceTemplateId": null,
+        "name": "bridge",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s92",
+        "orderIndex": 91,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s93",
+        "orderIndex": 92,
+        "sourceTemplateId": null,
+        "name": "橋",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s94",
+        "orderIndex": 93,
+        "sourceTemplateId": null,
+        "name": "door",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s95",
+        "orderIndex": 94,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s96",
+        "orderIndex": 95,
+        "sourceTemplateId": null,
+        "name": "ドア",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s97",
+        "orderIndex": 96,
+        "sourceTemplateId": null,
+        "name": "window",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s98",
+        "orderIndex": 97,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s99",
+        "orderIndex": 98,
+        "sourceTemplateId": null,
+        "name": "窓",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s100",
+        "orderIndex": 99,
+        "sourceTemplateId": null,
+        "name": "room",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s101",
+        "orderIndex": 100,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s102",
+        "orderIndex": 101,
+        "sourceTemplateId": null,
+        "name": "部屋",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s103",
+        "orderIndex": 102,
+        "sourceTemplateId": null,
+        "name": "chair",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s104",
+        "orderIndex": 103,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s105",
+        "orderIndex": 104,
+        "sourceTemplateId": null,
+        "name": "椅子",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s106",
+        "orderIndex": 105,
+        "sourceTemplateId": null,
+        "name": "table",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s107",
+        "orderIndex": 106,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s108",
+        "orderIndex": 107,
+        "sourceTemplateId": null,
+        "name": "テーブル",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s109",
+        "orderIndex": 108,
+        "sourceTemplateId": null,
+        "name": "key",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s110",
+        "orderIndex": 109,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s111",
+        "orderIndex": 110,
+        "sourceTemplateId": null,
+        "name": "鍵",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s112",
+        "orderIndex": 111,
+        "sourceTemplateId": null,
+        "name": "money",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s113",
+        "orderIndex": 112,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s114",
+        "orderIndex": 113,
+        "sourceTemplateId": null,
+        "name": "お金",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s115",
+        "orderIndex": 114,
+        "sourceTemplateId": null,
+        "name": "letter",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s116",
+        "orderIndex": 115,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s117",
+        "orderIndex": 116,
+        "sourceTemplateId": null,
+        "name": "手紙",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s118",
+        "orderIndex": 117,
+        "sourceTemplateId": null,
+        "name": "music",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s119",
+        "orderIndex": 118,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s120",
+        "orderIndex": 119,
+        "sourceTemplateId": null,
+        "name": "音楽",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s121",
+        "orderIndex": 120,
+        "sourceTemplateId": null,
+        "name": "song",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s122",
+        "orderIndex": 121,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s123",
+        "orderIndex": 122,
+        "sourceTemplateId": null,
+        "name": "歌",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s124",
+        "orderIndex": 123,
+        "sourceTemplateId": null,
+        "name": "movie",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s125",
+        "orderIndex": 124,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s126",
+        "orderIndex": 125,
+        "sourceTemplateId": null,
+        "name": "映画",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s127",
+        "orderIndex": 126,
+        "sourceTemplateId": null,
+        "name": "picture",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s128",
+        "orderIndex": 127,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s129",
+        "orderIndex": 128,
+        "sourceTemplateId": null,
+        "name": "絵",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s130",
+        "orderIndex": 129,
+        "sourceTemplateId": null,
+        "name": "story",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s131",
+        "orderIndex": 130,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s132",
+        "orderIndex": 131,
+        "sourceTemplateId": null,
+        "name": "物語",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s133",
+        "orderIndex": 132,
+        "sourceTemplateId": null,
+        "name": "question",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s134",
+        "orderIndex": 133,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s135",
+        "orderIndex": 134,
+        "sourceTemplateId": null,
+        "name": "質問",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s136",
+        "orderIndex": 135,
+        "sourceTemplateId": null,
+        "name": "answer",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s137",
+        "orderIndex": 136,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s138",
+        "orderIndex": 137,
+        "sourceTemplateId": null,
+        "name": "答え",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s139",
+        "orderIndex": 138,
+        "sourceTemplateId": null,
+        "name": "word",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s140",
+        "orderIndex": 139,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s141",
+        "orderIndex": 140,
+        "sourceTemplateId": null,
+        "name": "言葉",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s142",
+        "orderIndex": 141,
+        "sourceTemplateId": null,
+        "name": "language",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s143",
+        "orderIndex": 142,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s144",
+        "orderIndex": 143,
+        "sourceTemplateId": null,
+        "name": "言語",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s145",
+        "orderIndex": 144,
+        "sourceTemplateId": null,
+        "name": "country",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s146",
+        "orderIndex": 145,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s147",
+        "orderIndex": 146,
+        "sourceTemplateId": null,
+        "name": "国",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s148",
+        "orderIndex": 147,
+        "sourceTemplateId": null,
+        "name": "world",
+        "durationSeconds": 5,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s149",
+        "orderIndex": 148,
+        "sourceTemplateId": null,
+        "name": "Think",
+        "durationSeconds": 3,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-voice-flashcards-en-50-m1-s150",
+        "orderIndex": 149,
+        "sourceTemplateId": null,
+        "name": "世界",
+        "durationSeconds": 4,
+        "type": 1,
+        "illustrationId": null
+      }
+    ],
+    "description": "Fifty flashcards read aloud: the English word, 3 seconds to think, then the Japanese meaning (10 minutes in total). Works without looking at the screen. The 50 words are basic vocabulary. Turn the voice guide on."
+  }
+}

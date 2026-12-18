@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-study-full-r1",
+    "name": "Study Full Set (Pomodoro x4)",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-study-full-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-study-full-m1",
+        "setsOverride": 4
+      },
+      {
+        "id": "cat-routine-study-full-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-study-full-m2",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-study-full-m1",
+      "name": "Pomodoro Study 25/5",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-study-full-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Focus",
+          "durationSeconds": 1500,
+          "type": 1,
+          "description": "Silence notifications and stick to one task",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-study-full-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 300,
+          "type": 2,
+          "description": "Look away from screens, stand up, sip some water"
+        }
+      ],
+      "description": "25 minutes of focus, then a 5-minute break (30 minutes in total). Look away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    },
+    {
+      "id": "cat-routine-study-full-m2",
+      "name": "Long break 20",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-study-full-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Break",
+          "durationSeconds": 1200,
+          "type": 2,
+          "description": "Leave your desk and move around. A meal or a walk is fine too"
+        }
+      ],
+      "description": "The long break after four Pomodoros."
+    }
+  ]
+}

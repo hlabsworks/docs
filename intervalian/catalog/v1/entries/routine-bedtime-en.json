@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-bedtime-r1",
+    "name": "Bedtime Routine",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-bedtime-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-bedtime-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-bedtime-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-bedtime-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-bedtime-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-routine-bedtime-m2",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-bedtime-m1",
+      "name": "Bedtime Stretch 10",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-bedtime-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Neck rolls",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "Roll your neck slowly, within a pain-free range",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "Release the shoulders",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "Raise the shoulders slightly, then let go as you exhale",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "Forward fold",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "Stand and fold forward as you exhale. Soft knees are fine",
+          "illustrationId": "hamstring-fold-standing"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "Wide-leg fold",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "Sit with legs apart and fold forward with a long back",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "Knee hug",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "On your back, hug both knees toward your chest",
+          "illustrationId": "knee-hug-supine"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "Twist (right)",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "On your back, drop knees to the right, face the other way",
+          "illustrationId": "supine-twist"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "Twist (left)",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "On your back, drop knees to the left, face the other way",
+          "illustrationId": "supine-twist"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "Ankle circles",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "Rotate each ankle slowly, both sides",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s16",
+          "orderIndex": 15,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Catch your breath"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s17",
+          "orderIndex": 16,
+          "sourceTemplateId": null,
+          "name": "Deep breathing",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "Close your eyes and breathe out slowly and fully"
+        }
+      ],
+      "description": "8 moves (50 seconds each with 10 seconds rest), then 2 minutes of deep breathing (10 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+    },
+    {
+      "id": "cat-routine-bedtime-gap",
+      "name": "Break 10 s",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-bedtime-gap-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Rest",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "Drink some water and get ready for the next menu"
+        }
+      ],
+      "description": "A short break between the menus of this routine."
+    },
+    {
+      "id": "cat-routine-bedtime-m2",
+      "name": "4-7-8 Breathing",
+      "sets": 10,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-bedtime-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "Inhale",
+          "durationSeconds": 4,
+          "type": 1,
+          "description": "Breathe in through your nose for 4 seconds",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "Hold",
+          "durationSeconds": 7,
+          "type": 2,
+          "description": "Hold for 7 seconds. Shorten it if it feels hard"
+        },
+        {
+          "id": "cat-routine-bedtime-m2-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "Exhale",
+          "durationSeconds": 8,
+          "type": 1,
+          "description": "Breathe out slowly through your mouth for 8 seconds",
+          "illustrationId": null
+        }
+      ],
+      "description": "Inhale 4 seconds, hold 7, exhale 8, 10 times (3 minutes 10 seconds in total). If the hold feels hard, shorten it to inhale 2, hold 3, exhale 4. Stop and breathe normally if you feel dizzy. Adjust it to how you feel."
+    }
+  ]
+}

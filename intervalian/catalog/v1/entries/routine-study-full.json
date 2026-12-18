@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-study-full-r1",
+    "name": "勉強フルセット（ポモドーロ×4）",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-study-full-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-study-full-m1",
+        "setsOverride": 4
+      },
+      {
+        "id": "cat-routine-study-full-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-study-full-m2",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-study-full-m1",
+      "name": "ポモドーロ勉強 25/5",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-study-full-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "集中",
+          "durationSeconds": 1500,
+          "type": 1,
+          "description": "通知を切り、1つの課題に絞って取り組む",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-study-full-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 300,
+          "type": 2,
+          "description": "画面から目を離して、席を立つ。水を一口"
+        }
+      ],
+      "description": "集中25分→休憩5分(合計30分)。休憩中は画面から目を離しましょう。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-study-full-m2",
+      "name": "長休憩 20分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-study-full-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 1200,
+          "type": 2,
+          "description": "席を離れて体を動かす。食事や散歩もよい"
+        }
+      ],
+      "description": "ポモドーロ4回のあとの長い休憩です。"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-desk-reset-3-m1",
+    "name": "Posture Reset 3",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 5,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-desk-reset-3-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Neck side stretch",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "15 seconds each side. Keep your shoulders down",
+        "illustrationId": "neck-side-stretch"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Shoulder rolls",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Roll your shoulders in big circles backward",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Chest opener",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Clasp your hands behind you, open your chest, look up",
+        "illustrationId": "chest-stretch-doorway"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Side bend",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Reach one arm up and bend to the side, 15 seconds each",
+        "illustrationId": "side-bend-standing"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-desk-reset-3-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Deep breaths",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Breathe in through your nose, out slowly through your mouth"
+      }
+    ],
+    "description": "4 stretches (30 seconds each with 10 seconds rest), then 20 seconds of deep breathing (3 minutes in total). Can be done seated. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

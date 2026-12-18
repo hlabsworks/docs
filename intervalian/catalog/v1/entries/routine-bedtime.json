@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-bedtime-r1",
+    "name": "就寝前ルーティン",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-bedtime-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-bedtime-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-bedtime-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-bedtime-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-bedtime-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-routine-bedtime-m2",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-bedtime-m1",
+      "name": "睡眠前ストレッチ 10分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-bedtime-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "首回し",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "首をゆっくり大きく回す。痛みのない範囲で",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "肩の力を抜く",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "肩を軽く上げて、息を吐きながら力を抜く",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "前屈",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "立って息を吐きながら前へ。膝は軽く曲げてよい",
+          "illustrationId": "hamstring-fold-standing"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "開脚前屈",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "脚を開いて座り、背中を伸ばして上体を前へ倒す",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "仰向け膝抱え",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "仰向けで両膝を抱え、胸に引き寄せる",
+          "illustrationId": "knee-hug-supine"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "ねじり右",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "仰向けで膝を右へ倒し、顔は反対へ向ける",
+          "illustrationId": "supine-twist"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "ねじり左",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "仰向けで膝を左へ倒し、顔は反対へ向ける",
+          "illustrationId": "supine-twist"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "足首回し",
+          "durationSeconds": 50,
+          "type": 1,
+          "description": "足首をゆっくり回す。左右とも行う",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s16",
+          "orderIndex": 15,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-bedtime-m1-s17",
+          "orderIndex": 16,
+          "sourceTemplateId": null,
+          "name": "深呼吸",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "目を閉じて、ゆっくり長く息を吐く"
+        }
+      ],
+      "description": "8種目(各50秒+休憩10秒)→深呼吸2分(合計10分)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-bedtime-gap",
+      "name": "合間の休憩 10秒",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-bedtime-gap-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "水を飲んで次のメニューに備える"
+        }
+      ],
+      "description": "メニューの合間の休憩です。"
+    },
+    {
+      "id": "cat-routine-bedtime-m2",
+      "name": "4-7-8呼吸 就寝前",
+      "sets": 10,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-bedtime-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "吸う",
+          "durationSeconds": 4,
+          "type": 1,
+          "description": "鼻から4秒かけて吸う",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-bedtime-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "止める",
+          "durationSeconds": 7,
+          "type": 2,
+          "description": "7秒止める。苦しければ短くてよい"
+        },
+        {
+          "id": "cat-routine-bedtime-m2-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "吐く",
+          "durationSeconds": 8,
+          "type": 1,
+          "description": "口から8秒かけてゆっくり吐く",
+          "illustrationId": null
+        }
+      ],
+      "description": "吸う4秒→止める7秒→吐く8秒を10回(合計3分10秒)。止める時間が苦しい人は吸う2秒・止める3秒・吐く4秒に短くしてください。めまいを感じたら中止し、普段の呼吸に戻ってください。体調に合わせて調整してください。"
+    }
+  ]
+}

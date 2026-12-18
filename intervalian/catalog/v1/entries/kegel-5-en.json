@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-kegel-5-m1",
+    "name": "Pelvic Floor Training 5",
+    "sets": 30,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-kegel-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      }
+    ],
+    "description": "Tighten for 5 seconds and release for 5 seconds, 30 times (5 minutes in total). Keep breathing and keep your stomach and legs relaxed. Stop if you feel pain or discomfort, and talk to a healthcare professional about any symptoms that concern you. Adjust it to how you feel."
+  }
+}

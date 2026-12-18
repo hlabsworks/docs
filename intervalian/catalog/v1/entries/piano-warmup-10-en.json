@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-piano-warmup-10-m1",
+    "name": "Piano Finger Warm-Up 10",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-piano-warmup-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Five-finger scales",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "C to G, one hand at a time, slowly up and down",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest your hands on your lap and relax"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Hanon-style patterns",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Play the same pattern with both hands, moving up by half steps",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest your hands on your lap and relax"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Arpeggios",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Play broken chords slowly with an even tone",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest your hands on your lap and relax"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Octaves",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Keep your wrist loose and play octaves slowly",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest your hands on your lap and relax"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Thumb-under crossings",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Scales with thumb-under crossings, both hands, slowly",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest your hands on your lap and relax"
+      }
+    ],
+    "description": "5 exercises (40 seconds each with 20 seconds rest) twice through (10 minutes in total). Stop if your wrists or fingers hurt. Adjust it to how you feel."
+  }
+}

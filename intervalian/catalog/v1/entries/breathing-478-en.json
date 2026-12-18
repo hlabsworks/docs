@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-breathing-478-m1",
+    "name": "4-7-8 Breathing",
+    "sets": 10,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-breathing-478-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Inhale",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "Breathe in through your nose for 4 seconds",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-breathing-478-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Hold",
+        "durationSeconds": 7,
+        "type": 2,
+        "description": "Hold for 7 seconds. Shorten it if it feels hard"
+      },
+      {
+        "id": "cat-breathing-478-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Exhale",
+        "durationSeconds": 8,
+        "type": 1,
+        "description": "Breathe out slowly through your mouth for 8 seconds",
+        "illustrationId": null
+      }
+    ],
+    "description": "Inhale 4 seconds, hold 7, exhale 8, 10 times (3 minutes 10 seconds in total). If the hold feels hard, shorten it to inhale 2, hold 3, exhale 4. Stop and breathe normally if you feel dizzy. Adjust it to how you feel."
+  }
+}

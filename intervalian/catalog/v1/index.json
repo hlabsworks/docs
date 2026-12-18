@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-17T00:00:00Z",
+  "updatedAt": "2026-12-18T00:00:00Z",
   "entries": [
     {
       "id": "newyear-reset-hiit-15",
@@ -907,6 +907,1170 @@
       "language": "en",
       "translationOf": "tidy-up-15",
       "entryPath": "entries/tidy-up-15-en.json"
+    },
+    {
+      "id": "boxing-rounds-6",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ボクシング 3分×6ラウンド",
+        "en": "Boxing 3min x6 Rounds"
+      },
+      "description": {
+        "ja": "3分×6ラウンドのボクシング練習。ラウンドごとにジャブ中心、コンビネーション、ディフェンスとテーマを音声で案内します。シャドーボクシングで続けたい人向けです。体調に合わせて調整してください。",
+        "en": "Six 3-minute boxing rounds with a theme announced for each: jab focus, combinations, defense and footwork. For people who want to keep up shadow boxing. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "sports",
+        "cardio"
+      ],
+      "category": "sports",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1470,
+      "language": "ja",
+      "entryPath": "entries/boxing-rounds-6.json"
+    },
+    {
+      "id": "boxing-rounds-6-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Boxing 3min x6 Rounds"
+      },
+      "description": {
+        "en": "Six 3-minute boxing rounds with a theme announced for each: jab focus, combinations, defense and footwork. For people who want to keep up shadow boxing. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "sports",
+        "cardio"
+      ],
+      "category": "sports",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1470,
+      "language": "en",
+      "translationOf": "boxing-rounds-6",
+      "entryPath": "entries/boxing-rounds-6-en.json"
+    },
+    {
+      "id": "abs-8",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "腹筋集中 8分",
+        "en": "Abs Focus 8"
+      },
+      "description": {
+        "ja": "クランチ、レッグレイズ、ロシアンツイスト、プランクの4種目を2周する8分の腹筋メニュー。お腹まわりを集中的に動かしたい人向けです。体調に合わせて調整してください。",
+        "en": "An 8-minute abs menu: crunches, leg raises, Russian twists and plank, twice through. For people who want to focus on their midsection. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 480,
+      "language": "ja",
+      "entryPath": "entries/abs-8.json"
+    },
+    {
+      "id": "abs-8-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Abs Focus 8"
+      },
+      "description": {
+        "en": "An 8-minute abs menu: crunches, leg raises, Russian twists and plank, twice through. For people who want to focus on their midsection. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 480,
+      "language": "en",
+      "translationOf": "abs-8",
+      "entryPath": "entries/abs-8-en.json"
+    },
+    {
+      "id": "glutes-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "お尻トレ 10分",
+        "en": "Glutes 10"
+      },
+      "description": {
+        "ja": "グルートブリッジ、ドンキーキック、ファイアハイドラント、スクワットを2周する10分。お尻まわりを動かしたい人向けです。体調に合わせて調整してください。",
+        "en": "A 10-minute glute menu: glute bridges, donkey kicks, fire hydrants and squats, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/glutes-10.json"
+    },
+    {
+      "id": "glutes-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Glutes 10"
+      },
+      "description": {
+        "en": "A 10-minute glute menu: glute bridges, donkey kicks, fire hydrants and squats, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "glutes-10",
+      "entryPath": "entries/glutes-10-en.json"
+    },
+    {
+      "id": "arms-shoulders-8",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "二の腕・肩 8分",
+        "en": "Arms & Shoulders 8"
+      },
+      "description": {
+        "ja": "椅子ディップス、パイクプッシュアップ、肩タップ、プランクの4種目を2周する8分。二の腕と肩まわりを動かしたい人向けです。体調に合わせて調整してください。",
+        "en": "An 8-minute arms and shoulders menu: chair dips, pike push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 480,
+      "language": "ja",
+      "entryPath": "entries/arms-shoulders-8.json"
+    },
+    {
+      "id": "arms-shoulders-8-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Arms & Shoulders 8"
+      },
+      "description": {
+        "en": "An 8-minute arms and shoulders menu: chair dips, pike push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "strength"
+      ],
+      "category": "strength",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 480,
+      "language": "en",
+      "translationOf": "arms-shoulders-8",
+      "entryPath": "entries/arms-shoulders-8-en.json"
+    },
+    {
+      "id": "fullbody-30",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "全身宅トレ 30分",
+        "en": "Full-Body Home Workout 30"
+      },
+      "description": {
+        "ja": "ウォームアップのあと、下半身・上半身・体幹・有酸素の24種目(各45秒+休憩15秒)を巡回してクールダウンする30分。器具なしで全身を動かしたい中級者向けです。体調に合わせて調整してください。",
+        "en": "A 30-minute home workout: warm-up, 24 exercises cycling through lower body, upper body, core and cardio (45 seconds each with 15 seconds rest), then a cool-down. For intermediate home workouts with no equipment. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "hiit",
+        "strength",
+        "cardio"
+      ],
+      "category": "hiit",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1800,
+      "language": "ja",
+      "entryPath": "entries/fullbody-30.json"
+    },
+    {
+      "id": "fullbody-30-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Full-Body Home Workout 30"
+      },
+      "description": {
+        "en": "A 30-minute home workout: warm-up, 24 exercises cycling through lower body, upper body, core and cardio (45 seconds each with 15 seconds rest), then a cool-down. For intermediate home workouts with no equipment. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "hiit",
+        "strength",
+        "cardio"
+      ],
+      "category": "hiit",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1800,
+      "language": "en",
+      "translationOf": "fullbody-30",
+      "entryPath": "entries/fullbody-30-en.json"
+    },
+    {
+      "id": "running-drills-15",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ランニング ドリル 15分",
+        "en": "Running Drills 15"
+      },
+      "description": {
+        "ja": "ウォームアップのあと、もも上げ、バウンディング、スキップ、流しのドリルを9本(各30秒+休憩30秒)行ってクールダウンする15分。ランニングのフォームづくりに取り組む人向けです。体調に合わせて調整してください。",
+        "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, bounding, skips and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "sports",
+        "cardio"
+      ],
+      "category": "sports",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 900,
+      "language": "ja",
+      "entryPath": "entries/running-drills-15.json"
+    },
+    {
+      "id": "running-drills-15-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Running Drills 15"
+      },
+      "description": {
+        "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, bounding, skips and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
+      },
+      "tags": [
+        "sports",
+        "cardio"
+      ],
+      "category": "sports",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 900,
+      "language": "en",
+      "translationOf": "running-drills-15",
+      "entryPath": "entries/running-drills-15-en.json"
+    },
+    {
+      "id": "voice-flashcards-en-50",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "音声暗記 英単語50 10分",
+        "en": "Voice Flashcards: 50 English Words"
+      },
+      "description": {
+        "ja": "英単語を音声で読み上げ、3秒考えてから意味を読み上げる一問一答を50語。画面を見ずに暗記したい人向けです。音声ガイドをオンにして使ってください。",
+        "en": "Fifty English words read aloud, 3 seconds to think, then the Japanese meaning. For people who want to memorize vocabulary without looking at the screen. Turn the voice guide on."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/voice-flashcards-en-50.json"
+    },
+    {
+      "id": "voice-flashcards-en-50-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Voice Flashcards: 50 English Words"
+      },
+      "description": {
+        "en": "Fifty English words read aloud, 3 seconds to think, then the Japanese meaning. For people who want to memorize vocabulary without looking at the screen. Turn the voice guide on."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "voice-flashcards-en-50",
+      "entryPath": "entries/voice-flashcards-en-50-en.json"
+    },
+    {
+      "id": "shadowing-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "シャドーイング練習 10分",
+        "en": "Shadowing Practice 10"
+      },
+      "description": {
+        "ja": "英文8文を聞いて繰り返すシャドーイングを3周する10分。英語の発話練習を刻んで続けたい人向けです。音声ガイドをオンにして使ってください。",
+        "en": "Ten minutes of shadowing: eight English sentences to listen to and repeat, three times through. For people who want timed speaking practice. Turn the voice guide on."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/shadowing-10.json"
+    },
+    {
+      "id": "shadowing-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Shadowing Practice 10"
+      },
+      "description": {
+        "en": "Ten minutes of shadowing: eight English sentences to listen to and repeat, three times through. For people who want timed speaking practice. Turn the voice guide on."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "shadowing-10",
+      "entryPath": "entries/shadowing-10-en.json"
+    },
+    {
+      "id": "piano-warmup-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ピアノ指ウォームアップ 10分",
+        "en": "Piano Finger Warm-Up 10"
+      },
+      "description": {
+        "ja": "5本指スケール、アルペジオ、オクターブ、指くぐりなど5種類を2周する10分の指ならし。ピアノ練習の前に手を温めたい人向けです。体調に合わせて調整してください。",
+        "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves, thumb-under crossings and more, twice through. For pianists who want to warm up before practice. Adjust it to how you feel."
+      },
+      "tags": [
+        "music"
+      ],
+      "category": "music",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/piano-warmup-10.json"
+    },
+    {
+      "id": "piano-warmup-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Piano Finger Warm-Up 10"
+      },
+      "description": {
+        "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves, thumb-under crossings and more, twice through. For pianists who want to warm up before practice. Adjust it to how you feel."
+      },
+      "tags": [
+        "music"
+      ],
+      "category": "music",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "piano-warmup-10",
+      "entryPath": "entries/piano-warmup-10-en.json"
+    },
+    {
+      "id": "kegel-5",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "骨盤底筋トレーニング 5分",
+        "en": "Pelvic Floor Training 5"
+      },
+      "description": {
+        "ja": "締める5秒と緩める5秒を30回繰り返す5分の骨盤底筋トレーニング。座ったまま音声の合図で取り組みたい人向けです。痛みや違和感があれば中止してください。",
+        "en": "Five minutes of pelvic floor training: tighten for 5 seconds and release for 5 seconds, 30 times. For people who want voice cues while seated. Stop if you feel pain or discomfort."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 300,
+      "language": "ja",
+      "entryPath": "entries/kegel-5.json"
+    },
+    {
+      "id": "kegel-5-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Pelvic Floor Training 5"
+      },
+      "description": {
+        "en": "Five minutes of pelvic floor training: tighten for 5 seconds and release for 5 seconds, 30 times. For people who want voice cues while seated. Stop if you feel pain or discomfort."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 300,
+      "language": "en",
+      "translationOf": "kegel-5",
+      "entryPath": "entries/kegel-5-en.json"
+    },
+    {
+      "id": "balance-8",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "バランス訓練 転倒予防 8分",
+        "en": "Balance Training 8"
+      },
+      "description": {
+        "ja": "片脚立ち、つま先立ち、かかと歩きを2周する8分のバランス訓練。椅子や壁の近くで行ってください。ふらついたら中止してください。足腰のバランスづくりに取り組む人向けです。",
+        "en": "Eight minutes of balance training: single-leg stands, heel raises and heel walking, twice through. Do this next to a chair or a wall. Stop if you feel unsteady. For people working on their balance."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 480,
+      "language": "ja",
+      "entryPath": "entries/balance-8.json"
+    },
+    {
+      "id": "balance-8-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Balance Training 8"
+      },
+      "description": {
+        "en": "Eight minutes of balance training: single-leg stands, heel raises and heel walking, twice through. Do this next to a chair or a wall. Stop if you feel unsteady. For people working on their balance."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 480,
+      "language": "en",
+      "translationOf": "balance-8",
+      "entryPath": "entries/balance-8-en.json"
+    },
+    {
+      "id": "toothbrush-2",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "歯磨きガイド 2分",
+        "en": "Toothbrushing Guide 2"
+      },
+      "description": {
+        "ja": "右上から左下まで4か所を30秒ずつ音声で案内する2分の歯磨きガイド。磨き残しなく2分磨きたい人向けです。",
+        "en": "A 2-minute toothbrushing guide that announces four areas, 30 seconds each, from upper right to lower left. For people who want to brush a full two minutes without missing a spot."
+      },
+      "tags": [
+        "life"
+      ],
+      "category": "life",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 120,
+      "language": "ja",
+      "entryPath": "entries/toothbrush-2.json"
+    },
+    {
+      "id": "toothbrush-2-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Toothbrushing Guide 2"
+      },
+      "description": {
+        "en": "A 2-minute toothbrushing guide that announces four areas, 30 seconds each, from upper right to lower left. For people who want to brush a full two minutes without missing a spot."
+      },
+      "tags": [
+        "life"
+      ],
+      "category": "life",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 120,
+      "language": "en",
+      "translationOf": "toothbrush-2",
+      "entryPath": "entries/toothbrush-2-en.json"
+    },
+    {
+      "id": "box-breathing-4",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ボックス呼吸 4分",
+        "en": "Box Breathing 4"
+      },
+      "description": {
+        "ja": "吸う・止める・吐く・止めるを4秒ずつ15回繰り返す4分の呼吸メニュー。集中前や緊張したときに呼吸を整えたい人向けです。体調に合わせて調整してください。",
+        "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. Adjust it to how you feel."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 240,
+      "language": "ja",
+      "entryPath": "entries/box-breathing-4.json"
+    },
+    {
+      "id": "box-breathing-4-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Box Breathing 4"
+      },
+      "description": {
+        "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. Adjust it to how you feel."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 240,
+      "language": "en",
+      "translationOf": "box-breathing-4",
+      "entryPath": "entries/box-breathing-4-en.json"
+    },
+    {
+      "id": "breathing-478",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "4-7-8呼吸 就寝前",
+        "en": "4-7-8 Breathing"
+      },
+      "description": {
+        "ja": "吸う4秒、止める7秒、吐く8秒を10回繰り返す就寝前の呼吸メニュー。寝る前に呼吸を落ち着けたい人向けです。体調に合わせて調整してください。",
+        "en": "A bedtime breathing menu: inhale 4 seconds, hold 7, exhale 8, 10 times. For people who want to calm their breathing before sleep. Adjust it to how you feel."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 190,
+      "language": "ja",
+      "entryPath": "entries/breathing-478.json"
+    },
+    {
+      "id": "breathing-478-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "4-7-8 Breathing"
+      },
+      "description": {
+        "en": "A bedtime breathing menu: inhale 4 seconds, hold 7, exhale 8, 10 times. For people who want to calm their breathing before sleep. Adjust it to how you feel."
+      },
+      "tags": [
+        "health"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 190,
+      "language": "en",
+      "translationOf": "breathing-478",
+      "entryPath": "entries/breathing-478-en.json"
+    },
+    {
+      "id": "speech-1min-9",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "1分スピーチ練習 9分",
+        "en": "One-Minute Speech Practice 9"
+      },
+      "description": {
+        "ja": "テーマに沿って1分話し、30秒振り返るを6回繰り返す9分。プレゼンや面接の練習をしたい人向けです。",
+        "en": "Nine minutes of speaking practice: talk on a given topic for 1 minute, then review for 30 seconds, 6 times. For people preparing for presentations or interviews."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 540,
+      "language": "ja",
+      "entryPath": "entries/speech-1min-9.json"
+    },
+    {
+      "id": "speech-1min-9-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "One-Minute Speech Practice 9"
+      },
+      "description": {
+        "en": "Nine minutes of speaking practice: talk on a given topic for 1 minute, then review for 30 seconds, 6 times. For people preparing for presentations or interviews."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 540,
+      "language": "en",
+      "translationOf": "speech-1min-9",
+      "entryPath": "entries/speech-1min-9-en.json"
+    },
+    {
+      "id": "kids-homework-15-5",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "宿題集中 15/5",
+        "en": "Homework Focus 15/5"
+      },
+      "description": {
+        "ja": "集中15分と休憩5分を音声で区切る宿題タイマー。子供の宿題時間を区切りたい保護者向けです。",
+        "en": "A homework timer that announces 15 minutes of focus and a 5-minute break. For parents who want to structure their child's homework time."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1200,
+      "language": "ja",
+      "entryPath": "entries/kids-homework-15-5.json"
+    },
+    {
+      "id": "kids-homework-15-5-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Homework Focus 15/5"
+      },
+      "description": {
+        "en": "A homework timer that announces 15 minutes of focus and a 5-minute break. For parents who want to structure their child's homework time."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1200,
+      "language": "en",
+      "translationOf": "kids-homework-15-5",
+      "entryPath": "entries/kids-homework-15-5-en.json"
+    },
+    {
+      "id": "golf-swing-10",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ゴルフ素振り 10分",
+        "en": "Golf Swing Practice 10"
+      },
+      "description": {
+        "ja": "ハーフスイング、フルスイング、フォーム確認を2周する10分の素振りメニュー。自宅や練習場で素振りを習慣にしたい人向けです。周囲の安全を確認してください。",
+        "en": "A 10-minute swing practice: half swings, full swings and form checks, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."
+      },
+      "tags": [
+        "sports"
+      ],
+      "category": "sports",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "ja",
+      "entryPath": "entries/golf-swing-10.json"
+    },
+    {
+      "id": "golf-swing-10-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Golf Swing Practice 10"
+      },
+      "description": {
+        "en": "A 10-minute swing practice: half swings, full swings and form checks, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."
+      },
+      "tags": [
+        "sports"
+      ],
+      "category": "sports",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 600,
+      "language": "en",
+      "translationOf": "golf-swing-10",
+      "entryPath": "entries/golf-swing-10-en.json"
+    },
+    {
+      "id": "desk-reset-3",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "姿勢リセット 3分",
+        "en": "Posture Reset 3"
+      },
+      "description": {
+        "ja": "首、肩、胸、体側のストレッチを30秒ずつ行い、深呼吸で締める3分。デスクワークの合間に姿勢を整えたい人向けです。体調に合わせて調整してください。",
+        "en": "Three minutes of neck, shoulder, chest and side stretches, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
+      },
+      "tags": [
+        "health",
+        "mobility"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 180,
+      "language": "ja",
+      "entryPath": "entries/desk-reset-3.json"
+    },
+    {
+      "id": "desk-reset-3-en",
+      "type": "menu",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Posture Reset 3"
+      },
+      "description": {
+        "en": "Three minutes of neck, shoulder, chest and side stretches, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
+      },
+      "tags": [
+        "health",
+        "mobility"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 180,
+      "language": "en",
+      "translationOf": "desk-reset-3",
+      "entryPath": "entries/desk-reset-3-en.json"
+    },
+    {
+      "id": "routine-morning-full",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "朝のフルセット",
+        "en": "Morning Full Set"
+      },
+      "description": {
+        "ja": "朝のモビリティ 6分→HIIT脂肪燃焼 20分→肩こり・首ストレッチ 8分を合間30秒でひと続きに(合計35分)。朝に体を起こして動き、ほぐすまでを一度に済ませたい人向けです。体調に合わせて調整してください。",
+        "en": "Morning Mobility 6, HIIT Fat-Burn 20, then Neck & Shoulder Stretch, with a 30-second break between (35 minutes in total). For people who want to wake up, work out and loosen up in one go. Adjust it to how you feel."
+      },
+      "tags": [
+        "hiit",
+        "mobility"
+      ],
+      "category": "hiit",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 2100,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "morning-mobility-6",
+        "hiit-20min",
+        "neck-shoulder-stretch"
+      ],
+      "language": "ja",
+      "entryPath": "entries/routine-morning-full.json"
+    },
+    {
+      "id": "routine-morning-full-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Morning Full Set"
+      },
+      "description": {
+        "en": "Morning Mobility 6, HIIT Fat-Burn 20, then Neck & Shoulder Stretch, with a 30-second break between (35 minutes in total). For people who want to wake up, work out and loosen up in one go. Adjust it to how you feel."
+      },
+      "tags": [
+        "hiit",
+        "mobility"
+      ],
+      "category": "hiit",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 2100,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "morning-mobility-6-en",
+        "hiit-20min-en",
+        "neck-shoulder-stretch-en"
+      ],
+      "language": "en",
+      "translationOf": "routine-morning-full",
+      "entryPath": "entries/routine-morning-full-en.json"
+    },
+    {
+      "id": "routine-study-full",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "勉強フルセット（ポモドーロ×4）",
+        "en": "Study Full Set (Pomodoro x4)"
+      },
+      "description": {
+        "ja": "ポモドーロ勉強 25/5を4回続けたあと、長休憩20分(合計2時間20分)。午前や午後をまるごと勉強にあてたい人向けです。",
+        "en": "Pomodoro Study 25/5 four times in a row, then a 20-minute long break (2 hours 20 minutes in total). For people who want to give a whole morning or afternoon to studying."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 8400,
+      "menuCount": 1,
+      "menuEntryIds": [
+        "pomodoro-25-5"
+      ],
+      "language": "ja",
+      "entryPath": "entries/routine-study-full.json"
+    },
+    {
+      "id": "routine-study-full-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Study Full Set (Pomodoro x4)"
+      },
+      "description": {
+        "en": "Pomodoro Study 25/5 four times in a row, then a 20-minute long break (2 hours 20 minutes in total). For people who want to give a whole morning or afternoon to studying."
+      },
+      "tags": [
+        "study"
+      ],
+      "category": "study",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 8400,
+      "menuCount": 1,
+      "menuEntryIds": [
+        "pomodoro-25-5-en"
+      ],
+      "language": "en",
+      "translationOf": "routine-study-full",
+      "entryPath": "entries/routine-study-full-en.json"
+    },
+    {
+      "id": "routine-run-full",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "ランニング前後セット",
+        "en": "Run Before & After Set"
+      },
+      "description": {
+        "ja": "ランニング ドリル 15分→インターバル走 30分→肩こり・首ストレッチ 8分を合間30秒でひと続きに(合計54分)。ドリルから本練習、ストレッチまでを一度に済ませたい人向けです。体調に合わせて調整してください。",
+        "en": "Running Drills 15, Interval Run 30, then Neck & Shoulder Stretch, with a 30-second break between (54 minutes in total). For runners who want drills, the main session and a stretch in one go. Adjust it to how you feel."
+      },
+      "tags": [
+        "sports",
+        "cardio"
+      ],
+      "category": "sports",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 3240,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "running-drills-15",
+        "interval-run-30",
+        "neck-shoulder-stretch"
+      ],
+      "language": "ja",
+      "entryPath": "entries/routine-run-full.json"
+    },
+    {
+      "id": "routine-run-full-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Run Before & After Set"
+      },
+      "description": {
+        "en": "Running Drills 15, Interval Run 30, then Neck & Shoulder Stretch, with a 30-second break between (54 minutes in total). For runners who want drills, the main session and a stretch in one go. Adjust it to how you feel."
+      },
+      "tags": [
+        "sports",
+        "cardio"
+      ],
+      "category": "sports",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 3240,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "running-drills-15-en",
+        "interval-run-30-en",
+        "neck-shoulder-stretch-en"
+      ],
+      "language": "en",
+      "translationOf": "routine-run-full",
+      "entryPath": "entries/routine-run-full-en.json"
+    },
+    {
+      "id": "routine-bedtime",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "就寝前ルーティン",
+        "en": "Bedtime Routine"
+      },
+      "description": {
+        "ja": "睡眠前ストレッチ 10分→4-7-8呼吸 就寝前を合間10秒でひと続きに(合計13分20秒)。寝る前に体をほぐし、呼吸を落ち着けたい人向けです。体調に合わせて調整してください。",
+        "en": "Bedtime Stretch 10, then 4-7-8 Breathing, with a 10-second break between (13 minutes 20 seconds in total). For people who want to loosen up and calm their breathing before bed. Adjust it to how you feel."
+      },
+      "tags": [
+        "health",
+        "mobility"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 800,
+      "menuCount": 2,
+      "menuEntryIds": [
+        "sleep-stretch-10",
+        "breathing-478"
+      ],
+      "language": "ja",
+      "entryPath": "entries/routine-bedtime.json"
+    },
+    {
+      "id": "routine-bedtime-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Bedtime Routine"
+      },
+      "description": {
+        "en": "Bedtime Stretch 10, then 4-7-8 Breathing, with a 10-second break between (13 minutes 20 seconds in total). For people who want to loosen up and calm their breathing before bed. Adjust it to how you feel."
+      },
+      "tags": [
+        "health",
+        "mobility"
+      ],
+      "category": "health",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 800,
+      "menuCount": 2,
+      "menuEntryIds": [
+        "sleep-stretch-10-en",
+        "breathing-478-en"
+      ],
+      "language": "en",
+      "translationOf": "routine-bedtime",
+      "entryPath": "entries/routine-bedtime-en.json"
+    },
+    {
+      "id": "routine-weekend-reset",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "週末リセット",
+        "en": "Weekend Reset"
+      },
+      "description": {
+        "ja": "15分片付けタイマー→全身宅トレ 30分→呼吸・瞑想 5分を合間60秒でひと続きに(合計55分)。週末に部屋と体を一度に整えたい人向けです。体調に合わせて調整してください。",
+        "en": "Tidy-Up Timer 15, Full-Body Home Workout 30, then Breathing 5, with a 60-second break between (55 minutes in total). For people who want to reset their room and their body in one weekend session. Adjust it to how you feel."
+      },
+      "tags": [
+        "life",
+        "hiit"
+      ],
+      "category": "life",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 3300,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "tidy-up-15",
+        "fullbody-30",
+        "breathing-5"
+      ],
+      "language": "ja",
+      "entryPath": "entries/routine-weekend-reset.json"
+    },
+    {
+      "id": "routine-weekend-reset-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Weekend Reset"
+      },
+      "description": {
+        "en": "Tidy-Up Timer 15, Full-Body Home Workout 30, then Breathing 5, with a 60-second break between (55 minutes in total). For people who want to reset their room and their body in one weekend session. Adjust it to how you feel."
+      },
+      "tags": [
+        "life",
+        "hiit"
+      ],
+      "category": "life",
+      "level": "intermediate",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 3300,
+      "menuCount": 3,
+      "menuEntryIds": [
+        "tidy-up-15-en",
+        "fullbody-30-en",
+        "breathing-5-en"
+      ],
+      "language": "en",
+      "translationOf": "routine-weekend-reset",
+      "entryPath": "entries/routine-weekend-reset-en.json"
+    },
+    {
+      "id": "routine-work-start",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "ja": "仕事開始ルーティン",
+        "en": "Work Start Routine"
+      },
+      "description": {
+        "ja": "姿勢リセット 3分→ポモドーロ勉強 25/5を合間10秒でひと続きに(合計33分10秒)。仕事や勉強の始まりに姿勢を整えてから集中したい人向けです。体調に合わせて調整してください。",
+        "en": "Posture Reset 3, then Pomodoro Study 25/5, with a 10-second break between (33 minutes 10 seconds in total). For people who want to reset their posture and then focus at the start of work or study. Adjust it to how you feel."
+      },
+      "tags": [
+        "health",
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1990,
+      "menuCount": 2,
+      "menuEntryIds": [
+        "desk-reset-3",
+        "pomodoro-25-5"
+      ],
+      "language": "ja",
+      "entryPath": "entries/routine-work-start.json"
+    },
+    {
+      "id": "routine-work-start-en",
+      "type": "routine",
+      "minSchemaVersion": 6,
+      "title": {
+        "en": "Work Start Routine"
+      },
+      "description": {
+        "en": "Posture Reset 3, then Pomodoro Study 25/5, with a 10-second break between (33 minutes 10 seconds in total). For people who want to reset their posture and then focus at the start of work or study. Adjust it to how you feel."
+      },
+      "tags": [
+        "health",
+        "study"
+      ],
+      "category": "study",
+      "level": "beginner",
+      "author": "hlabsworks",
+      "publishedAt": "2026-12-18",
+      "estimatedSeconds": 1990,
+      "menuCount": 2,
+      "menuEntryIds": [
+        "desk-reset-3-en",
+        "pomodoro-25-5-en"
+      ],
+      "language": "en",
+      "translationOf": "routine-work-start",
+      "entryPath": "entries/routine-work-start-en.json"
     },
     {
       "id": "study-morning-block",

@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-fullbody-30-m1",
+    "name": "全身宅トレ 30分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-fullbody-30-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ウォームアップ",
+        "durationSeconds": 120,
+        "type": 1,
+        "description": "足踏み、腕回し、軽いスクワットで体を温める",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "体を一直線に保ち肘を曲げる。つらければ膝をついて",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "その場ジョグ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "その場で軽く走る。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "ランジ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "パイクプッシュアップ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "お尻を高く上げ、頭を床に近づけて戻す",
+        "illustrationId": "pike-push-up"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "デッドバグ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "仰向けで腕と脚を上げ、対角の手足を伸ばす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "ジャンピングジャック",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "グルートブリッジ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "仰向けで膝を立て、お尻を締めて腰を持ち上げる",
+        "illustrationId": "glute-bridge-supine"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "肩タップ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "腕立ての姿勢で、交互に反対の肩に触れる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "バイシクルクランチ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "仰向けで肘と反対の膝を近づける。左右交互に",
+        "illustrationId": "bicycle-crunch-supine"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "腕立ての姿勢で膝を交互に胸へ引き寄せる",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "スクワットジャンプ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "腰を落として軽く跳ぶ。膝に不安があれば跳ばずに",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s28",
+        "orderIndex": 27,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ ワイド",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "手幅を広めにとって腕立て伏せ。膝をついてもOK",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s29",
+        "orderIndex": 28,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s30",
+        "orderIndex": 29,
+        "sourceTemplateId": null,
+        "name": "サイドプランク 右",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "右肘をつき、体を横向きに一直線に保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s31",
+        "orderIndex": 30,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s32",
+        "orderIndex": 31,
+        "sourceTemplateId": null,
+        "name": "スケーターホップ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "左右に跳んで片脚で着地する。小さくてもOK",
+        "illustrationId": "skater-hop"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s33",
+        "orderIndex": 32,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s34",
+        "orderIndex": 33,
+        "sourceTemplateId": null,
+        "name": "リバースランジ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "後ろに一歩引いて膝を曲げ、戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s35",
+        "orderIndex": 34,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s36",
+        "orderIndex": 35,
+        "sourceTemplateId": null,
+        "name": "パイクプッシュアップ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "お尻を高く上げ、頭を床に近づけて戻す",
+        "illustrationId": "pike-push-up"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s37",
+        "orderIndex": 36,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s38",
+        "orderIndex": 37,
+        "sourceTemplateId": null,
+        "name": "サイドプランク 左",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "左肘をつき、体を横向きに一直線に保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s39",
+        "orderIndex": 38,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s40",
+        "orderIndex": 39,
+        "sourceTemplateId": null,
+        "name": "もも上げ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "その場で膝を高く上げて走る。足踏みでもOK",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s41",
+        "orderIndex": 40,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s42",
+        "orderIndex": 41,
+        "sourceTemplateId": null,
+        "name": "カーフレイズ",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "つま先立ちになってゆっくり下ろす。壁に手を添えてOK",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s43",
+        "orderIndex": 42,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s44",
+        "orderIndex": 43,
+        "sourceTemplateId": null,
+        "name": "腕立て伏せ ナロー",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "手幅を狭めにとって腕立て伏せ。膝をついてもOK",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s45",
+        "orderIndex": 44,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s46",
+        "orderIndex": 45,
+        "sourceTemplateId": null,
+        "name": "ロシアンツイスト",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "座って上体を少し倒し、手を左右へ振る",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s47",
+        "orderIndex": 46,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s48",
+        "orderIndex": 47,
+        "sourceTemplateId": null,
+        "name": "バーピー",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s49",
+        "orderIndex": 48,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s50",
+        "orderIndex": 49,
+        "sourceTemplateId": null,
+        "name": "クールダウン",
+        "durationSeconds": 240,
+        "type": 2,
+        "description": "歩いて呼吸を整え、全身を軽く伸ばす"
+      }
+    ],
+    "description": "ウォームアップ2分→24種目(各45秒+休憩15秒)→クールダウン4分(合計30分)。下半身・上半身・体幹・有酸素を順に回します。ジャンプが難しければ跳ばずに行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

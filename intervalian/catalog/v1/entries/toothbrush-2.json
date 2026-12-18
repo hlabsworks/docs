@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-toothbrush-2-m1",
+    "name": "歯磨きガイド 2分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 5,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-toothbrush-2-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "右上",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "右上の歯を外側、かみ合わせ、内側の順に",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-toothbrush-2-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "左上",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左上の歯を外側、かみ合わせ、内側の順に",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-toothbrush-2-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "右下",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "右下の歯を外側、かみ合わせ、内側の順に",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-toothbrush-2-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "左下",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左下の歯を外側、かみ合わせ、内側の順に",
+        "illustrationId": null
+      }
+    ],
+    "description": "右上→左上→右下→左下を30秒ずつ(合計2分)。歯ブラシは軽く当てて小刻みに動かします。"
+  }
+}

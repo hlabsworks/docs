@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-shadowing-10-m1",
+    "name": "シャドーイング練習 10分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-shadowing-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "I get up at seven every morning.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "She goes to work by train.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "We had a great time yesterday.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Could you tell me the way to the station?",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "I am looking forward to seeing you.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "It is important to practice every day.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "He speaks English very well.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "Let's take a break and have some tea.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "I get up at seven every morning.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s28",
+        "orderIndex": 27,
+        "sourceTemplateId": null,
+        "name": "She goes to work by train.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s29",
+        "orderIndex": 28,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s30",
+        "orderIndex": 29,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s31",
+        "orderIndex": 30,
+        "sourceTemplateId": null,
+        "name": "We had a great time yesterday.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s32",
+        "orderIndex": 31,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s33",
+        "orderIndex": 32,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s34",
+        "orderIndex": 33,
+        "sourceTemplateId": null,
+        "name": "Could you tell me the way to the station?",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s35",
+        "orderIndex": 34,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s36",
+        "orderIndex": 35,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s37",
+        "orderIndex": 36,
+        "sourceTemplateId": null,
+        "name": "I am looking forward to seeing you.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s38",
+        "orderIndex": 37,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s39",
+        "orderIndex": 38,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s40",
+        "orderIndex": 39,
+        "sourceTemplateId": null,
+        "name": "It is important to practice every day.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s41",
+        "orderIndex": 40,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s42",
+        "orderIndex": 41,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s43",
+        "orderIndex": 42,
+        "sourceTemplateId": null,
+        "name": "He speaks English very well.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s44",
+        "orderIndex": 43,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s45",
+        "orderIndex": 44,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s46",
+        "orderIndex": 45,
+        "sourceTemplateId": null,
+        "name": "Let's take a break and have some tea.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s47",
+        "orderIndex": 46,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s48",
+        "orderIndex": 47,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s49",
+        "orderIndex": 48,
+        "sourceTemplateId": null,
+        "name": "I get up at seven every morning.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s50",
+        "orderIndex": 49,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s51",
+        "orderIndex": 50,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s52",
+        "orderIndex": 51,
+        "sourceTemplateId": null,
+        "name": "She goes to work by train.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s53",
+        "orderIndex": 52,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s54",
+        "orderIndex": 53,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s55",
+        "orderIndex": 54,
+        "sourceTemplateId": null,
+        "name": "We had a great time yesterday.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s56",
+        "orderIndex": 55,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s57",
+        "orderIndex": 56,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s58",
+        "orderIndex": 57,
+        "sourceTemplateId": null,
+        "name": "Could you tell me the way to the station?",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s59",
+        "orderIndex": 58,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s60",
+        "orderIndex": 59,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s61",
+        "orderIndex": 60,
+        "sourceTemplateId": null,
+        "name": "I am looking forward to seeing you.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s62",
+        "orderIndex": 61,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s63",
+        "orderIndex": 62,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s64",
+        "orderIndex": 63,
+        "sourceTemplateId": null,
+        "name": "It is important to practice every day.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s65",
+        "orderIndex": 64,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s66",
+        "orderIndex": 65,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s67",
+        "orderIndex": 66,
+        "sourceTemplateId": null,
+        "name": "He speaks English very well.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s68",
+        "orderIndex": 67,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s69",
+        "orderIndex": 68,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      },
+      {
+        "id": "cat-shadowing-10-m1-s70",
+        "orderIndex": 69,
+        "sourceTemplateId": null,
+        "name": "Let's take a break and have some tea.",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s71",
+        "orderIndex": 70,
+        "sourceTemplateId": null,
+        "name": "繰り返す",
+        "durationSeconds": 10,
+        "type": 1,
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadowing-10-m1-s72",
+        "orderIndex": 71,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 5,
+        "type": 2
+      }
+    ],
+    "description": "英文8文を、聞く10秒→繰り返す10秒→休憩5秒で3周(合計10分)。英文はステップ名として読み上げられます。音声ガイドをオンにして使ってください。"
+  }
+}

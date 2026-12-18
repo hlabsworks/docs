@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-running-drills-15-m1",
+    "name": "ランニング ドリル 15分",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-running-drills-15-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ウォームアップ ジョグ",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "ゆっくり走って体を温める",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "もも上げ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "膝を腰の高さまで上げ、腕を大きく振る",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "バウンディング",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "大きく弾むように跳びながら前へ進む",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "スキップ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腕を振って高くスキップ。接地は短く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "流し",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "8割の速さで気持ちよく走る。力まない",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "もも上げ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "膝を腰の高さまで上げ、腕を大きく振る",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "バウンディング",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "大きく弾むように跳びながら前へ進む",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "スキップ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腕を振って高くスキップ。接地は短く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "流し",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "8割の速さで気持ちよく走る。力まない",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "流し",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "8割の速さで気持ちよく走る。力まない",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-running-drills-15-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "休憩 歩く",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "歩いて戻り、呼吸を整える"
+      },
+      {
+        "id": "cat-running-drills-15-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "クールダウン",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "歩くかゆっくり走って呼吸を整える"
+      }
+    ],
+    "description": "ウォームアップ3分→ドリル9本(各30秒+休憩30秒)→クールダウン3分(合計15分)。もも上げ、バウンディング、スキップ、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

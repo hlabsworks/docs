@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-kegel-5-m1",
+    "name": "骨盤底筋トレーニング 5分",
+    "sets": 30,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-kegel-5-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "締める",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "骨盤底をゆっくり引き上げるように締める",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "緩める",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "力を抜いて呼吸を続ける"
+      }
+    ],
+    "description": "締める5秒+緩める5秒を30回(合計5分)。呼吸を止めずに行い、お腹や脚に力が入らないようにします。痛みや違和感があれば中止し、気になる症状は医療機関に相談してください。体調に合わせて調整してください。"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-golf-swing-10-m1",
+    "name": "Golf Swing Practice 10",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-golf-swing-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Half swings",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hip-to-hip swings with a steady rhythm",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Slow full swings",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Big, slow swings. Hold the finish",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Form check: address",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Check your setup in a mirror: posture and shoulder line",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Full swings with rhythm",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Swing on a 1-2-3 count. Stay relaxed",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Target swings",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Pick a target and swing with the line in mind",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      }
+    ],
+    "description": "5 exercises (40 seconds each with 20 seconds rest) twice through (10 minutes in total). Make sure nobody and nothing is within reach before you swing. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

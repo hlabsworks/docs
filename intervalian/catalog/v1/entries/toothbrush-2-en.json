@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-toothbrush-2-m1",
+    "name": "Toothbrushing Guide 2",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 5,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-toothbrush-2-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Upper right",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Upper right: outside, chewing surface, then inside",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-toothbrush-2-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Upper left",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Upper left: outside, chewing surface, then inside",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-toothbrush-2-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Lower right",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Lower right: outside, chewing surface, then inside",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-toothbrush-2-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Lower left",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "Lower left: outside, chewing surface, then inside",
+        "illustrationId": null
+      }
+    ],
+    "description": "Upper right, upper left, lower right, then lower left, 30 seconds each (2 minutes in total). Hold the brush lightly and use small strokes."
+  }
+}

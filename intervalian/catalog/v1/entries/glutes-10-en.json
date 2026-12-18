@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-glutes-10-m1",
+    "name": "Glutes 10",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-glutes-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Glute bridges",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On your back, knees bent. Squeeze and lift your hips",
+        "illustrationId": "glute-bridge-supine"
+      },
+      {
+        "id": "cat-glutes-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-glutes-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Donkey kicks (right)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On all fours, right knee bent, push the heel toward the ceiling",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-glutes-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-glutes-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Donkey kicks (left)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On all fours, left knee bent, push the heel toward the ceiling",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-glutes-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-glutes-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Fire hydrants (both sides)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On all fours, knee bent, lift the leg out to the side. Alternate",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-glutes-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-glutes-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Feet shoulder-width. Push your hips back and lower",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-glutes-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      }
+    ],
+    "description": "5 exercises (40 seconds each with 20 seconds rest) twice through (10 minutes in total). On all fours, avoid arching your back too much. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

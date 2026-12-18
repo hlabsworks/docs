@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-morning-full-r1",
+    "name": "朝のフルセット",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-morning-full-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-morning-full-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-morning-full-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-morning-full-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-morning-full-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-routine-morning-full-m2",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-morning-full-r1-i4",
+        "orderIndex": 3,
+        "menuId": "cat-routine-morning-full-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-morning-full-r1-i5",
+        "orderIndex": 4,
+        "menuId": "cat-routine-morning-full-m3",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-morning-full-m1",
+      "name": "朝のモビリティ 6分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-morning-full-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "はじめの深呼吸",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "ゆっくり呼吸して、体の感覚を確かめる"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "猫と牛のポーズ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "四つ這いで背中を丸め、次に反らす。息に合わせて",
+          "illustrationId": "cat-cow-quadruped"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "股関節回し",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両手を腰に当て、骨盤で大きく円を描く",
+          "illustrationId": "hip-circle-standing"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "足首回し",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "片足を軽く浮かせ、足首をゆっくり回す",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "体側伸ばし",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "片手を上げて体を横に倒す。左右交互に",
+          "illustrationId": "side-bend-standing"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "肩回し",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "肩を大きく後ろへ回す。力まずゆっくり",
+          "illustrationId": "arm-circles-standing"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "深呼吸",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "鼻から吸って、口からゆっくり吐く",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m1-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "終わりの深呼吸",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "ゆっくり呼吸して、体の感覚を確かめる"
+        }
+      ],
+      "description": "深呼吸30秒→6種目(各40秒+休憩10秒)→深呼吸30秒(合計6分)。起き抜けは体が硬いので、ゆっくり小さな動きから始めてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-morning-full-gap",
+      "name": "合間の休憩 30秒",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-morning-full-gap-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "水を飲んで次のメニューに備える"
+        }
+      ],
+      "description": "メニューの合間の休憩です。"
+    },
+    {
+      "id": "cat-routine-morning-full-m2",
+      "name": "HIIT脂肪燃焼 20分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-morning-full-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "ウォームアップ",
+          "durationSeconds": 60,
+          "type": 1,
+          "description": "足踏みや腕回しで体を温める",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "ジャンピングジャック",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "スクワット",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+          "illustrationId": "squat-bodyweight"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "プランク",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "肘を肩の下につき、頭からかかとを一直線に",
+          "illustrationId": "plank-forearm"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "ランジ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+          "illustrationId": "lunge-forward"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "バーピー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+          "illustrationId": "plank-to-stand"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "ロシアンツイスト",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "座って上体を少し倒し、手を左右へ振る",
+          "illustrationId": "russian-twist-seated"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "ジャンピングジャック",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s16",
+          "orderIndex": 15,
+          "sourceTemplateId": null,
+          "name": "スクワット",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+          "illustrationId": "squat-bodyweight"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s17",
+          "orderIndex": 16,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s18",
+          "orderIndex": 17,
+          "sourceTemplateId": null,
+          "name": "プランク",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "肘を肩の下につき、頭からかかとを一直線に",
+          "illustrationId": "plank-forearm"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s19",
+          "orderIndex": 18,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s20",
+          "orderIndex": 19,
+          "sourceTemplateId": null,
+          "name": "ランジ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+          "illustrationId": "lunge-forward"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s21",
+          "orderIndex": 20,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s22",
+          "orderIndex": 21,
+          "sourceTemplateId": null,
+          "name": "バーピー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+          "illustrationId": "plank-to-stand"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s23",
+          "orderIndex": 22,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s24",
+          "orderIndex": 23,
+          "sourceTemplateId": null,
+          "name": "ロシアンツイスト",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "座って上体を少し倒し、手を左右へ振る",
+          "illustrationId": "russian-twist-seated"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s25",
+          "orderIndex": 24,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s26",
+          "orderIndex": 25,
+          "sourceTemplateId": null,
+          "name": "ジャンピングジャック",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s27",
+          "orderIndex": 26,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s28",
+          "orderIndex": 27,
+          "sourceTemplateId": null,
+          "name": "スクワット",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+          "illustrationId": "squat-bodyweight"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s29",
+          "orderIndex": 28,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s30",
+          "orderIndex": 29,
+          "sourceTemplateId": null,
+          "name": "プランク",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "肘を肩の下につき、頭からかかとを一直線に",
+          "illustrationId": "plank-forearm"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s31",
+          "orderIndex": 30,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s32",
+          "orderIndex": 31,
+          "sourceTemplateId": null,
+          "name": "ランジ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+          "illustrationId": "lunge-forward"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s33",
+          "orderIndex": 32,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s34",
+          "orderIndex": 33,
+          "sourceTemplateId": null,
+          "name": "バーピー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
+          "illustrationId": "plank-to-stand"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s35",
+          "orderIndex": 34,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s36",
+          "orderIndex": 35,
+          "sourceTemplateId": null,
+          "name": "ロシアンツイスト",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "座って上体を少し倒し、手を左右へ振る",
+          "illustrationId": "russian-twist-seated"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s37",
+          "orderIndex": 36,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m2-s38",
+          "orderIndex": 37,
+          "sourceTemplateId": null,
+          "name": "クールダウン",
+          "durationSeconds": 60,
+          "type": 2,
+          "description": "歩いて呼吸を整え、軽く体を伸ばす"
+        }
+      ],
+      "description": "ウォームアップ1分→6種目(各40秒+休憩20秒)を3周→クールダウン1分(合計20分)。ジャンプが難しければ跳ばずに行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-morning-full-m3",
+      "name": "肩こり・首ストレッチ 8分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-morning-full-m3-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "はじめの深呼吸",
+          "durationSeconds": 40,
+          "type": 2,
+          "description": "肩の力を抜いて、ゆっくり呼吸する"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "首を右へ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "右へゆっくり首を倒す。反動をつけない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "首を左へ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "左へゆっくり首を倒す。反動をつけない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "肩をすくめて落とす",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "肩を耳に近づけ、ストンと力を抜いて落とす",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "胸を開く",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両手を後ろで組み、胸を張って肩を後ろへ",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "肩甲骨寄せ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両肘を後ろへ引き、肩甲骨を寄せる",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "腕を回す",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両腕を大きくゆっくり回す",
+          "illustrationId": "arm-circles-standing"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "背伸び",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両手を組んで上へ伸ばし、背筋を伸ばす",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s16",
+          "orderIndex": 15,
+          "sourceTemplateId": null,
+          "name": "深呼吸",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "鼻から吸って、口からゆっくり吐く",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s17",
+          "orderIndex": 16,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-morning-full-m3-s18",
+          "orderIndex": 17,
+          "sourceTemplateId": null,
+          "name": "終わりの深呼吸",
+          "durationSeconds": 40,
+          "type": 2,
+          "description": "肩の力を抜いて、ゆっくり呼吸する"
+        }
+      ],
+      "description": "深呼吸40秒→8種目(各40秒+休憩10秒)→深呼吸40秒(合計8分)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    }
+  ]
+}

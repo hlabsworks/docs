@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-box-breathing-4-m1",
+    "name": "Box Breathing 4",
+    "sets": 15,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-box-breathing-4-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Inhale",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "Breathe in through your nose for 4 seconds",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-box-breathing-4-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Hold",
+        "durationSeconds": 4,
+        "type": 2,
+        "description": "Hold for 4 seconds. Shorten it if it feels hard"
+      },
+      {
+        "id": "cat-box-breathing-4-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Exhale",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "Breathe out through your mouth for 4 seconds",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-box-breathing-4-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Hold",
+        "durationSeconds": 4,
+        "type": 2,
+        "description": "Hold for 4 seconds. Shorten it if it feels hard"
+      }
+    ],
+    "description": "Inhale 4 seconds, hold 4, exhale 4, hold 4, 15 times (4 minutes in total). Shorten the holds to 2 seconds if they feel hard. Stop and breathe normally if you feel dizzy. Adjust it to how you feel."
+  }
+}

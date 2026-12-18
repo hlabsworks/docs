@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-glutes-10-m1",
+    "name": "お尻トレ 10分",
+    "sets": 2,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-glutes-10-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "グルートブリッジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで膝を立て、お尻を締めて腰を持ち上げる",
+        "illustrationId": "glute-bridge-supine"
+      },
+      {
+        "id": "cat-glutes-10-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-glutes-10-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ドンキーキック 右",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "四つ這いで右脚を曲げたまま、かかとを天井へ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-glutes-10-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-glutes-10-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ドンキーキック 左",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "四つ這いで左脚を曲げたまま、かかとを天井へ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-glutes-10-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-glutes-10-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "ファイアハイドラント 左右",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "四つ這いで膝を曲げたまま脚を横へ開く。左右交互に",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-glutes-10-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-glutes-10-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-glutes-10-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      }
+    ],
+    "description": "5種目(各40秒+休憩20秒)を2周(合計10分)。四つ這いでは背中を反らせすぎないようにします。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+  }
+}

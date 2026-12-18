@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-box-breathing-4-m1",
+    "name": "ボックス呼吸 4分",
+    "sets": 15,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 0,
+    "restCountdownSeconds": 0,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-box-breathing-4-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "吸う",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "鼻から4秒かけて吸う",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-box-breathing-4-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "止める",
+        "durationSeconds": 4,
+        "type": 2,
+        "description": "4秒止める。苦しければ短くてよい"
+      },
+      {
+        "id": "cat-box-breathing-4-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "吐く",
+        "durationSeconds": 4,
+        "type": 1,
+        "description": "口から4秒かけて吐く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-box-breathing-4-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "止める",
+        "durationSeconds": 4,
+        "type": 2,
+        "description": "4秒止める。苦しければ短くてよい"
+      }
+    ],
+    "description": "吸う4秒→止める4秒→吐く4秒→止める4秒を15回(合計4分)。止める時間が苦しい人は2秒に短くしてください。めまいを感じたら中止し、普段の呼吸に戻ってください。体調に合わせて調整してください。"
+  }
+}

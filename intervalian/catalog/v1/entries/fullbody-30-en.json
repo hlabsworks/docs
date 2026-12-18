@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-fullbody-30-m1",
+    "name": "Full-Body Home Workout 30",
+    "sets": 1,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-fullbody-30-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "Warm-up",
+        "durationSeconds": 120,
+        "type": 1,
+        "description": "March, circle your arms and do light squats to warm up",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Squats",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Feet shoulder-width. Push your hips back and lower",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Push-ups",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Keep a straight line and bend your elbows. Knees down if needed",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Jog in place",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Jog lightly in place. March if you prefer not to jump",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Lunges",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Step out, bend the front knee, return. Alternate sides",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Pike push-ups",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Hips high, lower your head toward the floor and push back",
+        "illustrationId": "pike-push-up"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Dead bugs",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "On your back, arms and legs up. Extend opposite arm and leg",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Jumping jacks",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Open and close arms and legs. Skip the jump if needed",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "Glute bridges",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "On your back, knees bent. Squeeze and lift your hips",
+        "illustrationId": "glute-bridge-supine"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "Shoulder taps",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "In a push-up position, tap the opposite shoulder, alternating",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "Bicycle crunches",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "On your back, bring elbow to opposite knee, alternating",
+        "illustrationId": "bicycle-crunch-supine"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "Mountain climbers",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "In a push-up position, drive your knees toward your chest, alternating",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "Squat jumps",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Lower and jump lightly. Skip the jump if your knees are sore",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s28",
+        "orderIndex": 27,
+        "sourceTemplateId": null,
+        "name": "Wide push-ups",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Hands wider than shoulders. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s29",
+        "orderIndex": 28,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s30",
+        "orderIndex": 29,
+        "sourceTemplateId": null,
+        "name": "Side plank (right)",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Right elbow down; hold your body in a straight side line",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s31",
+        "orderIndex": 30,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s32",
+        "orderIndex": 31,
+        "sourceTemplateId": null,
+        "name": "Skater hops",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Hop side to side, landing on one leg. Keep it small if needed",
+        "illustrationId": "skater-hop"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s33",
+        "orderIndex": 32,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s34",
+        "orderIndex": 33,
+        "sourceTemplateId": null,
+        "name": "Reverse lunges",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Step back, bend both knees, return. Alternate sides",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s35",
+        "orderIndex": 34,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s36",
+        "orderIndex": 35,
+        "sourceTemplateId": null,
+        "name": "Pike push-ups",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Hips high, lower your head toward the floor and push back",
+        "illustrationId": "pike-push-up"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s37",
+        "orderIndex": 36,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s38",
+        "orderIndex": 37,
+        "sourceTemplateId": null,
+        "name": "Side plank (left)",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Left elbow down; hold your body in a straight side line",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s39",
+        "orderIndex": 38,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s40",
+        "orderIndex": 39,
+        "sourceTemplateId": null,
+        "name": "High knees",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Run in place lifting your knees high. March if needed",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s41",
+        "orderIndex": 40,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s42",
+        "orderIndex": 41,
+        "sourceTemplateId": null,
+        "name": "Calf raises",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Rise onto your toes and lower slowly. A hand on the wall is fine",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-fullbody-30-m1-s43",
+        "orderIndex": 42,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s44",
+        "orderIndex": 43,
+        "sourceTemplateId": null,
+        "name": "Narrow push-ups",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Hands close together. Knees down is fine",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s45",
+        "orderIndex": 44,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s46",
+        "orderIndex": 45,
+        "sourceTemplateId": null,
+        "name": "Russian twists",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Sit back a little and swing your hands side to side",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s47",
+        "orderIndex": 46,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s48",
+        "orderIndex": 47,
+        "sourceTemplateId": null,
+        "name": "Burpees",
+        "durationSeconds": 45,
+        "type": 1,
+        "description": "Squat, hands down, come back up. Step it if too hard",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s49",
+        "orderIndex": 48,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 15,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-fullbody-30-m1-s50",
+        "orderIndex": 49,
+        "sourceTemplateId": null,
+        "name": "Cool-down",
+        "durationSeconds": 240,
+        "type": 2,
+        "description": "Walk to settle your breathing and stretch lightly"
+      }
+    ],
+    "description": "A 2-minute warm-up, 24 exercises (45 seconds each with 15 seconds rest), then a 4-minute cool-down (30 minutes in total). Cycles through lower body, upper body, core and cardio. Skip the jumps if they are hard on you. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+  }
+}

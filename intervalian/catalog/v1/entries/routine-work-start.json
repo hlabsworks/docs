@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-work-start-r1",
+    "name": "仕事開始ルーティン",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-work-start-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-work-start-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-work-start-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-work-start-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-work-start-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-routine-work-start-m2",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-work-start-m1",
+      "name": "姿勢リセット 3分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 5,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-work-start-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "首を横に倒す",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "右へ15秒、左へ15秒。肩を下げたまま",
+          "illustrationId": "neck-side-stretch"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "肩回し",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "肩を大きく後ろに回す",
+          "illustrationId": "arm-circles-standing"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "胸を開く",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "手を後ろで組み、胸を開いて上を向く",
+          "illustrationId": "chest-stretch-doorway"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "体側を伸ばす",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "片腕を上げて横に倒す。左右15秒ずつ",
+          "illustrationId": "side-bend-standing"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-work-start-m1-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "深呼吸",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "鼻から吸って口から長く吐く"
+        }
+      ],
+      "description": "ストレッチ4種(各30秒+休憩10秒)→深呼吸20秒(合計3分)。座ったままでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-work-start-gap",
+      "name": "合間の休憩 10秒",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-work-start-gap-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "水を飲んで次のメニューに備える"
+        }
+      ],
+      "description": "メニューの合間の休憩です。"
+    },
+    {
+      "id": "cat-routine-work-start-m2",
+      "name": "ポモドーロ勉強 25/5",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-work-start-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "集中",
+          "durationSeconds": 1500,
+          "type": 1,
+          "description": "通知を切り、1つの課題に絞って取り組む",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-work-start-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 300,
+          "type": 2,
+          "description": "画面から目を離して、席を立つ。水を一口"
+        }
+      ],
+      "description": "集中25分→休憩5分(合計30分)。休憩中は画面から目を離しましょう。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    }
+  ]
+}

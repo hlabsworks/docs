@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-routine-run-full-r1",
+    "name": "ランニング前後セット",
+    "createdAt": "2026-12-18T00:00:00Z",
+    "updatedAt": "2026-12-18T00:00:00Z",
+    "items": [
+      {
+        "id": "cat-routine-run-full-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-routine-run-full-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-run-full-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-routine-run-full-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-run-full-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-routine-run-full-m2",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-run-full-r1-i4",
+        "orderIndex": 3,
+        "menuId": "cat-routine-run-full-gap",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-routine-run-full-r1-i5",
+        "orderIndex": 4,
+        "menuId": "cat-routine-run-full-m3",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-routine-run-full-m1",
+      "name": "ランニング ドリル 15分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-run-full-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "ウォームアップ ジョグ",
+          "durationSeconds": 180,
+          "type": 1,
+          "description": "ゆっくり走って体を温める",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "もも上げ",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "膝を腰の高さまで上げ、腕を大きく振る",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "バウンディング",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "大きく弾むように跳びながら前へ進む",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "スキップ",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "腕を振って高くスキップ。接地は短く",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "流し",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "8割の速さで気持ちよく走る。力まない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "もも上げ",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "膝を腰の高さまで上げ、腕を大きく振る",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "バウンディング",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "大きく弾むように跳びながら前へ進む",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "スキップ",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "腕を振って高くスキップ。接地は短く",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s16",
+          "orderIndex": 15,
+          "sourceTemplateId": null,
+          "name": "流し",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "8割の速さで気持ちよく走る。力まない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s17",
+          "orderIndex": 16,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s18",
+          "orderIndex": 17,
+          "sourceTemplateId": null,
+          "name": "流し",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "8割の速さで気持ちよく走る。力まない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m1-s19",
+          "orderIndex": 18,
+          "sourceTemplateId": null,
+          "name": "休憩 歩く",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "歩いて戻り、呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m1-s20",
+          "orderIndex": 19,
+          "sourceTemplateId": null,
+          "name": "クールダウン",
+          "durationSeconds": 180,
+          "type": 2,
+          "description": "歩くかゆっくり走って呼吸を整える"
+        }
+      ],
+      "description": "ウォームアップ3分→ドリル9本(各30秒+休憩30秒)→クールダウン3分(合計15分)。もも上げ、バウンディング、スキップ、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-run-full-gap",
+      "name": "合間の休憩 30秒",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 0,
+      "restCountdownSeconds": 0,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-run-full-gap-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "水を飲んで次のメニューに備える"
+        }
+      ],
+      "description": "メニューの合間の休憩です。"
+    },
+    {
+      "id": "cat-routine-run-full-m2",
+      "name": "インターバル走 30分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-run-full-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "ウォームアップ",
+          "durationSeconds": 300,
+          "type": 1,
+          "description": "ゆっくり走るか歩いて体を温める",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "速く",
+          "durationSeconds": 180,
+          "type": 1,
+          "description": "会話が途切れる程度の速さで走る",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m2-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "ゆっくり",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "ゆっくり走るか歩いて息を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m2-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "速く",
+          "durationSeconds": 180,
+          "type": 1,
+          "description": "会話が途切れる程度の速さで走る",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m2-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "ゆっくり",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "ゆっくり走るか歩いて息を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m2-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "速く",
+          "durationSeconds": 180,
+          "type": 1,
+          "description": "会話が途切れる程度の速さで走る",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m2-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "ゆっくり",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "ゆっくり走るか歩いて息を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m2-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "速く",
+          "durationSeconds": 180,
+          "type": 1,
+          "description": "会話が途切れる程度の速さで走る",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m2-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "ゆっくり",
+          "durationSeconds": 120,
+          "type": 2,
+          "description": "ゆっくり走るか歩いて息を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m2-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "クールダウン",
+          "durationSeconds": 300,
+          "type": 2,
+          "description": "歩いて呼吸と心拍を落ち着かせる"
+        }
+      ],
+      "description": "ウォームアップ5分→(速く3分+ゆっくり2分)×4→クールダウン5分(合計30分)。速くは会話が途切れる程度の速さが目安です。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    },
+    {
+      "id": "cat-routine-run-full-m3",
+      "name": "肩こり・首ストレッチ 8分",
+      "sets": 1,
+      "prepareSeconds": 0,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-12-18T00:00:00Z",
+      "updatedAt": "2026-12-18T00:00:00Z",
+      "segments": [
+        {
+          "id": "cat-routine-run-full-m3-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "はじめの深呼吸",
+          "durationSeconds": 40,
+          "type": 2,
+          "description": "肩の力を抜いて、ゆっくり呼吸する"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "首を右へ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "右へゆっくり首を倒す。反動をつけない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "首を左へ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "左へゆっくり首を倒す。反動をつけない",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "肩をすくめて落とす",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "肩を耳に近づけ、ストンと力を抜いて落とす",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "胸を開く",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両手を後ろで組み、胸を張って肩を後ろへ",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "肩甲骨寄せ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両肘を後ろへ引き、肩甲骨を寄せる",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "腕を回す",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両腕を大きくゆっくり回す",
+          "illustrationId": "arm-circles-standing"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "背伸び",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "両手を組んで上へ伸ばし、背筋を伸ばす",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s16",
+          "orderIndex": 15,
+          "sourceTemplateId": null,
+          "name": "深呼吸",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "鼻から吸って、口からゆっくり吐く",
+          "illustrationId": null
+        },
+        {
+          "id": "cat-routine-run-full-m3-s17",
+          "orderIndex": 16,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 10,
+          "type": 2,
+          "description": "呼吸を整える"
+        },
+        {
+          "id": "cat-routine-run-full-m3-s18",
+          "orderIndex": 17,
+          "sourceTemplateId": null,
+          "name": "終わりの深呼吸",
+          "durationSeconds": 40,
+          "type": 2,
+          "description": "肩の力を抜いて、ゆっくり呼吸する"
+        }
+      ],
+      "description": "深呼吸40秒→8種目(各40秒+休憩10秒)→深呼吸40秒(合計8分)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    }
+  ]
+}

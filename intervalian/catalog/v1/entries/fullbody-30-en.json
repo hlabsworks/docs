@@ -23,7 +23,27 @@
         "durationSeconds": 120,
         "type": 1,
         "description": "March, circle your arms and do light squats to warm up",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "ウォームアップ",
+          "en": "Warm-up",
+          "de": "Aufwärmen",
+          "fr": "Échauffement",
+          "es": "Calentamiento",
+          "pt": "Aquecimento",
+          "it": "Riscaldamento",
+          "ru": "Разминка",
+          "ko": "워밍업",
+          "zh-Hans": "热身",
+          "zh-Hant": "熱身",
+          "ar": "إحماء",
+          "hi": "वार्म-अप",
+          "id": "Pemanasan",
+          "th": "วอร์มอัพ",
+          "vi": "Khởi động",
+          "my": "အပူပေး",
+          "sw": "Kuamsha mwili"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Feet shoulder-width. Push your hips back and lower",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "スクワット",
+          "en": "Squats",
+          "de": "Kniebeuge",
+          "fr": "Squat",
+          "es": "Sentadilla",
+          "pt": "Agachamento",
+          "it": "Squat",
+          "ru": "Приседание",
+          "ko": "스쿼트",
+          "zh-Hans": "深蹲",
+          "zh-Hant": "深蹲",
+          "ar": "قرفصاء",
+          "hi": "स्क्वैट",
+          "id": "Squat",
+          "th": "สควอท",
+          "vi": "Squat",
+          "my": "ထိုင်ထ",
+          "sw": "Squat"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s3",
@@ -42,7 +82,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s4",
@@ -52,7 +112,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Knees down, keep a straight line and bend your elbows",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "膝つきプッシュアップ",
+          "en": "Knee push-ups",
+          "de": "Liegestütz auf Knien",
+          "fr": "Pompes sur les genoux",
+          "es": "Flexiones de rodillas",
+          "pt": "Flexões de joelhos",
+          "it": "Flessioni sulle ginocchia",
+          "ru": "Отжимания с колен",
+          "ko": "무릎 푸시업",
+          "zh-Hans": "跪姿俯卧撑",
+          "zh-Hant": "跪姿俯臥撐",
+          "ar": "تمرين الضغط على الركبتين",
+          "hi": "घुटनों पर पुश-अप",
+          "id": "Push-up lutut",
+          "th": "วิดพื้นคุกเข่า",
+          "vi": "Chống đẩy quỳ gối",
+          "my": "ဒူးထောက် ဒိုက်ထိုး",
+          "sw": "Push-up za magoti"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s5",
@@ -61,7 +141,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s6",
@@ -71,7 +171,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "On your back, knees bent. Squeeze and lift your hips",
-        "illustrationId": "glute-bridge-supine"
+        "illustrationId": "glute-bridge-supine",
+        "names": {
+          "ja": "グルートブリッジ",
+          "en": "Glute bridges",
+          "de": "Gesäßbrücke",
+          "fr": "Pont fessier",
+          "es": "Puente de glúteos",
+          "pt": "Ponte de glúteos",
+          "it": "Ponte glutei",
+          "ru": "Ягодичный мост",
+          "ko": "글루트 브리지",
+          "zh-Hans": "臀桥",
+          "zh-Hant": "臀橋",
+          "ar": "جسر الأرداف",
+          "hi": "ग्लूट ब्रिज",
+          "id": "Jembatan glute",
+          "th": "สะพานก้น",
+          "vi": "Cầu mông",
+          "my": "တင်ပါး တံတား",
+          "sw": "Daraja la matako"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s7",
@@ -80,7 +200,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s8",
@@ -90,7 +230,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step side to side, bringing your feet together. Swing your arms",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "ステップタッチ",
+          "en": "Step touch",
+          "de": "Step Touch",
+          "fr": "Step touch",
+          "es": "Paso lateral",
+          "pt": "Passo lateral",
+          "it": "Step touch",
+          "ru": "Степ-тач",
+          "ko": "스텝 터치",
+          "zh-Hans": "侧步点地",
+          "zh-Hant": "側步點地",
+          "ar": "خطوة جانبية",
+          "hi": "स्टेप टच",
+          "id": "Step touch",
+          "th": "สเต็ปทัช",
+          "vi": "Bước ngang chạm chân",
+          "my": "ဘေးလှမ်း ထိ",
+          "sw": "Hatua ya pembeni"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s9",
@@ -99,7 +259,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s10",
@@ -109,7 +289,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step out, bend the front knee, return. Alternate sides",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "ランジ",
+          "en": "Lunges",
+          "de": "Ausfallschritt",
+          "fr": "Fente",
+          "es": "Zancada",
+          "pt": "Afundo",
+          "it": "Affondo",
+          "ru": "Выпад",
+          "ko": "런지",
+          "zh-Hans": "弓步",
+          "zh-Hant": "弓步",
+          "ar": "اندفاع",
+          "hi": "लंज",
+          "id": "Lunge",
+          "th": "ลันจ์",
+          "vi": "Lunge",
+          "my": "ခြေလှမ်းကျယ်",
+          "sw": "Lunge"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s11",
@@ -118,7 +318,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s12",
@@ -128,7 +348,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Elbows under shoulders; keep head to heels in a line",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランク",
+          "en": "Plank",
+          "de": "Plank",
+          "fr": "Planche",
+          "es": "Plancha",
+          "pt": "Prancha",
+          "it": "Plank",
+          "ru": "Планка",
+          "ko": "플랭크",
+          "zh-Hans": "平板支撑",
+          "zh-Hant": "平板支撐",
+          "ar": "بلانك",
+          "hi": "प्लैंक",
+          "id": "Plank",
+          "th": "แพลงก์",
+          "vi": "Plank",
+          "my": "Plank",
+          "sw": "Plank"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s13",
@@ -137,7 +377,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s14",
@@ -147,7 +407,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Feet shoulder-width. Push your hips back and lower",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "スクワット",
+          "en": "Squats",
+          "de": "Kniebeuge",
+          "fr": "Squat",
+          "es": "Sentadilla",
+          "pt": "Agachamento",
+          "it": "Squat",
+          "ru": "Приседание",
+          "ko": "스쿼트",
+          "zh-Hans": "深蹲",
+          "zh-Hant": "深蹲",
+          "ar": "قرفصاء",
+          "hi": "स्क्वैट",
+          "id": "Squat",
+          "th": "สควอท",
+          "vi": "Squat",
+          "my": "ထိုင်ထ",
+          "sw": "Squat"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s15",
@@ -156,7 +436,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s16",
@@ -166,7 +466,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Knees down, keep a straight line and bend your elbows",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "膝つきプッシュアップ",
+          "en": "Knee push-ups",
+          "de": "Liegestütz auf Knien",
+          "fr": "Pompes sur les genoux",
+          "es": "Flexiones de rodillas",
+          "pt": "Flexões de joelhos",
+          "it": "Flessioni sulle ginocchia",
+          "ru": "Отжимания с колен",
+          "ko": "무릎 푸시업",
+          "zh-Hans": "跪姿俯卧撑",
+          "zh-Hant": "跪姿俯臥撐",
+          "ar": "تمرين الضغط على الركبتين",
+          "hi": "घुटनों पर पुश-अप",
+          "id": "Push-up lutut",
+          "th": "วิดพื้นคุกเข่า",
+          "vi": "Chống đẩy quỳ gối",
+          "my": "ဒူးထောက် ဒိုက်ထိုး",
+          "sw": "Push-up za magoti"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s17",
@@ -175,7 +495,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s18",
@@ -185,7 +525,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "On your back, knees bent. Squeeze and lift your hips",
-        "illustrationId": "glute-bridge-supine"
+        "illustrationId": "glute-bridge-supine",
+        "names": {
+          "ja": "グルートブリッジ",
+          "en": "Glute bridges",
+          "de": "Gesäßbrücke",
+          "fr": "Pont fessier",
+          "es": "Puente de glúteos",
+          "pt": "Ponte de glúteos",
+          "it": "Ponte glutei",
+          "ru": "Ягодичный мост",
+          "ko": "글루트 브리지",
+          "zh-Hans": "臀桥",
+          "zh-Hant": "臀橋",
+          "ar": "جسر الأرداف",
+          "hi": "ग्लूट ब्रिज",
+          "id": "Jembatan glute",
+          "th": "สะพานก้น",
+          "vi": "Cầu mông",
+          "my": "တင်ပါး တံတား",
+          "sw": "Daraja la matako"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s19",
@@ -194,7 +554,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s20",
@@ -204,7 +584,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step side to side, bringing your feet together. Swing your arms",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "ステップタッチ",
+          "en": "Step touch",
+          "de": "Step Touch",
+          "fr": "Step touch",
+          "es": "Paso lateral",
+          "pt": "Passo lateral",
+          "it": "Step touch",
+          "ru": "Степ-тач",
+          "ko": "스텝 터치",
+          "zh-Hans": "侧步点地",
+          "zh-Hant": "側步點地",
+          "ar": "خطوة جانبية",
+          "hi": "स्टेप टच",
+          "id": "Step touch",
+          "th": "สเต็ปทัช",
+          "vi": "Bước ngang chạm chân",
+          "my": "ဘေးလှမ်း ထိ",
+          "sw": "Hatua ya pembeni"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s21",
@@ -213,7 +613,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s22",
@@ -223,7 +643,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step out, bend the front knee, return. Alternate sides",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "ランジ",
+          "en": "Lunges",
+          "de": "Ausfallschritt",
+          "fr": "Fente",
+          "es": "Zancada",
+          "pt": "Afundo",
+          "it": "Affondo",
+          "ru": "Выпад",
+          "ko": "런지",
+          "zh-Hans": "弓步",
+          "zh-Hant": "弓步",
+          "ar": "اندفاع",
+          "hi": "लंज",
+          "id": "Lunge",
+          "th": "ลันจ์",
+          "vi": "Lunge",
+          "my": "ခြေလှမ်းကျယ်",
+          "sw": "Lunge"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s23",
@@ -232,7 +672,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s24",
@@ -242,7 +702,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Elbows under shoulders; keep head to heels in a line",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランク",
+          "en": "Plank",
+          "de": "Plank",
+          "fr": "Planche",
+          "es": "Plancha",
+          "pt": "Prancha",
+          "it": "Plank",
+          "ru": "Планка",
+          "ko": "플랭크",
+          "zh-Hans": "平板支撑",
+          "zh-Hant": "平板支撐",
+          "ar": "بلانك",
+          "hi": "प्लैंक",
+          "id": "Plank",
+          "th": "แพลงก์",
+          "vi": "Plank",
+          "my": "Plank",
+          "sw": "Plank"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s25",
@@ -251,7 +731,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s26",
@@ -261,7 +761,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Feet shoulder-width. Push your hips back and lower",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "スクワット",
+          "en": "Squats",
+          "de": "Kniebeuge",
+          "fr": "Squat",
+          "es": "Sentadilla",
+          "pt": "Agachamento",
+          "it": "Squat",
+          "ru": "Приседание",
+          "ko": "스쿼트",
+          "zh-Hans": "深蹲",
+          "zh-Hant": "深蹲",
+          "ar": "قرفصاء",
+          "hi": "स्क्वैट",
+          "id": "Squat",
+          "th": "สควอท",
+          "vi": "Squat",
+          "my": "ထိုင်ထ",
+          "sw": "Squat"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s27",
@@ -270,7 +790,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s28",
@@ -280,7 +820,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Knees down, keep a straight line and bend your elbows",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "膝つきプッシュアップ",
+          "en": "Knee push-ups",
+          "de": "Liegestütz auf Knien",
+          "fr": "Pompes sur les genoux",
+          "es": "Flexiones de rodillas",
+          "pt": "Flexões de joelhos",
+          "it": "Flessioni sulle ginocchia",
+          "ru": "Отжимания с колен",
+          "ko": "무릎 푸시업",
+          "zh-Hans": "跪姿俯卧撑",
+          "zh-Hant": "跪姿俯臥撐",
+          "ar": "تمرين الضغط على الركبتين",
+          "hi": "घुटनों पर पुश-अप",
+          "id": "Push-up lutut",
+          "th": "วิดพื้นคุกเข่า",
+          "vi": "Chống đẩy quỳ gối",
+          "my": "ဒူးထောက် ဒိုက်ထိုး",
+          "sw": "Push-up za magoti"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s29",
@@ -289,7 +849,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s30",
@@ -299,7 +879,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "On your back, knees bent. Squeeze and lift your hips",
-        "illustrationId": "glute-bridge-supine"
+        "illustrationId": "glute-bridge-supine",
+        "names": {
+          "ja": "グルートブリッジ",
+          "en": "Glute bridges",
+          "de": "Gesäßbrücke",
+          "fr": "Pont fessier",
+          "es": "Puente de glúteos",
+          "pt": "Ponte de glúteos",
+          "it": "Ponte glutei",
+          "ru": "Ягодичный мост",
+          "ko": "글루트 브리지",
+          "zh-Hans": "臀桥",
+          "zh-Hant": "臀橋",
+          "ar": "جسر الأرداف",
+          "hi": "ग्लूट ब्रिज",
+          "id": "Jembatan glute",
+          "th": "สะพานก้น",
+          "vi": "Cầu mông",
+          "my": "တင်ပါး တံတား",
+          "sw": "Daraja la matako"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s31",
@@ -308,7 +908,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s32",
@@ -318,7 +938,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step side to side, bringing your feet together. Swing your arms",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "ステップタッチ",
+          "en": "Step touch",
+          "de": "Step Touch",
+          "fr": "Step touch",
+          "es": "Paso lateral",
+          "pt": "Passo lateral",
+          "it": "Step touch",
+          "ru": "Степ-тач",
+          "ko": "스텝 터치",
+          "zh-Hans": "侧步点地",
+          "zh-Hant": "側步點地",
+          "ar": "خطوة جانبية",
+          "hi": "स्टेप टच",
+          "id": "Step touch",
+          "th": "สเต็ปทัช",
+          "vi": "Bước ngang chạm chân",
+          "my": "ဘေးလှမ်း ထိ",
+          "sw": "Hatua ya pembeni"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s33",
@@ -327,7 +967,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s34",
@@ -337,7 +997,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step out, bend the front knee, return. Alternate sides",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "ランジ",
+          "en": "Lunges",
+          "de": "Ausfallschritt",
+          "fr": "Fente",
+          "es": "Zancada",
+          "pt": "Afundo",
+          "it": "Affondo",
+          "ru": "Выпад",
+          "ko": "런지",
+          "zh-Hans": "弓步",
+          "zh-Hant": "弓步",
+          "ar": "اندفاع",
+          "hi": "लंज",
+          "id": "Lunge",
+          "th": "ลันจ์",
+          "vi": "Lunge",
+          "my": "ခြေလှမ်းကျယ်",
+          "sw": "Lunge"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s35",
@@ -346,7 +1026,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s36",
@@ -356,7 +1056,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Elbows under shoulders; keep head to heels in a line",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランク",
+          "en": "Plank",
+          "de": "Plank",
+          "fr": "Planche",
+          "es": "Plancha",
+          "pt": "Prancha",
+          "it": "Plank",
+          "ru": "Планка",
+          "ko": "플랭크",
+          "zh-Hans": "平板支撑",
+          "zh-Hant": "平板支撐",
+          "ar": "بلانك",
+          "hi": "प्लैंक",
+          "id": "Plank",
+          "th": "แพลงก์",
+          "vi": "Plank",
+          "my": "Plank",
+          "sw": "Plank"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s37",
@@ -365,7 +1085,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s38",
@@ -375,7 +1115,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Feet shoulder-width. Push your hips back and lower",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "スクワット",
+          "en": "Squats",
+          "de": "Kniebeuge",
+          "fr": "Squat",
+          "es": "Sentadilla",
+          "pt": "Agachamento",
+          "it": "Squat",
+          "ru": "Приседание",
+          "ko": "스쿼트",
+          "zh-Hans": "深蹲",
+          "zh-Hant": "深蹲",
+          "ar": "قرفصاء",
+          "hi": "स्क्वैट",
+          "id": "Squat",
+          "th": "สควอท",
+          "vi": "Squat",
+          "my": "ထိုင်ထ",
+          "sw": "Squat"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s39",
@@ -384,7 +1144,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s40",
@@ -394,7 +1174,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Knees down, keep a straight line and bend your elbows",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "膝つきプッシュアップ",
+          "en": "Knee push-ups",
+          "de": "Liegestütz auf Knien",
+          "fr": "Pompes sur les genoux",
+          "es": "Flexiones de rodillas",
+          "pt": "Flexões de joelhos",
+          "it": "Flessioni sulle ginocchia",
+          "ru": "Отжимания с колен",
+          "ko": "무릎 푸시업",
+          "zh-Hans": "跪姿俯卧撑",
+          "zh-Hant": "跪姿俯臥撐",
+          "ar": "تمرين الضغط على الركبتين",
+          "hi": "घुटनों पर पुश-अप",
+          "id": "Push-up lutut",
+          "th": "วิดพื้นคุกเข่า",
+          "vi": "Chống đẩy quỳ gối",
+          "my": "ဒူးထောက် ဒိုက်ထိုး",
+          "sw": "Push-up za magoti"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s41",
@@ -403,7 +1203,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s42",
@@ -413,7 +1233,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "On your back, knees bent. Squeeze and lift your hips",
-        "illustrationId": "glute-bridge-supine"
+        "illustrationId": "glute-bridge-supine",
+        "names": {
+          "ja": "グルートブリッジ",
+          "en": "Glute bridges",
+          "de": "Gesäßbrücke",
+          "fr": "Pont fessier",
+          "es": "Puente de glúteos",
+          "pt": "Ponte de glúteos",
+          "it": "Ponte glutei",
+          "ru": "Ягодичный мост",
+          "ko": "글루트 브리지",
+          "zh-Hans": "臀桥",
+          "zh-Hant": "臀橋",
+          "ar": "جسر الأرداف",
+          "hi": "ग्लूट ब्रिज",
+          "id": "Jembatan glute",
+          "th": "สะพานก้น",
+          "vi": "Cầu mông",
+          "my": "တင်ပါး တံတား",
+          "sw": "Daraja la matako"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s43",
@@ -422,7 +1262,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s44",
@@ -432,7 +1292,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step side to side, bringing your feet together. Swing your arms",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "ステップタッチ",
+          "en": "Step touch",
+          "de": "Step Touch",
+          "fr": "Step touch",
+          "es": "Paso lateral",
+          "pt": "Passo lateral",
+          "it": "Step touch",
+          "ru": "Степ-тач",
+          "ko": "스텝 터치",
+          "zh-Hans": "侧步点地",
+          "zh-Hant": "側步點地",
+          "ar": "خطوة جانبية",
+          "hi": "स्टेप टच",
+          "id": "Step touch",
+          "th": "สเต็ปทัช",
+          "vi": "Bước ngang chạm chân",
+          "my": "ဘေးလှမ်း ထိ",
+          "sw": "Hatua ya pembeni"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s45",
@@ -441,7 +1321,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s46",
@@ -451,7 +1351,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Step out, bend the front knee, return. Alternate sides",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "ランジ",
+          "en": "Lunges",
+          "de": "Ausfallschritt",
+          "fr": "Fente",
+          "es": "Zancada",
+          "pt": "Afundo",
+          "it": "Affondo",
+          "ru": "Выпад",
+          "ko": "런지",
+          "zh-Hans": "弓步",
+          "zh-Hant": "弓步",
+          "ar": "اندفاع",
+          "hi": "लंज",
+          "id": "Lunge",
+          "th": "ลันจ์",
+          "vi": "Lunge",
+          "my": "ခြေလှမ်းကျယ်",
+          "sw": "Lunge"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s47",
@@ -460,7 +1380,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s48",
@@ -470,7 +1410,27 @@
         "durationSeconds": 45,
         "type": 1,
         "description": "Elbows under shoulders; keep head to heels in a line",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランク",
+          "en": "Plank",
+          "de": "Plank",
+          "fr": "Planche",
+          "es": "Plancha",
+          "pt": "Prancha",
+          "it": "Plank",
+          "ru": "Планка",
+          "ko": "플랭크",
+          "zh-Hans": "平板支撑",
+          "zh-Hant": "平板支撐",
+          "ar": "بلانك",
+          "hi": "प्लैंक",
+          "id": "Plank",
+          "th": "แพลงก์",
+          "vi": "Plank",
+          "my": "Plank",
+          "sw": "Plank"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s49",
@@ -479,7 +1439,27 @@
         "name": "Rest",
         "durationSeconds": 15,
         "type": 2,
-        "description": "Catch your breath"
+        "description": "Catch your breath",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fullbody-30-m1-s50",
@@ -488,9 +1468,53 @@
         "name": "Cool-down",
         "durationSeconds": 240,
         "type": 2,
-        "description": "Walk to settle your breathing and stretch lightly"
+        "description": "Walk to settle your breathing and stretch lightly",
+        "names": {
+          "ja": "クールダウン",
+          "en": "Cool-down",
+          "de": "Abkühlen",
+          "fr": "Retour au calme",
+          "es": "Enfriamiento",
+          "pt": "Desaquecimento",
+          "it": "Defaticamento",
+          "ru": "Заминка",
+          "ko": "쿨다운",
+          "zh-Hans": "放松",
+          "zh-Hant": "放鬆",
+          "ar": "تهدئة",
+          "hi": "कूल-डाउन",
+          "id": "Pendinginan",
+          "th": "คูลดาวน์",
+          "vi": "Thả lỏng",
+          "my": "အအေးခံ",
+          "sw": "Kupoa"
+        }
       }
     ],
-    "description": "A 2-minute warm-up, then 4 rounds of 6 exercises (squats, knee push-ups, glute bridges, step touch, lunges and plank; 45 seconds each with 15 seconds rest), then a 4-minute cool-down (30 minutes in total). No jumping. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "A 2-minute warm-up, then 4 rounds of 6 exercises (squats, knee push-ups, glute bridges, step touch, lunges and plank; 45 seconds each with 15 seconds rest), then a 4-minute cool-down (30 minutes in total). No jumping. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "names": {
+      "ja": "全身宅トレ 30分",
+      "en": "Full-Body Home Workout 30",
+      "de": "Ganzkörper zu Hause 30",
+      "fr": "Corps entier à la maison 30",
+      "es": "Cuerpo completo en casa 30",
+      "pt": "Corpo inteiro em casa 30",
+      "it": "Corpo intero a casa 30",
+      "ru": "Всё тело дома 30",
+      "ko": "전신 홈트레이닝 30분",
+      "zh-Hans": "全身居家训练 30分钟",
+      "zh-Hant": "全身居家訓練 30分鐘",
+      "ar": "تمرين الجسم كاملاً في المنزل 30",
+      "hi": "पूरा शरीर घर पर 30",
+      "id": "Seluruh Tubuh di Rumah 30",
+      "th": "ออกกำลังกายทั้งตัวที่บ้าน 30 นาที",
+      "vi": "Toàn thân tại nhà 30 phút",
+      "my": "အိမ်တွင် တစ်ကိုယ်လုံး 30 မိနစ်",
+      "sw": "Mwili Mzima Nyumbani 30"
+    },
+    "descriptions": {
+      "ja": "ウォームアップ2分→6種目(スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ、プランク。各45秒+休憩15秒)を4周→クールダウン4分(合計30分)。ジャンプはありません。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+      "en": "A 2-minute warm-up, then 4 rounds of 6 exercises (squats, knee push-ups, glute bridges, step touch, lunges and plank; 45 seconds each with 15 seconds rest), then a 4-minute cool-down (30 minutes in total). No jumping. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    }
   }
 }

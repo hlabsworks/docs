@@ -36,7 +36,27 @@
         "menuId": "cat-routine-run-full-m3",
         "setsOverride": null
       }
-    ]
+    ],
+    "names": {
+      "ja": "ランニング前後セット",
+      "en": "Run Before & After Set",
+      "de": "Vor & nach dem Lauf",
+      "fr": "Avant et après la course",
+      "es": "Antes y después de correr",
+      "pt": "Antes e depois da corrida",
+      "it": "Prima e dopo la corsa",
+      "ru": "До и после бега",
+      "ko": "러닝 전후 세트",
+      "zh-Hans": "跑步前后套餐",
+      "zh-Hant": "跑步前後套餐",
+      "ar": "قبل الجري وبعده",
+      "hi": "दौड़ से पहले और बाद",
+      "id": "Sebelum & Sesudah Lari",
+      "th": "ก่อนและหลังวิ่ง",
+      "vi": "Trước & sau khi chạy",
+      "my": "ပြေးခါနီးနှင့် ပြေးပြီးနောက်",
+      "sw": "Kabla na Baada ya Kukimbia"
+    }
   },
   "menus": [
     {
@@ -62,7 +82,27 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Jog easily to warm up",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "ウォームアップ",
+            "en": "Warm-up",
+            "de": "Aufwärmen",
+            "fr": "Échauffement",
+            "es": "Calentamiento",
+            "pt": "Aquecimento",
+            "it": "Riscaldamento",
+            "ru": "Разминка",
+            "ko": "워밍업",
+            "zh-Hans": "热身",
+            "zh-Hant": "熱身",
+            "ar": "إحماء",
+            "hi": "वार्म-अप",
+            "id": "Pemanasan",
+            "th": "วอร์มอัพ",
+            "vi": "Khởi động",
+            "my": "အပူပေး",
+            "sw": "Kuamsha mwili"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s2",
@@ -72,7 +112,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Lift your knees to hip height and swing your arms",
-          "illustrationId": "high-knees-run"
+          "illustrationId": "high-knees-run",
+          "names": {
+            "ja": "膝上げ",
+            "en": "High knees",
+            "de": "Knieheben",
+            "fr": "Montées de genoux",
+            "es": "Elevación de rodillas",
+            "pt": "Elevação de joelhos",
+            "it": "Sollevamento ginocchia",
+            "ru": "Подъём колен",
+            "ko": "무릎 올리기",
+            "zh-Hans": "高抬腿",
+            "zh-Hant": "高抬腿",
+            "ar": "رفع الركبتين",
+            "hi": "घुटने उठाना",
+            "id": "Angkat lutut",
+            "th": "ยกเข่า",
+            "vi": "Nâng gối",
+            "my": "ဒူး မြှောက်",
+            "sw": "Kuinua magoti"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s3",
@@ -81,7 +141,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s4",
@@ -91,7 +171,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Skip high with arm swings. Short ground contact",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "スキップ",
+            "en": "Skips",
+            "de": "Skipping",
+            "fr": "Skipping",
+            "es": "Skipping",
+            "pt": "Skipping",
+            "it": "Skipping",
+            "ru": "Скиппинг",
+            "ko": "스키핑",
+            "zh-Hans": "跳步",
+            "zh-Hant": "跳步",
+            "ar": "سكيبينغ",
+            "hi": "स्किपिंग",
+            "id": "Skipping",
+            "th": "สคิปปิ้ง",
+            "vi": "Chạy skipping",
+            "my": "ခုန်ဆွ",
+            "sw": "Kuruka-ruka"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s5",
@@ -100,7 +200,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s6",
@@ -110,7 +230,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Bound forward with long, springy strides",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "バウンディング",
+            "en": "Bounding",
+            "de": "Bounding",
+            "fr": "Foulées bondissantes",
+            "es": "Saltos largos",
+            "pt": "Saltos longos",
+            "it": "Balzi lunghi",
+            "ru": "Прыжки в длину шагами",
+            "ko": "바운딩",
+            "zh-Hans": "跨步跳",
+            "zh-Hant": "跨步跳",
+            "ar": "قفزات طويلة",
+            "hi": "बाउंडिंग",
+            "id": "Bounding",
+            "th": "กระโดดก้าวยาว",
+            "vi": "Nhảy bước dài",
+            "my": "ခြေလှမ်းကျယ် ခုန်",
+            "sw": "Kuruka kwa hatua ndefu"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s7",
@@ -119,7 +259,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s8",
@@ -129,7 +289,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Run smoothly at about 80 percent effort. Stay relaxed",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "流し",
+            "en": "Strides",
+            "de": "Steigerungen",
+            "fr": "Lignes droites",
+            "es": "Progresiones",
+            "pt": "Tiros leves",
+            "it": "Allunghi",
+            "ru": "Ускорения",
+            "ko": "스트라이드",
+            "zh-Hans": "加速跑",
+            "zh-Hant": "加速跑",
+            "ar": "انطلاقات خفيفة",
+            "hi": "स्ट्राइड्स",
+            "id": "Strides",
+            "th": "วิ่งเร่ง",
+            "vi": "Chạy tăng tốc",
+            "my": "အရှိန်တင် ပြေး",
+            "sw": "Hatua za kasi"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s9",
@@ -138,7 +318,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s10",
@@ -148,7 +348,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Lift your knees to hip height and swing your arms",
-          "illustrationId": "high-knees-run"
+          "illustrationId": "high-knees-run",
+          "names": {
+            "ja": "膝上げ",
+            "en": "High knees",
+            "de": "Knieheben",
+            "fr": "Montées de genoux",
+            "es": "Elevación de rodillas",
+            "pt": "Elevação de joelhos",
+            "it": "Sollevamento ginocchia",
+            "ru": "Подъём колен",
+            "ko": "무릎 올리기",
+            "zh-Hans": "高抬腿",
+            "zh-Hant": "高抬腿",
+            "ar": "رفع الركبتين",
+            "hi": "घुटने उठाना",
+            "id": "Angkat lutut",
+            "th": "ยกเข่า",
+            "vi": "Nâng gối",
+            "my": "ဒူး မြှောက်",
+            "sw": "Kuinua magoti"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s11",
@@ -157,7 +377,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s12",
@@ -167,7 +407,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Skip high with arm swings. Short ground contact",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "スキップ",
+            "en": "Skips",
+            "de": "Skipping",
+            "fr": "Skipping",
+            "es": "Skipping",
+            "pt": "Skipping",
+            "it": "Skipping",
+            "ru": "Скиппинг",
+            "ko": "스키핑",
+            "zh-Hans": "跳步",
+            "zh-Hant": "跳步",
+            "ar": "سكيبينغ",
+            "hi": "स्किपिंग",
+            "id": "Skipping",
+            "th": "สคิปปิ้ง",
+            "vi": "Chạy skipping",
+            "my": "ခုန်ဆွ",
+            "sw": "Kuruka-ruka"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s13",
@@ -176,7 +436,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s14",
@@ -186,7 +466,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Bound forward with long, springy strides",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "バウンディング",
+            "en": "Bounding",
+            "de": "Bounding",
+            "fr": "Foulées bondissantes",
+            "es": "Saltos largos",
+            "pt": "Saltos longos",
+            "it": "Balzi lunghi",
+            "ru": "Прыжки в длину шагами",
+            "ko": "바운딩",
+            "zh-Hans": "跨步跳",
+            "zh-Hant": "跨步跳",
+            "ar": "قفزات طويلة",
+            "hi": "बाउंडिंग",
+            "id": "Bounding",
+            "th": "กระโดดก้าวยาว",
+            "vi": "Nhảy bước dài",
+            "my": "ခြေလှမ်းကျယ် ခုန်",
+            "sw": "Kuruka kwa hatua ndefu"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s15",
@@ -195,7 +495,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s16",
@@ -205,7 +525,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Run smoothly at about 80 percent effort. Stay relaxed",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "流し",
+            "en": "Strides",
+            "de": "Steigerungen",
+            "fr": "Lignes droites",
+            "es": "Progresiones",
+            "pt": "Tiros leves",
+            "it": "Allunghi",
+            "ru": "Ускорения",
+            "ko": "스트라이드",
+            "zh-Hans": "加速跑",
+            "zh-Hant": "加速跑",
+            "ar": "انطلاقات خفيفة",
+            "hi": "स्ट्राइड्स",
+            "id": "Strides",
+            "th": "วิ่งเร่ง",
+            "vi": "Chạy tăng tốc",
+            "my": "အရှိန်တင် ပြေး",
+            "sw": "Hatua za kasi"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s17",
@@ -214,7 +554,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s18",
@@ -224,7 +584,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Run smoothly at about 80 percent effort. Stay relaxed",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "流し",
+            "en": "Strides",
+            "de": "Steigerungen",
+            "fr": "Lignes droites",
+            "es": "Progresiones",
+            "pt": "Tiros leves",
+            "it": "Allunghi",
+            "ru": "Ускорения",
+            "ko": "스트라이드",
+            "zh-Hans": "加速跑",
+            "zh-Hant": "加速跑",
+            "ar": "انطلاقات خفيفة",
+            "hi": "स्ट्राइड्स",
+            "id": "Strides",
+            "th": "วิ่งเร่ง",
+            "vi": "Chạy tăng tốc",
+            "my": "အရှိန်တင် ပြေး",
+            "sw": "Hatua za kasi"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s19",
@@ -233,7 +613,27 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Walk back and catch your breath"
+          "description": "Walk back and catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m1-s20",
@@ -242,10 +642,54 @@
           "name": "Cool-down",
           "durationSeconds": 180,
           "type": 2,
-          "description": "Walk or jog slowly to settle your breathing"
+          "description": "Walk or jog slowly to settle your breathing",
+          "names": {
+            "ja": "クールダウン",
+            "en": "Cool-down",
+            "de": "Abkühlen",
+            "fr": "Retour au calme",
+            "es": "Enfriamiento",
+            "pt": "Desaquecimento",
+            "it": "Defaticamento",
+            "ru": "Заминка",
+            "ko": "쿨다운",
+            "zh-Hans": "放松",
+            "zh-Hant": "放鬆",
+            "ar": "تهدئة",
+            "hi": "कूल-डाउन",
+            "id": "Pendinginan",
+            "th": "คูลดาวน์",
+            "vi": "Thả lỏng",
+            "my": "အအေးခံ",
+            "sw": "Kupoa"
+          }
         }
       ],
-      "description": "A 3-minute warm-up, 9 drills (30 seconds each with 30 seconds rest), then a 3-minute cool-down (15 minutes in total). High knees, skips, bounding and strides twice through, then one more set of strides. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+      "description": "A 3-minute warm-up, 9 drills (30 seconds each with 30 seconds rest), then a 3-minute cool-down (15 minutes in total). High knees, skips, bounding and strides twice through, then one more set of strides. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+      "names": {
+        "ja": "ランニング ドリル 15分",
+        "en": "Running Drills 15",
+        "de": "Lauf-Drills 15",
+        "fr": "Éducatifs de course 15",
+        "es": "Ejercicios de técnica de carrera 15",
+        "pt": "Exercícios de corrida 15",
+        "it": "Drill di corsa 15",
+        "ru": "Беговые упражнения 15",
+        "ko": "러닝 드릴 15분",
+        "zh-Hans": "跑步技术练习 15分钟",
+        "zh-Hant": "跑步技術練習 15分鐘",
+        "ar": "تدريبات الجري 15",
+        "hi": "रनिंग ड्रिल 15",
+        "id": "Drill Lari 15",
+        "th": "แบบฝึกวิ่ง 15 นาที",
+        "vi": "Bài tập kỹ thuật chạy 15 phút",
+        "my": "ပြေး လေ့ကျင့်ခန်း 15 မိနစ်",
+        "sw": "Mazoezi ya Kukimbia 15"
+      },
+      "descriptions": {
+        "ja": "ウォームアップ3分→ドリル9本(各30秒+休憩30秒)→クールダウン3分(合計15分)。膝上げ、スキップ、バウンディング、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+        "en": "A 3-minute warm-up, 9 drills (30 seconds each with 30 seconds rest), then a 3-minute cool-down (15 minutes in total). High knees, skips, bounding and strides twice through, then one more set of strides. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+      }
     },
     {
       "id": "cat-routine-run-full-gap",
@@ -269,10 +713,54 @@
           "name": "Rest",
           "durationSeconds": 30,
           "type": 2,
-          "description": "Drink some water and get ready for the next menu"
+          "description": "Drink some water and get ready for the next menu",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         }
       ],
-      "description": "A short break between the menus of this routine."
+      "description": "A short break between the menus of this routine.",
+      "names": {
+        "ja": "合間の休憩 30秒",
+        "en": "Break 30 s",
+        "de": "Pause",
+        "fr": "Repos",
+        "es": "Descanso",
+        "pt": "Descanso",
+        "it": "Riposo",
+        "ru": "Отдых",
+        "ko": "휴식",
+        "zh-Hans": "休息",
+        "zh-Hant": "休息",
+        "ar": "استراحة",
+        "hi": "आराम",
+        "id": "Istirahat",
+        "th": "พัก",
+        "vi": "Nghỉ",
+        "my": "နားချိန်",
+        "sw": "Mapumziko"
+      },
+      "descriptions": {
+        "ja": "メニューの合間の休憩です。",
+        "en": "A short break between the menus of this routine."
+      }
     },
     {
       "id": "cat-routine-run-full-m2",
@@ -297,7 +785,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "Jog or walk slowly to warm up",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "ウォームアップ",
+            "en": "Warm-up",
+            "de": "Aufwärmen",
+            "fr": "Échauffement",
+            "es": "Calentamiento",
+            "pt": "Aquecimento",
+            "it": "Riscaldamento",
+            "ru": "Разминка",
+            "ko": "워밍업",
+            "zh-Hans": "热身",
+            "zh-Hant": "熱身",
+            "ar": "إحماء",
+            "hi": "वार्म-अप",
+            "id": "Pemanasan",
+            "th": "วอร์มอัพ",
+            "vi": "Khởi động",
+            "my": "အပူပေး",
+            "sw": "Kuamsha mwili"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s2",
@@ -307,7 +815,27 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "速く",
+            "en": "Fast",
+            "de": "Schnell",
+            "fr": "Vite",
+            "es": "Rápido",
+            "pt": "Rápido",
+            "it": "Veloce",
+            "ru": "Быстро",
+            "ko": "빠르게",
+            "zh-Hans": "快速",
+            "zh-Hant": "快速",
+            "ar": "بسرعة",
+            "hi": "तेज़",
+            "id": "Cepat",
+            "th": "เร็ว",
+            "vi": "Nhanh",
+            "my": "မြန်မြန်",
+            "sw": "Haraka"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s3",
@@ -316,7 +844,27 @@
           "name": "Easy",
           "durationSeconds": 120,
           "type": 2,
-          "description": "Jog or walk slowly to recover"
+          "description": "Jog or walk slowly to recover",
+          "names": {
+            "ja": "ゆっくり",
+            "en": "Easy",
+            "de": "Langsam",
+            "fr": "Lentement",
+            "es": "Despacio",
+            "pt": "Devagar",
+            "it": "Lentamente",
+            "ru": "Медленно",
+            "ko": "천천히",
+            "zh-Hans": "慢慢来",
+            "zh-Hant": "慢慢來",
+            "ar": "ببطء",
+            "hi": "धीरे-धीरे",
+            "id": "Perlahan",
+            "th": "ช้าๆ",
+            "vi": "Chậm rãi",
+            "my": "ဖြည်းဖြည်း",
+            "sw": "Polepole"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s4",
@@ -326,7 +874,27 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "速く",
+            "en": "Fast",
+            "de": "Schnell",
+            "fr": "Vite",
+            "es": "Rápido",
+            "pt": "Rápido",
+            "it": "Veloce",
+            "ru": "Быстро",
+            "ko": "빠르게",
+            "zh-Hans": "快速",
+            "zh-Hant": "快速",
+            "ar": "بسرعة",
+            "hi": "तेज़",
+            "id": "Cepat",
+            "th": "เร็ว",
+            "vi": "Nhanh",
+            "my": "မြန်မြန်",
+            "sw": "Haraka"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s5",
@@ -335,7 +903,27 @@
           "name": "Easy",
           "durationSeconds": 120,
           "type": 2,
-          "description": "Jog or walk slowly to recover"
+          "description": "Jog or walk slowly to recover",
+          "names": {
+            "ja": "ゆっくり",
+            "en": "Easy",
+            "de": "Langsam",
+            "fr": "Lentement",
+            "es": "Despacio",
+            "pt": "Devagar",
+            "it": "Lentamente",
+            "ru": "Медленно",
+            "ko": "천천히",
+            "zh-Hans": "慢慢来",
+            "zh-Hant": "慢慢來",
+            "ar": "ببطء",
+            "hi": "धीरे-धीरे",
+            "id": "Perlahan",
+            "th": "ช้าๆ",
+            "vi": "Chậm rãi",
+            "my": "ဖြည်းဖြည်း",
+            "sw": "Polepole"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s6",
@@ -345,7 +933,27 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "速く",
+            "en": "Fast",
+            "de": "Schnell",
+            "fr": "Vite",
+            "es": "Rápido",
+            "pt": "Rápido",
+            "it": "Veloce",
+            "ru": "Быстро",
+            "ko": "빠르게",
+            "zh-Hans": "快速",
+            "zh-Hant": "快速",
+            "ar": "بسرعة",
+            "hi": "तेज़",
+            "id": "Cepat",
+            "th": "เร็ว",
+            "vi": "Nhanh",
+            "my": "မြန်မြန်",
+            "sw": "Haraka"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s7",
@@ -354,7 +962,27 @@
           "name": "Easy",
           "durationSeconds": 120,
           "type": 2,
-          "description": "Jog or walk slowly to recover"
+          "description": "Jog or walk slowly to recover",
+          "names": {
+            "ja": "ゆっくり",
+            "en": "Easy",
+            "de": "Langsam",
+            "fr": "Lentement",
+            "es": "Despacio",
+            "pt": "Devagar",
+            "it": "Lentamente",
+            "ru": "Медленно",
+            "ko": "천천히",
+            "zh-Hans": "慢慢来",
+            "zh-Hant": "慢慢來",
+            "ar": "ببطء",
+            "hi": "धीरे-धीरे",
+            "id": "Perlahan",
+            "th": "ช้าๆ",
+            "vi": "Chậm rãi",
+            "my": "ဖြည်းဖြည်း",
+            "sw": "Polepole"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s8",
@@ -364,7 +992,27 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "速く",
+            "en": "Fast",
+            "de": "Schnell",
+            "fr": "Vite",
+            "es": "Rápido",
+            "pt": "Rápido",
+            "it": "Veloce",
+            "ru": "Быстро",
+            "ko": "빠르게",
+            "zh-Hans": "快速",
+            "zh-Hant": "快速",
+            "ar": "بسرعة",
+            "hi": "तेज़",
+            "id": "Cepat",
+            "th": "เร็ว",
+            "vi": "Nhanh",
+            "my": "မြန်မြန်",
+            "sw": "Haraka"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s9",
@@ -373,7 +1021,27 @@
           "name": "Easy",
           "durationSeconds": 120,
           "type": 2,
-          "description": "Jog or walk slowly to recover"
+          "description": "Jog or walk slowly to recover",
+          "names": {
+            "ja": "ゆっくり",
+            "en": "Easy",
+            "de": "Langsam",
+            "fr": "Lentement",
+            "es": "Despacio",
+            "pt": "Devagar",
+            "it": "Lentamente",
+            "ru": "Медленно",
+            "ko": "천천히",
+            "zh-Hans": "慢慢来",
+            "zh-Hant": "慢慢來",
+            "ar": "ببطء",
+            "hi": "धीरे-धीरे",
+            "id": "Perlahan",
+            "th": "ช้าๆ",
+            "vi": "Chậm rãi",
+            "my": "ဖြည်းဖြည်း",
+            "sw": "Polepole"
+          }
         },
         {
           "id": "cat-routine-run-full-m2-s10",
@@ -382,10 +1050,54 @@
           "name": "Cool-down",
           "durationSeconds": 300,
           "type": 2,
-          "description": "Walk until your breathing and heart rate settle"
+          "description": "Walk until your breathing and heart rate settle",
+          "names": {
+            "ja": "クールダウン",
+            "en": "Cool-down",
+            "de": "Abkühlen",
+            "fr": "Retour au calme",
+            "es": "Enfriamiento",
+            "pt": "Desaquecimento",
+            "it": "Defaticamento",
+            "ru": "Заминка",
+            "ko": "쿨다운",
+            "zh-Hans": "放松",
+            "zh-Hant": "放鬆",
+            "ar": "تهدئة",
+            "hi": "कूल-डाउन",
+            "id": "Pendinginan",
+            "th": "คูลดาวน์",
+            "vi": "Thả lỏng",
+            "my": "အအေးခံ",
+            "sw": "Kupoa"
+          }
         }
       ],
-      "description": "5-minute warm-up, then 4 rounds of 3 minutes fast and 2 minutes easy, and a 5-minute cool-down (30 minutes in total). Fast means hard enough that talking gets broken up. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+      "description": "5-minute warm-up, then 4 rounds of 3 minutes fast and 2 minutes easy, and a 5-minute cool-down (30 minutes in total). Fast means hard enough that talking gets broken up. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "names": {
+        "ja": "インターバル走 30分",
+        "en": "Interval Run 30",
+        "de": "Intervall-Lauf 30",
+        "fr": "Course par intervalles 30",
+        "es": "Carrera por intervalos 30",
+        "pt": "Corrida intervalada 30",
+        "it": "Corsa a intervalli 30",
+        "ru": "Интервальный бег 30",
+        "ko": "인터벌 러닝 30분",
+        "zh-Hans": "间歇跑 30分钟",
+        "zh-Hant": "間歇跑 30分鐘",
+        "ar": "الجري المتقطع 30",
+        "hi": "इंटरवल रन 30",
+        "id": "Lari Interval 30",
+        "th": "วิ่งอินเทอร์วัล 30 นาที",
+        "vi": "Chạy ngắt quãng 30 phút",
+        "my": "ကြားဖြတ် ပြေး 30 မိနစ်",
+        "sw": "Kukimbia kwa Vipindi 30"
+      },
+      "descriptions": {
+        "ja": "ウォームアップ5分→(速く3分+ゆっくり2分)×4→クールダウン5分(合計30分)。速くは会話が途切れる程度の速さが目安です。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+        "en": "5-minute warm-up, then 4 rounds of 3 minutes fast and 2 minutes easy, and a 5-minute cool-down (30 minutes in total). Fast means hard enough that talking gets broken up. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+      }
     },
     {
       "id": "cat-routine-run-full-m3",
@@ -409,7 +1121,27 @@
           "name": "Opening breaths",
           "durationSeconds": 40,
           "type": 2,
-          "description": "Relax your shoulders and breathe slowly"
+          "description": "Relax your shoulders and breathe slowly",
+          "names": {
+            "ja": "はじめの深呼吸",
+            "en": "Opening breaths",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s2",
@@ -419,7 +1151,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Slowly tilt your head to the right. No bouncing",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "首を右へ",
+            "en": "Tilt neck right",
+            "de": "Kopf nach rechts",
+            "fr": "Cou vers la droite",
+            "es": "Cuello a la derecha",
+            "pt": "Pescoço para a direita",
+            "it": "Collo a destra",
+            "ru": "Шея вправо",
+            "ko": "목 오른쪽으로",
+            "zh-Hans": "脖子向右",
+            "zh-Hant": "脖子向右",
+            "ar": "الرقبة إلى اليمين",
+            "hi": "गर्दन दाएँ",
+            "id": "Leher ke kanan",
+            "th": "คอไปทางขวา",
+            "vi": "Cổ sang phải",
+            "my": "လည်ပင်း ညာ",
+            "sw": "Shingo kulia"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s3",
@@ -428,7 +1180,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s4",
@@ -438,7 +1210,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Slowly tilt your head to the left. No bouncing",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "首を左へ",
+            "en": "Tilt neck left",
+            "de": "Kopf nach links",
+            "fr": "Cou vers la gauche",
+            "es": "Cuello a la izquierda",
+            "pt": "Pescoço para a esquerda",
+            "it": "Collo a sinistra",
+            "ru": "Шея влево",
+            "ko": "목 왼쪽으로",
+            "zh-Hans": "脖子向左",
+            "zh-Hant": "脖子向左",
+            "ar": "الرقبة إلى اليسار",
+            "hi": "गर्दन बाएँ",
+            "id": "Leher ke kiri",
+            "th": "คอไปทางซ้าย",
+            "vi": "Cổ sang trái",
+            "my": "လည်ပင်း ဘယ်",
+            "sw": "Shingo kushoto"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s5",
@@ -447,7 +1239,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s6",
@@ -457,7 +1269,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Lift shoulders toward ears, then let them drop",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "肩をすくめて落とす",
+            "en": "Shrug and drop",
+            "de": "Schultern hochziehen und fallen lassen",
+            "fr": "Haussez et relâchez les épaules",
+            "es": "Encoge y suelta los hombros",
+            "pt": "Encolha e solte os ombros",
+            "it": "Alza e abbassa le spalle",
+            "ru": "Поднять и опустить плечи",
+            "ko": "어깨 으쓱하고 내리기",
+            "zh-Hans": "耸肩后放下",
+            "zh-Hant": "聳肩後放下",
+            "ar": "ارفع كتفيك ثم أسقطهما",
+            "hi": "कंधे उठाकर गिराना",
+            "id": "Angkat dan jatuhkan bahu",
+            "th": "ยักไหล่แล้วปล่อยลง",
+            "vi": "Nhún vai rồi thả xuống",
+            "my": "ပခုံး မြှောက် ချ",
+            "sw": "Pandisha na shusha mabega"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s7",
@@ -466,7 +1298,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s8",
@@ -476,7 +1328,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Clasp hands behind you, lift the chest, pull shoulders back",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "胸を開く",
+            "en": "Open the chest",
+            "de": "Brust öffnen",
+            "fr": "Ouvrez la poitrine",
+            "es": "Abre el pecho",
+            "pt": "Abra o peito",
+            "it": "Apri il petto",
+            "ru": "Раскройте грудь",
+            "ko": "가슴 펴기",
+            "zh-Hans": "打开胸部",
+            "zh-Hant": "打開胸部",
+            "ar": "افتح صدرك",
+            "hi": "छाती खोलो",
+            "id": "Buka dada",
+            "th": "เปิดอก",
+            "vi": "Mở ngực",
+            "my": "ရင်ဘတ် ဖွင့်",
+            "sw": "Fungua kifua"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s9",
@@ -485,7 +1357,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s10",
@@ -495,7 +1387,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Draw both elbows back and squeeze the shoulder blades",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "肩甲骨寄せ",
+            "en": "Shoulder blade squeeze",
+            "de": "Schulterblätter zusammenziehen",
+            "fr": "Rapprochez les omoplates",
+            "es": "Junta los omóplatos",
+            "pt": "Aperte as escápulas",
+            "it": "Unisci le scapole",
+            "ru": "Свести лопатки",
+            "ko": "견갑골 모으기",
+            "zh-Hans": "夹紧肩胛骨",
+            "zh-Hant": "夾緊肩胛骨",
+            "ar": "ضم لوحي الكتف",
+            "hi": "कंधे की हड्डियाँ मिलाना",
+            "id": "Rapatkan tulang belikat",
+            "th": "บีบสะบักเข้าหากัน",
+            "vi": "Ép xương bả vai",
+            "my": "ပခုံးရိုး စု",
+            "sw": "Bana mifupa ya mabega"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s11",
@@ -504,7 +1416,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s12",
@@ -514,7 +1446,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Circle both arms in big, slow circles",
-          "illustrationId": "arm-circles-standing"
+          "illustrationId": "arm-circles-standing",
+          "names": {
+            "ja": "腕を回す",
+            "en": "Arm circles",
+            "de": "Armkreisen",
+            "fr": "Cercles de bras",
+            "es": "Círculos con los brazos",
+            "pt": "Círculos com os braços",
+            "it": "Cerchi con le braccia",
+            "ru": "Вращение руками",
+            "ko": "팔 돌리기",
+            "zh-Hans": "手臂绕环",
+            "zh-Hant": "手臂繞環",
+            "ar": "تدوير الذراعين",
+            "hi": "बाँहें घुमाना",
+            "id": "Putar lengan",
+            "th": "หมุนแขน",
+            "vi": "Xoay tay",
+            "my": "လက် လှည့်",
+            "sw": "Kuzungusha mikono"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s13",
@@ -523,7 +1475,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s14",
@@ -533,7 +1505,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Clasp hands and reach overhead, growing tall",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "背伸び",
+            "en": "Reach up",
+            "de": "Strecken",
+            "fr": "Étirez-vous vers le haut",
+            "es": "Estírate hacia arriba",
+            "pt": "Alongue-se para cima",
+            "it": "Allungati verso l'alto",
+            "ru": "Потянуться вверх",
+            "ko": "기지개",
+            "zh-Hans": "伸展身体",
+            "zh-Hant": "伸展身體",
+            "ar": "تمدد للأعلى",
+            "hi": "अंगड़ाई लेना",
+            "id": "Meregang ke atas",
+            "th": "ยืดตัวขึ้น",
+            "vi": "Vươn người lên",
+            "my": "ဆန့်",
+            "sw": "Kunyoosha juu"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s15",
@@ -542,7 +1534,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s16",
@@ -552,7 +1564,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Breathe in through the nose, out slowly through the mouth",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "深呼吸",
+            "en": "Deep breaths",
+            "de": "Tief atmen",
+            "fr": "Respiration profonde",
+            "es": "Respiración profunda",
+            "pt": "Respiração profunda",
+            "it": "Respiro profondo",
+            "ru": "Глубокий вдох",
+            "ko": "심호흡",
+            "zh-Hans": "深呼吸",
+            "zh-Hant": "深呼吸",
+            "ar": "تنفس عميق",
+            "hi": "गहरी साँस",
+            "id": "Napas dalam",
+            "th": "หายใจลึกๆ",
+            "vi": "Hít thở sâu",
+            "my": "အသက်ပြင်းပြင်းရှူ",
+            "sw": "Kupumua kwa kina"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s17",
@@ -561,7 +1593,27 @@
           "name": "Rest",
           "durationSeconds": 10,
           "type": 2,
-          "description": "Catch your breath"
+          "description": "Catch your breath",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-routine-run-full-m3-s18",
@@ -570,10 +1622,54 @@
           "name": "Closing breaths",
           "durationSeconds": 40,
           "type": 2,
-          "description": "Relax your shoulders and breathe slowly"
+          "description": "Relax your shoulders and breathe slowly",
+          "names": {
+            "ja": "終わりの深呼吸",
+            "en": "Closing breaths",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         }
       ],
-      "description": "40 seconds of breathing, 8 moves (40 seconds each with 10 seconds rest), then 40 seconds of breathing (8 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+      "description": "40 seconds of breathing, 8 moves (40 seconds each with 10 seconds rest), then 40 seconds of breathing (8 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "names": {
+        "ja": "肩こり・首ストレッチ 8分",
+        "en": "Neck & Shoulder Stretch",
+        "de": "Nacken- & Schulterdehnung 8",
+        "fr": "Étirement cou et épaules 8",
+        "es": "Estiramiento de cuello y hombros 8",
+        "pt": "Alongamento de pescoço e ombros 8",
+        "it": "Stretching collo e spalle 8",
+        "ru": "Растяжка шеи и плеч 8",
+        "ko": "목·어깨 스트레칭 8분",
+        "zh-Hans": "颈肩拉伸 8分钟",
+        "zh-Hant": "頸肩拉伸 8分鐘",
+        "ar": "تمدد الرقبة والكتف 8",
+        "hi": "गर्दन और कंधे स्ट्रेच 8",
+        "id": "Peregangan Leher & Bahu 8",
+        "th": "ยืดคอและไหล่ 8 นาที",
+        "vi": "Giãn cổ và vai 8 phút",
+        "my": "လည်ပင်းနှင့် ပခုံးဆွဲဆန့် 8 မိနစ်",
+        "sw": "Kunyoosha Shingo na Mabega 8"
+      },
+      "descriptions": {
+        "ja": "深呼吸40秒→8種目(各40秒+休憩10秒)→深呼吸40秒(合計8分)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+        "en": "40 seconds of breathing, 8 moves (40 seconds each with 10 seconds rest), then 40 seconds of breathing (8 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel."
+      }
     }
   ]
 }

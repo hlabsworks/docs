@@ -18,7 +18,27 @@
         "menuId": "cat-routine-study-full-m2",
         "setsOverride": null
       }
-    ]
+    ],
+    "names": {
+      "ja": "勉強フルセット（ポモドーロ×4）",
+      "en": "Study Full Set (Pomodoro x4)",
+      "de": "Lern-Komplettset (Pomodoro x4)",
+      "fr": "Set d'étude complet (Pomodoro x4)",
+      "es": "Set completo de estudio (Pomodoro x4)",
+      "pt": "Conjunto completo de estudo (Pomodoro x4)",
+      "it": "Set studio completo (Pomodoro x4)",
+      "ru": "Полный учебный набор (Помодоро x4)",
+      "ko": "공부 풀세트 (뽀모도로×4)",
+      "zh-Hans": "学习全套（番茄×4）",
+      "zh-Hant": "學習全套（番茄×4）",
+      "ar": "مجموعة الدراسة الكاملة (بومودورو ×4)",
+      "hi": "पढ़ाई पूरा सेट (पोमोडोरो x4)",
+      "id": "Set Belajar Lengkap (Pomodoro x4)",
+      "th": "เซ็ตเรียนเต็มรูปแบบ (โพโมโดโร x4)",
+      "vi": "Bộ học đầy đủ (Pomodoro x4)",
+      "my": "လေ့လာ အပြည့်အစုံ (Pomodoro x4)",
+      "sw": "Seti Kamili ya Kusoma (Pomodoro x4)"
+    }
   },
   "menus": [
     {
@@ -44,7 +64,27 @@
           "durationSeconds": 1500,
           "type": 1,
           "description": "Silence notifications and stick to one task",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "集中",
+            "en": "Focus",
+            "de": "Konzentration",
+            "fr": "Concentration",
+            "es": "Concentración",
+            "pt": "Concentração",
+            "it": "Concentrazione",
+            "ru": "Сосредоточиться",
+            "ko": "집중",
+            "zh-Hans": "专注",
+            "zh-Hant": "專注",
+            "ar": "تركيز",
+            "hi": "ध्यान केंद्रित",
+            "id": "Fokus",
+            "th": "สมาธิ",
+            "vi": "Tập trung",
+            "my": "အာရုံစိုက်",
+            "sw": "Umikini"
+          }
         },
         {
           "id": "cat-routine-study-full-m1-s2",
@@ -53,10 +93,54 @@
           "name": "Break",
           "durationSeconds": 300,
           "type": 2,
-          "description": "Look away from screens, stand up, sip some water"
+          "description": "Look away from screens, stand up, sip some water",
+          "names": {
+            "ja": "休憩",
+            "en": "Break",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         }
       ],
-      "description": "25 minutes of focus, then a 5-minute break (30 minutes in total). Look away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+      "description": "25 minutes of focus, then a 5-minute break (30 minutes in total). Look away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+      "names": {
+        "ja": "ポモドーロ勉強 25/5",
+        "en": "Pomodoro Study 25/5",
+        "de": "Pomodoro Lernen 25/5",
+        "fr": "Étude Pomodoro 25/5",
+        "es": "Estudio Pomodoro 25/5",
+        "pt": "Estudo Pomodoro 25/5",
+        "it": "Studio Pomodoro 25/5",
+        "ru": "Учёба Помодоро 25/5",
+        "ko": "뽀모도로 공부 25/5",
+        "zh-Hans": "番茄学习法 25/5",
+        "zh-Hant": "番茄學習法 25/5",
+        "ar": "دراسة بومودورو 25/5",
+        "hi": "पोमोडोरो पढ़ाई 25/5",
+        "id": "Belajar Pomodoro 25/5",
+        "th": "เรียนแบบโพโมโดโร 25/5",
+        "vi": "Học Pomodoro 25/5",
+        "my": "Pomodoro လေ့လာ 25/5",
+        "sw": "Kusoma Pomodoro 25/5"
+      },
+      "descriptions": {
+        "ja": "集中25分→休憩5分(合計30分)。休憩中は画面から目を離しましょう。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+        "en": "25 minutes of focus, then a 5-minute break (30 minutes in total). Look away from screens during the break. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+      }
     },
     {
       "id": "cat-routine-study-full-m2",
@@ -80,10 +164,54 @@
           "name": "Break",
           "durationSeconds": 1200,
           "type": 2,
-          "description": "Leave your desk and move around. A meal or a walk is fine too"
+          "description": "Leave your desk and move around. A meal or a walk is fine too",
+          "names": {
+            "ja": "休憩",
+            "en": "Break",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         }
       ],
-      "description": "The long break after four Pomodoros."
+      "description": "The long break after four Pomodoros.",
+      "names": {
+        "ja": "長休憩 20分",
+        "en": "Long break 20",
+        "de": "Pause",
+        "fr": "Repos",
+        "es": "Descanso",
+        "pt": "Descanso",
+        "it": "Riposo",
+        "ru": "Отдых",
+        "ko": "휴식",
+        "zh-Hans": "休息",
+        "zh-Hant": "休息",
+        "ar": "استراحة",
+        "hi": "आराम",
+        "id": "Istirahat",
+        "th": "พัก",
+        "vi": "Nghỉ",
+        "my": "နားချိန်",
+        "sw": "Mapumziko"
+      },
+      "descriptions": {
+        "ja": "ポモドーロ4回のあとの長い休憩です。",
+        "en": "The long break after four Pomodoros."
+      }
     }
   ]
 }

@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "膝を立てて仰向け。肩甲骨が浮くまで上体を起こす",
-        "illustrationId": "crunch-supine"
+        "illustrationId": "crunch-supine",
+        "names": {
+          "ja": "クランチ",
+          "en": "Crunches",
+          "de": "Crunch",
+          "fr": "Crunch",
+          "es": "Crunch",
+          "pt": "Crunch",
+          "it": "Crunch",
+          "ru": "Скручивание",
+          "ko": "크런치",
+          "zh-Hans": "卷腹",
+          "zh-Hant": "捲腹",
+          "ar": "كرانش",
+          "hi": "क्रंच",
+          "id": "Crunch",
+          "th": "ครันช์",
+          "vi": "Crunch",
+          "my": "Crunch",
+          "sw": "Crunch"
+        }
       },
       {
         "id": "cat-abs-8-m1-s2",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s3",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで脚をそろえて上げ下げ。腰は床につけたまま",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-abs-8-m1-s4",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s5",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座って上体を少し倒し、手を左右へ振る",
-        "illustrationId": "russian-twist-seated"
+        "illustrationId": "russian-twist-seated",
+        "names": {
+          "ja": "ロシアンツイスト",
+          "en": "Russian twists",
+          "de": "Russian Twist",
+          "fr": "Russian twist",
+          "es": "Giro ruso",
+          "pt": "Giro russo",
+          "it": "Russian twist",
+          "ru": "Русский твист",
+          "ko": "러시안 트위스트",
+          "zh-Hans": "俄罗斯转体",
+          "zh-Hant": "俄羅斯轉體",
+          "ar": "الالتواء الروسي",
+          "hi": "रशियन ट्विस्ट",
+          "id": "Russian twist",
+          "th": "รัสเซียนทวิสต์",
+          "vi": "Xoay người kiểu Nga",
+          "my": "Russian twist",
+          "sw": "Russian twist"
+        }
       },
       {
         "id": "cat-abs-8-m1-s6",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s7",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "肘を肩の下につき、頭からかかとを一直線に",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランク",
+          "en": "Plank",
+          "de": "Plank",
+          "fr": "Planche",
+          "es": "Plancha",
+          "pt": "Prancha",
+          "it": "Plank",
+          "ru": "Планка",
+          "ko": "플랭크",
+          "zh-Hans": "平板支撑",
+          "zh-Hant": "平板支撐",
+          "ar": "بلانك",
+          "hi": "प्लैंक",
+          "id": "Plank",
+          "th": "แพลงก์",
+          "vi": "Plank",
+          "my": "Plank",
+          "sw": "Plank"
+        }
       },
       {
         "id": "cat-abs-8-m1-s8",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s9",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "膝を立てて仰向け。肩甲骨が浮くまで上体を起こす",
-        "illustrationId": "crunch-supine"
+        "illustrationId": "crunch-supine",
+        "names": {
+          "ja": "クランチ",
+          "en": "Crunches",
+          "de": "Crunch",
+          "fr": "Crunch",
+          "es": "Crunch",
+          "pt": "Crunch",
+          "it": "Crunch",
+          "ru": "Скручивание",
+          "ko": "크런치",
+          "zh-Hans": "卷腹",
+          "zh-Hant": "捲腹",
+          "ar": "كرانش",
+          "hi": "क्रंच",
+          "id": "Crunch",
+          "th": "ครันช์",
+          "vi": "Crunch",
+          "my": "Crunch",
+          "sw": "Crunch"
+        }
       },
       {
         "id": "cat-abs-8-m1-s10",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s11",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで脚をそろえて上げ下げ。腰は床につけたまま",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-abs-8-m1-s12",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s13",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座って上体を少し倒し、手を左右へ振る",
-        "illustrationId": "russian-twist-seated"
+        "illustrationId": "russian-twist-seated",
+        "names": {
+          "ja": "ロシアンツイスト",
+          "en": "Russian twists",
+          "de": "Russian Twist",
+          "fr": "Russian twist",
+          "es": "Giro ruso",
+          "pt": "Giro russo",
+          "it": "Russian twist",
+          "ru": "Русский твист",
+          "ko": "러시안 트위스트",
+          "zh-Hans": "俄罗斯转体",
+          "zh-Hant": "俄羅斯轉體",
+          "ar": "الالتواء الروسي",
+          "hi": "रशियन ट्विस्ट",
+          "id": "Russian twist",
+          "th": "รัสเซียนทวิสต์",
+          "vi": "Xoay người kiểu Nga",
+          "my": "Russian twist",
+          "sw": "Russian twist"
+        }
       },
       {
         "id": "cat-abs-8-m1-s14",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-abs-8-m1-s15",
@@ -156,7 +436,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "肘を肩の下につき、頭からかかとを一直線に",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランク",
+          "en": "Plank",
+          "de": "Plank",
+          "fr": "Planche",
+          "es": "Plancha",
+          "pt": "Prancha",
+          "it": "Plank",
+          "ru": "Планка",
+          "ko": "플랭크",
+          "zh-Hans": "平板支撑",
+          "zh-Hant": "平板支撐",
+          "ar": "بلانك",
+          "hi": "प्लैंक",
+          "id": "Plank",
+          "th": "แพลงก์",
+          "vi": "Plank",
+          "my": "Plank",
+          "sw": "Plank"
+        }
       },
       {
         "id": "cat-abs-8-m1-s16",
@@ -165,9 +465,53 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       }
     ],
-    "description": "クランチ、レッグレイズ、ロシアンツイスト、プランク(各40秒+休憩20秒)を2周(合計8分)。腰が反ってつらいときは動作を小さくしてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    "description": "クランチ、レッグレイズ、ロシアンツイスト、プランク(各40秒+休憩20秒)を2周(合計8分)。腰が反ってつらいときは動作を小さくしてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+    "names": {
+      "ja": "腹筋集中 8分",
+      "en": "Abs Focus 8",
+      "de": "Bauch-Fokus 8",
+      "fr": "Focus abdos 8",
+      "es": "Enfoque abdominal 8",
+      "pt": "Foco em abdômen 8",
+      "it": "Focus addominali 8",
+      "ru": "Пресс фокус 8",
+      "ko": "복근 집중 8분",
+      "zh-Hans": "腹肌集中 8分钟",
+      "zh-Hant": "腹肌集中 8分鐘",
+      "ar": "تركيز البطن 8",
+      "hi": "पेट फोकस 8",
+      "id": "Fokus Perut 8",
+      "th": "เน้นหน้าท้อง 8 นาที",
+      "vi": "Tập trung cơ bụng 8 phút",
+      "my": "ဝမ်းဗိုက် အာရုံစိုက် 8 မိနစ်",
+      "sw": "Mkazo wa Tumbo 8"
+    },
+    "descriptions": {
+      "ja": "クランチ、レッグレイズ、ロシアンツイスト、プランク(各40秒+休憩20秒)を2周(合計8分)。腰が反ってつらいときは動作を小さくしてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+      "en": "Crunches, leg raises, Russian twists and plank (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Make the movements smaller if your lower back arches. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    }
   }
 }

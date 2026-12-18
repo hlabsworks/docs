@@ -869,6 +869,17 @@ class Batch3RoutineTest(LintCase):
         _, out = self.lint()
         self.assertEqual(len(self.gap_routine_lines(out, "inline-only-menu")), 1, out)
 
+    def test_inline_only_menu_with_work_segment_is_rejected(self):
+        def mutate():
+            def make_gap_a_workout(d):
+                gap = next(m for m in d["menus"] if m["id"] == self.GAP_MENU_ID)
+                gap["segments"][0]["type"] = 1
+                gap["segments"][0]["illustrationId"] = None
+
+            self.edit_entry(self.GAP_ROUTINE, make_gap_a_workout)
+
+        self.red_green(mutate, "inline-only-menu", "must consist of rest segments only")
+
     def test_inline_only_menu_counts_toward_estimate(self):
         self.red_green(
             lambda: self.edit_index_entry(self.GAP_ROUTINE, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] + 60)),

@@ -37,7 +37,7 @@ ERROR(ビルド失敗):
 - 図解: work の `illustrationId` が `known-pose-ids.txt` に存在(キー欠落は ERROR、`"illustrationId": null` を明示した work は図なしとして許可)、rest には付けない(`illustration-id`, `illustration-on-rest`)
 - id の一意性: segment / menu / routine / routine item の id がカタログ全体で重複しない(`translationOf` で結ばれた翻訳版どうしは同じ id を共有してよい)(`duplicate-*-id`)
 - `estimatedSeconds`: アプリの所要時間計算(準備 + sets × segment 合計 + (sets-1) × セット間休憩 + クールダウン、routine は各 item の `setsOverride ?? sets` で合算)と一致。routine は構成 menu エントリの合計とも一致(`estimated-seconds`)
-- routine 内の menu が単体エントリと同内容(name・id・日時以外)(`inline-menu-mismatch`, `routine-menu-mismatch`)。item を順に `menuEntryIds` と突き合わせる。第 3 弾(2026-12-18)からは、単体エントリではない menu(メニュー間の休憩や最後の長休憩。休憩 1 セグメントだけの小メニュー)を routine 文書に埋め込んでよく、同じ埋め込み menu を複数の item から参照してもよい。そうした menu は `menuEntryIds` に載せず、lint は `inline-only-menu` の WARN を出すだけ。ただし、埋め込み menu がどれかの単体エントリと同内容なら `menuEntryIds` に載せるべきなので ERROR(`routine-menu-mismatch`)。`estimatedSeconds` の突き合わせ(`estimated-seconds`)には埋め込み専用 menu の時間も含める
+- routine 内の menu が単体エントリと同内容(name・id・日時以外)(`inline-menu-mismatch`, `routine-menu-mismatch`)。item を順に `menuEntryIds` と突き合わせる。第 3 弾(2026-12-18)からは、単体エントリではない menu(メニュー間の休憩や最後の長休憩。休憩 1 セグメントだけの小メニュー)を routine 文書に埋め込んでよく、同じ埋め込み menu を複数の item から参照してもよい。そうした menu は `menuEntryIds` に載せず、lint は `inline-only-menu` の WARN を出すだけ。ただし、埋め込み専用 menu に work セグメントがあれば ERROR(`inline-only-menu`。運動の中身を持つ menu は単体エントリにする)。埋め込み menu がどれかの単体エントリと同内容なら `menuEntryIds` に載せるべきなので ERROR(`routine-menu-mismatch`)。`estimatedSeconds` の突き合わせ(`estimated-seconds`)には埋め込み専用 menu の時間も含める
 
 WARN(ビルドは失敗しない):
 

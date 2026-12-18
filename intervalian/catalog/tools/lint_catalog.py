@@ -67,8 +67,7 @@ TAG_VOCABULARY = frozenset(
 
 # Optional index fields for catalog browsing. CatalogEntry.fromJson ignores unknown
 # keys, so older apps are unaffected; when present the value must be one of these.
-# Mirrors the app's CatalogCategory enum (lib/domain/value_objects/catalog_category.dart);
-# sports / music / health were added with catalog batch 3 (2026-12-18).
+# Mirrors the app's CatalogCategory enum (lib/domain/value_objects/catalog_category.dart).
 CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})
 LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
 
@@ -810,13 +809,14 @@ def check_routine_items(entry: dict, referenced_entries: list, doc: dict, docs: 
 
     Items are walked in order against menuEntryIds in order. An item whose
     inline menu equals the next listed entry's standalone menu consumes it.
-    Since catalog batch 3 (2026-12-18) a routine may also embed menus that are
-    NOT catalog entries — a break between menus or a long break at the end,
-    typically a single rest segment; the app installs them with the routine
-    like any other bundled menu (`installRoutineEntry`), and the same inline
-    menu may be referenced by several items (RTN-05: items are references).
-    Such an inline-only menu is skipped here, provided it does not equal any
-    standalone menu entry (then it belongs in menuEntryIds). When the items
+    A routine may also embed menus that are NOT catalog entries — a break
+    between menus or a long break at the end; the app installs them with the
+    routine like any other bundled menu (`installRoutineEntry`), and the same
+    inline menu may be referenced by several items (RTN-05: items are
+    references). Such an inline-only menu must consist of rest segments only
+    (a menu with work steps is content that belongs in the catalog as its own
+    entry) and must not equal any standalone menu entry (then it belongs in
+    menuEntryIds). When the items
     still to walk are exactly as many as the entries still to match, each
     remaining item must correspond to its entry, so a drifted copy is
     reported with the precise difference instead of being taken for an
@@ -868,11 +868,20 @@ def check_routine_items(entry: dict, referenced_entries: list, doc: dict, docs: 
             continue
         if inline["id"] not in [menu["id"] for menu, _ in inline_only]:
             inline_only.append((inline, item["setsOverride"]))
-            report.warn(
-                entry["entryPath"],
-                "inline-only-menu",
-                f"menu {inline['id']} is not a catalog entry; it is installed only as part of this routine",
-            )
+            work_segments = [s["id"] for s in inline["segments"] if s["type"] == SEGMENT_WORK]
+            if work_segments:
+                report.error(
+                    entry["entryPath"],
+                    "inline-only-menu",
+                    f"menu {inline['id']} is not a catalog entry but has work segments {work_segments}; "
+                    "a break menu must consist of rest segments only",
+                )
+            else:
+                report.warn(
+                    entry["entryPath"],
+                    "inline-only-menu",
+                    f"menu {inline['id']} is not a catalog entry; it is installed only as part of this routine",
+                )
 
     if pointer < len(referenced_entries):
         unmatched = [target["id"] for target in referenced_entries[pointer:]]

@@ -27,7 +27,7 @@ ERROR(ビルド失敗):
 - index.json: UTF-8 の正しい JSON・重複キーなし。`catalogVersion` = 1、`updatedAt` が日時として解釈可能(`index-field`, `catalog-version`, `json`, `utf8`)
 - index の各エントリ: アプリの `CatalogEntry.fromJson` と同じ必須項目と型。title / description は `en` 必須、`language` が `ja` なら `ja` も必須(`index-field`, `locale-text`)
 - id の重複なし(`duplicate-id`)
-- 任意項目 `category`(`hiit` / `strength` / `cardio` / `stretch` / `study` / `life`)と `level`(`beginner` / `intermediate` / `advanced`): 付いているときだけ、この値のどれかであること(`index-category`, `index-level`)。アプリの `CatalogEntry.fromJson` は未知のキーを無視するので、古いアプリには影響しない。既存エントリには付けていない(2026-12-17 追加分の menu から付与)
+- 任意項目 `category`(`hiit` / `strength` / `cardio` / `stretch` / `study` / `life` / `sports` / `music` / `health`。後ろ 3 つは第 3 弾 2026-12-18 で追加、アプリの `CatalogCategory` と同じ)と `level`(`beginner` / `intermediate` / `advanced`): 付いているときだけ、この値のどれかであること(`index-category`, `index-level`)。アプリの `CatalogEntry.fromJson` は未知のキーを無視するので、古いアプリには影響しない。既存エントリには付けていない(2026-12-17 追加分の menu から付与)
 - 翻訳版(`translationOf` あり)と元エントリの `category` / `level` が一致すること(`translation-metadata`)
 - `entryPath`: 相対パス、`..`・スキーム・`//`・`%` 等を含まない、`entries/` 配下の実在ファイル(大文字小文字も一致)(`entry-path`)
 - routine: `menuEntryIds` が実在する menu の id だけを指し、`menuCount` と件数が一致(`menu-entry-ids`, `routine-refs-menus`, `menu-count`)
@@ -37,13 +37,14 @@ ERROR(ビルド失敗):
 - 図解: work の `illustrationId` が `known-pose-ids.txt` に存在(キー欠落は ERROR、`"illustrationId": null` を明示した work は図なしとして許可)、rest には付けない(`illustration-id`, `illustration-on-rest`)
 - id の一意性: segment / menu / routine / routine item の id がカタログ全体で重複しない(`translationOf` で結ばれた翻訳版どうしは同じ id を共有してよい)(`duplicate-*-id`)
 - `estimatedSeconds`: アプリの所要時間計算(準備 + sets × segment 合計 + (sets-1) × セット間休憩 + クールダウン、routine は各 item の `setsOverride ?? sets` で合算)と一致。routine は構成 menu エントリの合計とも一致(`estimated-seconds`)
-- routine 内の menu が単体エントリと同内容(name・id・日時以外)(`inline-menu-mismatch`, `routine-menu-mismatch`)
+- routine 内の menu が単体エントリと同内容(name・id・日時以外)(`inline-menu-mismatch`, `routine-menu-mismatch`)。item を順に `menuEntryIds` と突き合わせる。第 3 弾(2026-12-18)からは、単体エントリではない menu(メニュー間の休憩や最後の長休憩。休憩 1 セグメントだけの小メニュー)を routine 文書に埋め込んでよく、同じ埋め込み menu を複数の item から参照してもよい。そうした menu は `menuEntryIds` に載せず、lint は `inline-only-menu` の WARN を出すだけ。ただし、埋め込み menu がどれかの単体エントリと同内容なら `menuEntryIds` に載せるべきなので ERROR(`routine-menu-mismatch`)。`estimatedSeconds` の突き合わせ(`estimated-seconds`)には埋め込み専用 menu の時間も含める
 
 WARN(ビルドは失敗しない):
 
 - 日本語エントリの work segment の `description` が 40 文字超(実行画面で 2 行に収まらず切れる)(`ja-description-length`)
-- title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`)
-- 既存エントリにないタグ(`tag-vocabulary`。語彙は `cardio` `hiit` `strength` `mobility` `cycling` `study` `life`。`life` は片付け・目の休憩・呼吸など運動でも学習でもないメニュー用に 2026-12-17 に追加)
+- title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`。題名に数字が複数あれば最後のものを見る。「3分×6ラウンド」のように × が続く数字はラウンド長なので見ない)
+- 既存エントリにないタグ(`tag-vocabulary`。語彙は `cardio` `hiit` `strength` `mobility` `cycling` `study` `life` `sports` `music` `health`。`life` は片付け・目の休憩・呼吸など運動でも学習でもないメニュー用に 2026-12-17 に、`sports` `music` `health` は第 3 弾のカテゴリに合わせて 2026-12-18 に追加)
+- 単体エントリではない埋め込み menu(`inline-only-menu`、上記)
 - 1 セットの menu が work 以外で終わる(`last-segment`)、listing 順が orderIndex 順でない、index から参照されない entries ファイル、など
 
 文言や医療表現の妥当性は検査しない。

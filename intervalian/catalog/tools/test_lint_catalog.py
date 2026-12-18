@@ -444,7 +444,9 @@ class IndexCrossReferenceTest(LintCase):
         self.red_green(mutate, "size-limit", "index.json")
 
     def test_index_over_75_percent_only_warns(self):
-        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * (400 * 1024)))
+        # Pad to ~80% of the limit from whatever size the real index has now.
+        padding = int(512 * 1024 * 0.8) - (self.root / "index.json").stat().st_size
+        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * padding))
         rc, out = self.lint()
         self.assertEqual(rc, 0, out)
         self.assertRegex(out, r"WARN index\.json: \[size-limit\]")
@@ -844,6 +846,97 @@ class WarningTest(LintCase):
         newer = lint_catalog.RELEASED_APP_SCHEMA_VERSION + 1
         self.edit_index_entry(SINGLE, lambda e: e.update(minSchemaVersion=newer))
         self.warn_only(r"WARN index\.json: \[min-schema-version\].*sat-pm-recovery")
+
+
+class Batch3RoutineTest(LintCase):
+    """Catalog batch 3 (2026-12-18): routines may embed break menus that are not
+    catalog entries, and the same inline menu may be referenced by several items."""
+
+    GAP_ROUTINE = "routine-morning-full"  # 3 menu entries + a 30 s break menu referenced twice
+    GAP_MENU_ID = "cat-routine-morning-full-gap"
+    UNLISTED = "breathing-5"  # a menu entry the routine does not list
+
+    def gap_routine_lines(self, out, rule):
+        return [l for l in out.splitlines() if f"[{rule}]" in l and f"{self.GAP_ROUTINE}.json" in l]
+
+    def test_real_batch3_routines_pass_with_inline_only_warning(self):
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.assertTrue(self.gap_routine_lines(out, "inline-only-menu"), out)
+        self.assertIn(self.GAP_MENU_ID, "\n".join(self.gap_routine_lines(out, "inline-only-menu")))
+
+    def test_same_inline_menu_referenced_twice_is_one_warning(self):
+        _, out = self.lint()
+        self.assertEqual(len(self.gap_routine_lines(out, "inline-only-menu")), 1, out)
+
+    def test_inline_only_menu_counts_toward_estimate(self):
+        self.red_green(
+            lambda: self.edit_index_entry(self.GAP_ROUTINE, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] + 60)),
+            "estimated-seconds",
+            "including 60 s of inline-only menus",
+        )
+
+    def test_inline_menu_equal_to_unlisted_entry_is_rejected(self):
+        unlisted = json.loads(self.entry_path(self.UNLISTED).read_text(encoding="utf-8"))["menu"]
+
+        def mutate():
+            def replace_gap(d):
+                gap = next(m for m in d["menus"] if m["id"] == self.GAP_MENU_ID)
+                copy = dict(unlisted)
+                copy["id"] = gap["id"]
+                copy["segments"] = [dict(s, id=f"{gap['id']}-s{i + 1}") for i, s in enumerate(unlisted["segments"])]
+                d["menus"][d["menus"].index(gap)] = copy
+
+            self.edit_entry(self.GAP_ROUTINE, replace_gap)
+            # keep the index total consistent so only the link rule fires
+            self.edit_index_entry(self.GAP_ROUTINE, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] - 60 + 600))
+
+        self.red_green(mutate, "routine-menu-mismatch", f"equals menu entry '{self.UNLISTED}'")
+
+    def test_menu_entry_id_without_matching_inline_menu(self):
+        # routine-study-full has 2 items (Pomodoro x4, long break) and lists 1 entry;
+        # listing two more entries than the document embeds cannot be matched.
+        def mutate():
+            self.edit_index_entry(
+                "routine-study-full",
+                lambda e: e.update(
+                    menuEntryIds=e["menuEntryIds"] + [self.UNLISTED, "tidy-up-15"],
+                    menuCount=3,
+                    estimatedSeconds=e["estimatedSeconds"] + 300 + 1080,
+                ),
+            )
+
+        self.red_green(mutate, "routine-menu-mismatch", "no inline menu matches")
+
+    def test_drifted_copy_is_still_reported_precisely(self):
+        # With exactly as many items left as entries left, a differing copy is a drift, not a break menu.
+        self.red_green(
+            lambda: self.edit_entry(self.GAP_ROUTINE, lambda d: d["menus"][-1].update(prepareSeconds=61)),
+            "inline-menu-mismatch",
+            "prepareSeconds",
+        )
+
+    def test_new_categories_pass(self):
+        for category in ("sports", "music", "health"):
+            with self.subTest(category=category):
+                self.edit_index_entry(SINGLE, lambda e, c=category: e.update(category=c))
+                rc, out = self.lint()
+                self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+                self.restore()
+
+    def test_title_minutes_skips_round_length_before_multiplier(self):
+        self.edit_index_entry(SINGLE, lambda e: e["title"].update(en="Boxing 3min x6 Rounds"))
+        _, out = self.lint()
+        self.assertNotRegex(out, r"\[title-minutes\].*sat-pm-recovery")
+
+    def test_title_minutes_uses_last_figure(self):
+        expected = (self.index_entry(SINGLE)["estimatedSeconds"] + 30) // 60
+        self.edit_index_entry(SINGLE, lambda e: e["title"].update(en=f"1 min talks, {expected} min"))
+        _, out = self.lint()
+        self.assertNotRegex(out, r"\[title-minutes\].*sat-pm-recovery")
+        self.edit_index_entry(SINGLE, lambda e: e["title"].update(en=f"{expected} min talks, 1 min"))
+        _, out = self.lint()
+        self.assertRegex(out, r"\[title-minutes\].*sat-pm-recovery.*says 1 min")
 
 
 class PoseIdsFileTest(LintCase):

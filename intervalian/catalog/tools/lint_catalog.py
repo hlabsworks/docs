@@ -61,11 +61,15 @@ MAX_ILLUSTRATION_ID_LENGTH = 40
 JA_WORK_DESCRIPTION_MAX = 40
 
 # Tags used by the entries published so far; a new tag is only a WARN.
-TAG_VOCABULARY = frozenset({"cardio", "hiit", "strength", "mobility", "cycling", "study", "life"})
+TAG_VOCABULARY = frozenset(
+    {"cardio", "hiit", "strength", "mobility", "cycling", "study", "life", "sports", "music", "health"}
+)
 
 # Optional index fields for catalog browsing. CatalogEntry.fromJson ignores unknown
 # keys, so older apps are unaffected; when present the value must be one of these.
-CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life"})
+# Mirrors the app's CatalogCategory enum (lib/domain/value_objects/catalog_category.dart);
+# sports / music / health were added with catalog batch 3 (2026-12-18).
+CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})
 LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
 
 # BackupDocumentParser.parseMenu defaults for omitted keys.
@@ -92,6 +96,21 @@ _DART_DATETIME = re.compile(
 _URI_SCHEME = re.compile(r"^[A-Za-z][A-Za-z0-9+.\-]*:")
 _ENTRY_PATH_UNSAFE = re.compile(r"[^A-Za-z0-9._\-/]")
 _TITLE_MINUTES = re.compile(r"(\d+)\s*(?:分|min)")
+# A minutes figure directly followed by a multiplier (「3分×6ラウンド」, "3min x6")
+# states a round length, not the total.
+_TITLE_MULTIPLIER = re.compile(r"\s*[×x]\s*\d")
+
+
+def title_minutes(title: str):
+    """The total minutes a title states, or None. Takes the LAST figure, so
+    「1分スピーチ練習 9分」 reads as 9, and skips a figure followed by a
+    multiplier (see _TITLE_MULTIPLIER)."""
+    figure = None
+    for match in _TITLE_MINUTES.finditer(title):
+        if _TITLE_MULTIPLIER.match(title, match.end()):
+            continue
+        figure = int(match[1])
+    return figure
 
 
 class Report:
@@ -783,35 +802,103 @@ def check_routine_links(entry: dict, by_id: dict, docs: dict, report: Report) ->
         return
 
     if doc is not None and doc["routine"] is not None:
-        overrides = any(item["setsOverride"] is not None for item in doc["routine"]["items"])
-        if not overrides:
-            total = sum(target["estimatedSeconds"] for target in referenced_entries)
-            if total != entry["estimatedSeconds"]:
-                report.error(
-                    label,
-                    "estimated-seconds",
-                    f"{where}: estimatedSeconds is {entry['estimatedSeconds']} but its menu entries total {total}",
-                )
-        items = doc["routine"]["items"]
-        if len(items) != len(ids):
+        check_routine_items(entry, referenced_entries, doc, docs, report)
+
+
+def check_routine_items(entry: dict, referenced_entries: list, doc: dict, docs: dict, report: Report) -> None:
+    """Matches a routine document's items against the index's menuEntryIds.
+
+    Items are walked in order against menuEntryIds in order. An item whose
+    inline menu equals the next listed entry's standalone menu consumes it.
+    Since catalog batch 3 (2026-12-18) a routine may also embed menus that are
+    NOT catalog entries — a break between menus or a long break at the end,
+    typically a single rest segment; the app installs them with the routine
+    like any other bundled menu (`installRoutineEntry`), and the same inline
+    menu may be referenced by several items (RTN-05: items are references).
+    Such an inline-only menu is skipped here, provided it does not equal any
+    standalone menu entry (then it belongs in menuEntryIds). When the items
+    still to walk are exactly as many as the entries still to match, each
+    remaining item must correspond to its entry, so a drifted copy is
+    reported with the precise difference instead of being taken for an
+    inline-only menu.
+    """
+    label = "index.json"
+    where = f"entry {entry['id']}"
+    items = doc["routine"]["items"]
+    standalone_menus = {
+        other_id: other["menus"][0]
+        for other_id, other in docs.items()
+        if other["routine"] is None and other["menus"]
+    }
+
+    pointer = 0
+    inline_only: list = []
+    for position, item in enumerate(items):
+        inline = doc["by_id"].get(item["menuId"])
+        if inline is None:
+            continue  # already reported by lint_entry_document
+        target = referenced_entries[pointer] if pointer < len(referenced_entries) else None
+        standalone = docs.get(target["id"]) if target is not None else None
+        diff = describe_diff(inline, standalone["menus"][0]) if standalone is not None else None
+        if standalone is not None and diff is None:
+            pointer += 1
+            continue
+        if any(inline is menu for menu, _ in inline_only):
+            continue  # a break menu already classified above, referenced again
+        remaining_items = len(items) - position
+        remaining_targets = len(referenced_entries) - pointer
+        if standalone is not None and remaining_items == remaining_targets:
+            report.error(
+                entry["entryPath"],
+                "inline-menu-mismatch",
+                f"inline menu {inline['id']} differs from standalone entry {target['id']}: {diff}",
+            )
+            pointer += 1
+            continue
+        twin = next(
+            (other_id for other_id, menu in standalone_menus.items() if describe_diff(inline, menu) is None),
+            None,
+        )
+        if twin is not None:
             report.error(
                 entry["entryPath"],
                 "routine-menu-mismatch",
-                f"routine has {len(items)} items but index menuEntryIds has {len(ids)}",
+                f"inline menu {inline['id']} equals menu entry {twin!r}, which is not in the index menuEntryIds",
             )
-            return
-        for item, target in zip(items, referenced_entries):
-            standalone = docs.get(target["id"])
+            continue
+        if inline["id"] not in [menu["id"] for menu, _ in inline_only]:
+            inline_only.append((inline, item["setsOverride"]))
+            report.warn(
+                entry["entryPath"],
+                "inline-only-menu",
+                f"menu {inline['id']} is not a catalog entry; it is installed only as part of this routine",
+            )
+
+    if pointer < len(referenced_entries):
+        unmatched = [target["id"] for target in referenced_entries[pointer:]]
+        report.error(
+            entry["entryPath"],
+            "routine-menu-mismatch",
+            f"routine has {len(items)} items but index menuEntryIds has {len(referenced_entries)}; "
+            f"no inline menu matches {unmatched}",
+        )
+        return
+
+    overrides = any(item["setsOverride"] is not None for item in items)
+    if not overrides:
+        inline_total = 0
+        for item in items:
             inline = doc["by_id"].get(item["menuId"])
-            if standalone is None or inline is None:
-                continue
-            diff = describe_diff(inline, standalone["menus"][0])
-            if diff:
-                report.error(
-                    entry["entryPath"],
-                    "inline-menu-mismatch",
-                    f"inline menu {inline['id']} differs from standalone entry {target['id']}: {diff}",
-                )
+            if inline is not None and any(inline is menu for menu, _ in inline_only):
+                inline_total += menu_total_seconds(inline, item["setsOverride"])
+        total = sum(target["estimatedSeconds"] for target in referenced_entries) + inline_total
+        if total != entry["estimatedSeconds"]:
+            report.error(
+                label,
+                "estimated-seconds",
+                f"{where}: estimatedSeconds is {entry['estimatedSeconds']} but its menu entries total {total}"
+                + (f" (including {inline_total} s of inline-only menus)" if inline_total else ""),
+            )
 
 
 def translation_group_ok(entry_ids, by_id: dict) -> bool:
@@ -864,12 +951,12 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
             report.warn(label, "tag-vocabulary", f"{where}: tag {tag!r} is not in {sorted(TAG_VOCABULARY)}")
     expected = (entry["estimatedSeconds"] + 30) // 60  # round half up, as the existing titles do
     for locale, title in sorted(entry["title"].items()):
-        match = _TITLE_MINUTES.search(title)
-        if match and int(match[1]) != expected:
+        stated = title_minutes(title)
+        if stated is not None and stated != expected:
             report.warn(
                 label,
                 "title-minutes",
-                f"{where}: title.{locale} says {match[1]} min but estimatedSeconds {entry['estimatedSeconds']} rounds to {expected}",
+                f"{where}: title.{locale} says {stated} min but estimatedSeconds {entry['estimatedSeconds']} rounds to {expected}",
             )
     if entry["type"] == "menu" and (entry["menuCount"] is not None or entry["menuEntryIds"]):
         report.warn(label, "menu-entry-ids", f"{where}: menu entries should not carry menuCount/menuEntryIds")

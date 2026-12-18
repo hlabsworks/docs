@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-golf-swing-10-m1",
     "name": "Golf Swing Practice 10",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -38,10 +38,10 @@
         "id": "cat-golf-swing-10-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "Slow full swings",
+        "name": "Full swings",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Big, slow swings. Hold the finish",
+        "description": "Big swings. Hold the finish",
         "illustrationId": null
       },
       {
@@ -57,10 +57,10 @@
         "id": "cat-golf-swing-10-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "Form check: address",
+        "name": "Slow form check",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Check your setup in a mirror: posture and shoulder line",
+        "description": "Swing slowly and check your setup and path",
         "illustrationId": null
       },
       {
@@ -76,10 +76,10 @@
         "id": "cat-golf-swing-10-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "Full swings with rhythm",
+        "name": "One-hand swings, right",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Swing on a 1-2-3 count. Stay relaxed",
+        "description": "Swing the club lightly with the right hand only",
         "illustrationId": null
       },
       {
@@ -95,10 +95,10 @@
         "id": "cat-golf-swing-10-m1-s9",
         "orderIndex": 8,
         "sourceTemplateId": null,
-        "name": "Target swings",
+        "name": "One-hand swings, left",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Pick a target and swing with the line in mind",
+        "description": "Swing the club lightly with the left hand only",
         "illustrationId": null
       },
       {
@@ -109,8 +109,103 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Half swings",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hip-to-hip swings with a steady rhythm",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Full swings",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Big swings. Hold the finish",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Slow form check",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Swing slowly and check your setup and path",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "One-hand swings, right",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Swing the club lightly with the right hand only",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "One-hand swings, left",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Swing the club lightly with the left hand only",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-golf-swing-10-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Put the club down and roll your shoulders"
       }
     ],
-    "description": "5 exercises (40 seconds each with 20 seconds rest) twice through (10 minutes in total). Make sure nobody and nothing is within reach before you swing. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "Half swings, full swings, a slow form check and one-hand swings on each side (40 seconds each with 20 seconds rest) twice through (10 minutes in total). Make sure nobody and nothing is within reach before you swing. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
   }
 }

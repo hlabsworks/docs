@@ -19,7 +19,7 @@
         "id": "cat-speech-1min-9-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "話す 自己紹介",
+        "name": "テーマ：自己紹介",
         "durationSeconds": 60,
         "type": 1,
         "description": "名前、仕事や学び、最近の関心を1分で",
@@ -38,10 +38,10 @@
         "id": "cat-speech-1min-9-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "話す 最近うれしかったこと",
+        "name": "テーマ：好きな食べ物",
         "durationSeconds": 60,
         "type": 1,
-        "description": "出来事とそのとき感じたことを話す",
+        "description": "何が好きかを、理由やエピソードを添えて",
         "illustrationId": null
       },
       {
@@ -57,10 +57,10 @@
         "id": "cat-speech-1min-9-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "話す おすすめの本や映画",
+        "name": "テーマ：最近あった嬉しいこと",
         "durationSeconds": 60,
         "type": 1,
-        "description": "何がよかったかを理由とともに話す",
+        "description": "出来事とそのとき感じたことを話す",
         "illustrationId": null
       },
       {
@@ -76,10 +76,10 @@
         "id": "cat-speech-1min-9-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "話す 今の目標",
+        "name": "テーマ：行ってみたい場所",
         "durationSeconds": 60,
         "type": 1,
-        "description": "目標と、そのために今していることを話す",
+        "description": "どこへ、なぜ行きたいかを話す",
         "illustrationId": null
       },
       {
@@ -95,10 +95,10 @@
         "id": "cat-speech-1min-9-m1-s9",
         "orderIndex": 8,
         "sourceTemplateId": null,
-        "name": "話す 賛成か反対か",
+        "name": "テーマ：尊敬する人",
         "durationSeconds": 60,
         "type": 1,
-        "description": "身近な話題に賛否を決め、理由を2つ述べる",
+        "description": "誰を、どんな点で尊敬しているかを話す",
         "illustrationId": null
       },
       {
@@ -114,10 +114,10 @@
         "id": "cat-speech-1min-9-m1-s11",
         "orderIndex": 10,
         "sourceTemplateId": null,
-        "name": "話す 自由テーマ",
+        "name": "テーマ：10年後の自分",
         "durationSeconds": 60,
         "type": 1,
-        "description": "好きな話題で1分話し切る",
+        "description": "どうなっていたいか、そのために何をするか",
         "illustrationId": null
       },
       {
@@ -130,6 +130,6 @@
         "description": "言い直したい点を1つだけ決める"
       }
     ],
-    "description": "1分話す→30秒振り返るを6回(合計9分)。録音して聞き返すと直す点が見つけやすくなります。"
+    "description": "テーマ(自己紹介、好きな食べ物、最近あった嬉しいこと、行ってみたい場所、尊敬する人、10年後の自分)について1分話す→30秒振り返るを6回(合計9分)。録音して聞き返すと直す点が見つけやすくなります。"
   }
 }

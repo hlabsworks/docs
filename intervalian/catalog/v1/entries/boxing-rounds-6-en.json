@@ -4,8 +4,8 @@
     "id": "cat-boxing-rounds-6-m1",
     "name": "Boxing 3min x6 Rounds",
     "sets": 1,
-    "prepareSeconds": 30,
-    "prepareCountdownSeconds": 5,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
     "restBetweenSetsCountdownSeconds": 0,
     "workCountdownSeconds": 10,
@@ -19,6 +19,15 @@
         "id": "cat-boxing-rounds-6-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
+        "name": "Get ready",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Move lightly to warm up"
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
         "name": "Round 1: Jab focus",
         "durationSeconds": 180,
         "type": 1,
@@ -26,46 +35,46 @@
         "illustrationId": null
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s2",
-        "orderIndex": 1,
+        "id": "cat-boxing-rounds-6-m1-s3",
+        "orderIndex": 2,
         "sourceTemplateId": null,
         "name": "Rest",
         "durationSeconds": 60,
         "type": 2,
         "description": "Drop your guard, walk, and catch your breath"
-      },
-      {
-        "id": "cat-boxing-rounds-6-m1-s3",
-        "orderIndex": 2,
-        "sourceTemplateId": null,
-        "name": "Round 2: Jab and cross",
-        "durationSeconds": 180,
-        "type": 1,
-        "description": "Repeat one-twos. Bring your hands back after each punch",
-        "illustrationId": null
       },
       {
         "id": "cat-boxing-rounds-6-m1-s4",
         "orderIndex": 3,
         "sourceTemplateId": null,
-        "name": "Rest",
-        "durationSeconds": 60,
-        "type": 2,
-        "description": "Drop your guard, walk, and catch your breath"
+        "name": "Round 2: One-two",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Repeat jab and cross. Bring your hands back after each punch",
+        "illustrationId": null
       },
       {
         "id": "cat-boxing-rounds-6-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "Round 3: Hooks and uppercuts",
-        "durationSeconds": 180,
-        "type": 1,
-        "description": "Add a hook or an uppercut after the one-two",
-        "illustrationId": null
+        "name": "Rest",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Drop your guard, walk, and catch your breath"
       },
       {
         "id": "cat-boxing-rounds-6-m1-s6",
         "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Round 3: Add hooks",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Add a hook after the one-two",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s7",
+        "orderIndex": 6,
         "sourceTemplateId": null,
         "name": "Rest",
         "durationSeconds": 60,
@@ -73,46 +82,46 @@
         "description": "Drop your guard, walk, and catch your breath"
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s7",
-        "orderIndex": 6,
+        "id": "cat-boxing-rounds-6-m1-s8",
+        "orderIndex": 7,
         "sourceTemplateId": null,
-        "name": "Round 4: Combinations",
+        "name": "Round 4: Add uppercuts",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "Add an uppercut after the one-two",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Drop your guard, walk, and catch your breath"
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Round 5: Combinations",
         "durationSeconds": 180,
         "type": 1,
         "description": "String 3 to 4 punches together. Keep breathing",
         "illustrationId": null
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s8",
-        "orderIndex": 7,
-        "sourceTemplateId": null,
-        "name": "Rest",
-        "durationSeconds": 60,
-        "type": 2,
-        "description": "Drop your guard, walk, and catch your breath"
-      },
-      {
-        "id": "cat-boxing-rounds-6-m1-s9",
-        "orderIndex": 8,
-        "sourceTemplateId": null,
-        "name": "Round 5: Defense and footwork",
-        "durationSeconds": 180,
-        "type": 1,
-        "description": "Mix in ducks and steps between punches",
-        "illustrationId": null
-      },
-      {
-        "id": "cat-boxing-rounds-6-m1-s10",
-        "orderIndex": 9,
-        "sourceTemplateId": null,
-        "name": "Rest",
-        "durationSeconds": 60,
-        "type": 2,
-        "description": "Drop your guard, walk, and catch your breath"
-      },
-      {
         "id": "cat-boxing-rounds-6-m1-s11",
         "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "Drop your guard, walk, and catch your breath"
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s12",
+        "orderIndex": 11,
         "sourceTemplateId": null,
         "name": "Round 6: Freestyle",
         "durationSeconds": 180,
@@ -121,8 +130,8 @@
         "illustrationId": null
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s12",
-        "orderIndex": 11,
+        "id": "cat-boxing-rounds-6-m1-s13",
+        "orderIndex": 12,
         "sourceTemplateId": null,
         "name": "Rest",
         "durationSeconds": 60,
@@ -130,6 +139,6 @@
         "description": "Drop your guard, walk, and catch your breath"
       }
     ],
-    "description": "A 30-second get-ready, then 6 rounds of 3 minutes with 1 minute of rest (24 minutes 30 seconds in total). Designed for shadow boxing; a heavy bag works too. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "A 30-second get-ready, then 6 rounds of 3 minutes with 1 minute of rest (24 minutes 30 seconds in total). The rounds move from jabs to one-twos, hooks, uppercuts, combinations and freestyle. Designed for shadow boxing; a heavy bag works too. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
   }
 }

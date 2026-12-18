@@ -19,11 +19,11 @@
         "id": "cat-desk-reset-3-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "首を横に倒す",
+        "name": "首を回す",
         "durationSeconds": 30,
         "type": 1,
-        "description": "右へ15秒、左へ15秒。肩を下げたまま",
-        "illustrationId": "neck-side-stretch"
+        "description": "ゆっくり首を回す。途中で向きを変える",
+        "illustrationId": null
       },
       {
         "id": "cat-desk-reset-3-m1-s2",
@@ -38,7 +38,7 @@
         "id": "cat-desk-reset-3-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "肩回し",
+        "name": "肩を回す",
         "durationSeconds": 30,
         "type": 1,
         "description": "肩を大きく後ろに回す",
@@ -76,11 +76,11 @@
         "id": "cat-desk-reset-3-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "体側を伸ばす",
+        "name": "腰をひねる",
         "durationSeconds": 30,
         "type": 1,
-        "description": "片腕を上げて横に倒す。左右15秒ずつ",
-        "illustrationId": "side-bend-standing"
+        "description": "座ったまま上体を左右にゆっくりひねる",
+        "illustrationId": null
       },
       {
         "id": "cat-desk-reset-3-m1-s8",
@@ -101,6 +101,6 @@
         "description": "鼻から吸って口から長く吐く"
       }
     ],
-    "description": "ストレッチ4種(各30秒+休憩10秒)→深呼吸20秒(合計3分)。座ったままでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    "description": "首を回す、肩を回す、胸を開く、腰をひねる(各30秒+休憩10秒)→深呼吸20秒(合計3分)。座ったままでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
   }
 }

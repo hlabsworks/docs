@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-arms-shoulders-8-m1",
     "name": "Arms & Shoulders 8",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -38,11 +38,11 @@
         "id": "cat-arms-shoulders-8-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "Pike push-ups",
+        "name": "Knee push-ups",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Hips high, lower your head toward the floor and push back",
-        "illustrationId": "pike-push-up"
+        "description": "Knees down, keep a straight line and bend your elbows",
+        "illustrationId": "push-up-prone"
       },
       {
         "id": "cat-arms-shoulders-8-m1-s4",
@@ -90,8 +90,84 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "Catch your breath"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Chair dips",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Hands on the edge of a chair. Bend your elbows and lower",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Knee push-ups",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Knees down, keep a straight line and bend your elbows",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Shoulder taps",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "In a push-up position, tap the opposite shoulder, alternating",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
       }
     ],
-    "description": "4 exercises (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Use a chair that does not slide. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "Chair dips, knee push-ups, shoulder taps and plank (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Use a chair that does not slide. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
   }
 }

@@ -19,7 +19,7 @@
         "id": "cat-speech-1min-9-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "Speak: introduce yourself",
+        "name": "Topic: Introduce yourself",
         "durationSeconds": 60,
         "type": 1,
         "description": "Name, work or studies, and a recent interest, in one minute",
@@ -38,10 +38,10 @@
         "id": "cat-speech-1min-9-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "Speak: something that made you happy",
+        "name": "Topic: Your favorite food",
         "durationSeconds": 60,
         "type": 1,
-        "description": "Describe what happened and how it felt",
+        "description": "What you like and why, with a short story",
         "illustrationId": null
       },
       {
@@ -57,10 +57,10 @@
         "id": "cat-speech-1min-9-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "Speak: recommend a book or film",
+        "name": "Topic: Something good that happened recently",
         "durationSeconds": 60,
         "type": 1,
-        "description": "Say what you liked about it and why",
+        "description": "Describe what happened and how it felt",
         "illustrationId": null
       },
       {
@@ -76,10 +76,10 @@
         "id": "cat-speech-1min-9-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "Speak: your current goal",
+        "name": "Topic: A place you want to visit",
         "durationSeconds": 60,
         "type": 1,
-        "description": "State the goal and what you are doing for it now",
+        "description": "Where you want to go and why",
         "illustrationId": null
       },
       {
@@ -95,10 +95,10 @@
         "id": "cat-speech-1min-9-m1-s9",
         "orderIndex": 8,
         "sourceTemplateId": null,
-        "name": "Speak: for or against",
+        "name": "Topic: Someone you respect",
         "durationSeconds": 60,
         "type": 1,
-        "description": "Pick a side on a familiar topic and give two reasons",
+        "description": "Who you respect and what for",
         "illustrationId": null
       },
       {
@@ -114,10 +114,10 @@
         "id": "cat-speech-1min-9-m1-s11",
         "orderIndex": 10,
         "sourceTemplateId": null,
-        "name": "Speak: free topic",
+        "name": "Topic: Yourself in 10 years",
         "durationSeconds": 60,
         "type": 1,
-        "description": "Talk about anything for a full minute",
+        "description": "Where you want to be and what you will do for it",
         "illustrationId": null
       },
       {
@@ -130,6 +130,6 @@
         "description": "Pick just one thing you would say differently"
       }
     ],
-    "description": "Speak for 1 minute, then review for 30 seconds, 6 times (9 minutes in total). Recording yourself makes it easier to spot what to fix."
+    "description": "Speak for 1 minute on each topic (introduce yourself, your favorite food, something good that happened recently, a place you want to visit, someone you respect, yourself in 10 years), then review for 30 seconds, 6 times (9 minutes in total). Recording yourself makes it easier to spot what to fix."
   }
 }

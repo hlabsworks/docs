@@ -58,7 +58,7 @@
           "id": "cat-routine-run-full-m1-s1",
           "orderIndex": 0,
           "sourceTemplateId": null,
-          "name": "ウォームアップ ジョグ",
+          "name": "ウォームアップ",
           "durationSeconds": 180,
           "type": 1,
           "description": "ゆっくり走って体を温める",
@@ -68,7 +68,7 @@
           "id": "cat-routine-run-full-m1-s2",
           "orderIndex": 1,
           "sourceTemplateId": null,
-          "name": "もも上げ",
+          "name": "膝上げ",
           "durationSeconds": 30,
           "type": 1,
           "description": "膝を腰の高さまで上げ、腕を大きく振る",
@@ -78,7 +78,7 @@
           "id": "cat-routine-run-full-m1-s3",
           "orderIndex": 2,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -87,17 +87,17 @@
           "id": "cat-routine-run-full-m1-s4",
           "orderIndex": 3,
           "sourceTemplateId": null,
-          "name": "バウンディング",
+          "name": "スキップ",
           "durationSeconds": 30,
           "type": 1,
-          "description": "大きく弾むように跳びながら前へ進む",
+          "description": "腕を振って高くスキップ。接地は短く",
           "illustrationId": null
         },
         {
           "id": "cat-routine-run-full-m1-s5",
           "orderIndex": 4,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -106,17 +106,17 @@
           "id": "cat-routine-run-full-m1-s6",
           "orderIndex": 5,
           "sourceTemplateId": null,
-          "name": "スキップ",
+          "name": "バウンディング",
           "durationSeconds": 30,
           "type": 1,
-          "description": "腕を振って高くスキップ。接地は短く",
+          "description": "大きく弾むように跳びながら前へ進む",
           "illustrationId": null
         },
         {
           "id": "cat-routine-run-full-m1-s7",
           "orderIndex": 6,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -135,7 +135,7 @@
           "id": "cat-routine-run-full-m1-s9",
           "orderIndex": 8,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -144,7 +144,7 @@
           "id": "cat-routine-run-full-m1-s10",
           "orderIndex": 9,
           "sourceTemplateId": null,
-          "name": "もも上げ",
+          "name": "膝上げ",
           "durationSeconds": 30,
           "type": 1,
           "description": "膝を腰の高さまで上げ、腕を大きく振る",
@@ -154,7 +154,7 @@
           "id": "cat-routine-run-full-m1-s11",
           "orderIndex": 10,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -163,17 +163,17 @@
           "id": "cat-routine-run-full-m1-s12",
           "orderIndex": 11,
           "sourceTemplateId": null,
-          "name": "バウンディング",
+          "name": "スキップ",
           "durationSeconds": 30,
           "type": 1,
-          "description": "大きく弾むように跳びながら前へ進む",
+          "description": "腕を振って高くスキップ。接地は短く",
           "illustrationId": null
         },
         {
           "id": "cat-routine-run-full-m1-s13",
           "orderIndex": 12,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -182,17 +182,17 @@
           "id": "cat-routine-run-full-m1-s14",
           "orderIndex": 13,
           "sourceTemplateId": null,
-          "name": "スキップ",
+          "name": "バウンディング",
           "durationSeconds": 30,
           "type": 1,
-          "description": "腕を振って高くスキップ。接地は短く",
+          "description": "大きく弾むように跳びながら前へ進む",
           "illustrationId": null
         },
         {
           "id": "cat-routine-run-full-m1-s15",
           "orderIndex": 14,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -211,7 +211,7 @@
           "id": "cat-routine-run-full-m1-s17",
           "orderIndex": 16,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -230,7 +230,7 @@
           "id": "cat-routine-run-full-m1-s19",
           "orderIndex": 18,
           "sourceTemplateId": null,
-          "name": "休憩 歩く",
+          "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
           "description": "歩いて戻り、呼吸を整える"
@@ -245,7 +245,7 @@
           "description": "歩くかゆっくり走って呼吸を整える"
         }
       ],
-      "description": "ウォームアップ3分→ドリル9本(各30秒+休憩30秒)→クールダウン3分(合計15分)。もも上げ、バウンディング、スキップ、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+      "description": "ウォームアップ3分→ドリル9本(各30秒+休憩30秒)→クールダウン3分(合計15分)。膝上げ、スキップ、バウンディング、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
     },
     {
       "id": "cat-routine-run-full-gap",

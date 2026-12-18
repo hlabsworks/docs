@@ -48,10 +48,10 @@
         "id": "cat-fullbody-30-m1-s4",
         "orderIndex": 3,
         "sourceTemplateId": null,
-        "name": "腕立て伏せ",
+        "name": "膝つきプッシュアップ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "体を一直線に保ち肘を曲げる。つらければ膝をついて",
+        "description": "膝をついて体を一直線に保ち、肘を曲げる",
         "illustrationId": "push-up-prone"
       },
       {
@@ -67,11 +67,11 @@
         "id": "cat-fullbody-30-m1-s6",
         "orderIndex": 5,
         "sourceTemplateId": null,
-        "name": "プランク",
+        "name": "グルートブリッジ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "肘を肩の下につき、頭からかかとを一直線に",
-        "illustrationId": "plank-forearm"
+        "description": "仰向けで膝を立て、お尻を締めて腰を持ち上げる",
+        "illustrationId": "glute-bridge-supine"
       },
       {
         "id": "cat-fullbody-30-m1-s7",
@@ -86,10 +86,10 @@
         "id": "cat-fullbody-30-m1-s8",
         "orderIndex": 7,
         "sourceTemplateId": null,
-        "name": "その場ジョグ",
+        "name": "ステップタッチ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "その場で軽く走る。跳ばず足踏みでもOK",
+        "description": "左右に一歩ずつ踏んで足をそろえる。腕も振る",
         "illustrationId": null
       },
       {
@@ -124,11 +124,11 @@
         "id": "cat-fullbody-30-m1-s12",
         "orderIndex": 11,
         "sourceTemplateId": null,
-        "name": "パイクプッシュアップ",
+        "name": "プランク",
         "durationSeconds": 45,
         "type": 1,
-        "description": "お尻を高く上げ、頭を床に近づけて戻す",
-        "illustrationId": "pike-push-up"
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
       },
       {
         "id": "cat-fullbody-30-m1-s13",
@@ -143,11 +143,11 @@
         "id": "cat-fullbody-30-m1-s14",
         "orderIndex": 13,
         "sourceTemplateId": null,
-        "name": "デッドバグ",
+        "name": "スクワット",
         "durationSeconds": 45,
         "type": 1,
-        "description": "仰向けで腕と脚を上げ、対角の手足を伸ばす",
-        "illustrationId": null
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
       },
       {
         "id": "cat-fullbody-30-m1-s15",
@@ -162,11 +162,11 @@
         "id": "cat-fullbody-30-m1-s16",
         "orderIndex": 15,
         "sourceTemplateId": null,
-        "name": "ジャンピングジャック",
+        "name": "膝つきプッシュアップ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "手足を開閉しながら跳ぶ。跳ばず足踏みでもOK",
-        "illustrationId": null
+        "description": "膝をついて体を一直線に保ち、肘を曲げる",
+        "illustrationId": "push-up-prone"
       },
       {
         "id": "cat-fullbody-30-m1-s17",
@@ -200,10 +200,10 @@
         "id": "cat-fullbody-30-m1-s20",
         "orderIndex": 19,
         "sourceTemplateId": null,
-        "name": "肩タップ",
+        "name": "ステップタッチ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "腕立ての姿勢で、交互に反対の肩に触れる",
+        "description": "左右に一歩ずつ踏んで足をそろえる。腕も振る",
         "illustrationId": null
       },
       {
@@ -219,11 +219,11 @@
         "id": "cat-fullbody-30-m1-s22",
         "orderIndex": 21,
         "sourceTemplateId": null,
-        "name": "バイシクルクランチ",
+        "name": "ランジ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "仰向けで肘と反対の膝を近づける。左右交互に",
-        "illustrationId": "bicycle-crunch-supine"
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
       },
       {
         "id": "cat-fullbody-30-m1-s23",
@@ -238,11 +238,11 @@
         "id": "cat-fullbody-30-m1-s24",
         "orderIndex": 23,
         "sourceTemplateId": null,
-        "name": "マウンテンクライマー",
+        "name": "プランク",
         "durationSeconds": 45,
         "type": 1,
-        "description": "腕立ての姿勢で膝を交互に胸へ引き寄せる",
-        "illustrationId": "mountain-climber-plank"
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
       },
       {
         "id": "cat-fullbody-30-m1-s25",
@@ -257,11 +257,11 @@
         "id": "cat-fullbody-30-m1-s26",
         "orderIndex": 25,
         "sourceTemplateId": null,
-        "name": "スクワットジャンプ",
+        "name": "スクワット",
         "durationSeconds": 45,
         "type": 1,
-        "description": "腰を落として軽く跳ぶ。膝に不安があれば跳ばずに",
-        "illustrationId": "squat-jump"
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
       },
       {
         "id": "cat-fullbody-30-m1-s27",
@@ -276,10 +276,10 @@
         "id": "cat-fullbody-30-m1-s28",
         "orderIndex": 27,
         "sourceTemplateId": null,
-        "name": "腕立て伏せ ワイド",
+        "name": "膝つきプッシュアップ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "手幅を広めにとって腕立て伏せ。膝をついてもOK",
+        "description": "膝をついて体を一直線に保ち、肘を曲げる",
         "illustrationId": "push-up-prone"
       },
       {
@@ -295,11 +295,11 @@
         "id": "cat-fullbody-30-m1-s30",
         "orderIndex": 29,
         "sourceTemplateId": null,
-        "name": "サイドプランク 右",
+        "name": "グルートブリッジ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "右肘をつき、体を横向きに一直線に保つ",
-        "illustrationId": "side-plank"
+        "description": "仰向けで膝を立て、お尻を締めて腰を持ち上げる",
+        "illustrationId": "glute-bridge-supine"
       },
       {
         "id": "cat-fullbody-30-m1-s31",
@@ -314,11 +314,11 @@
         "id": "cat-fullbody-30-m1-s32",
         "orderIndex": 31,
         "sourceTemplateId": null,
-        "name": "スケーターホップ",
+        "name": "ステップタッチ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "左右に跳んで片脚で着地する。小さくてもOK",
-        "illustrationId": "skater-hop"
+        "description": "左右に一歩ずつ踏んで足をそろえる。腕も振る",
+        "illustrationId": null
       },
       {
         "id": "cat-fullbody-30-m1-s33",
@@ -333,10 +333,10 @@
         "id": "cat-fullbody-30-m1-s34",
         "orderIndex": 33,
         "sourceTemplateId": null,
-        "name": "リバースランジ",
+        "name": "ランジ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "後ろに一歩引いて膝を曲げ、戻る。左右交互に",
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
         "illustrationId": "lunge-forward"
       },
       {
@@ -352,11 +352,11 @@
         "id": "cat-fullbody-30-m1-s36",
         "orderIndex": 35,
         "sourceTemplateId": null,
-        "name": "パイクプッシュアップ",
+        "name": "プランク",
         "durationSeconds": 45,
         "type": 1,
-        "description": "お尻を高く上げ、頭を床に近づけて戻す",
-        "illustrationId": "pike-push-up"
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
       },
       {
         "id": "cat-fullbody-30-m1-s37",
@@ -371,11 +371,11 @@
         "id": "cat-fullbody-30-m1-s38",
         "orderIndex": 37,
         "sourceTemplateId": null,
-        "name": "サイドプランク 左",
+        "name": "スクワット",
         "durationSeconds": 45,
         "type": 1,
-        "description": "左肘をつき、体を横向きに一直線に保つ",
-        "illustrationId": "side-plank"
+        "description": "足を肩幅に開き、お尻を引いて腰を落とす",
+        "illustrationId": "squat-bodyweight"
       },
       {
         "id": "cat-fullbody-30-m1-s39",
@@ -390,11 +390,11 @@
         "id": "cat-fullbody-30-m1-s40",
         "orderIndex": 39,
         "sourceTemplateId": null,
-        "name": "もも上げ",
+        "name": "膝つきプッシュアップ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "その場で膝を高く上げて走る。足踏みでもOK",
-        "illustrationId": "high-knees-run"
+        "description": "膝をついて体を一直線に保ち、肘を曲げる",
+        "illustrationId": "push-up-prone"
       },
       {
         "id": "cat-fullbody-30-m1-s41",
@@ -409,11 +409,11 @@
         "id": "cat-fullbody-30-m1-s42",
         "orderIndex": 41,
         "sourceTemplateId": null,
-        "name": "カーフレイズ",
+        "name": "グルートブリッジ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "つま先立ちになってゆっくり下ろす。壁に手を添えてOK",
-        "illustrationId": null
+        "description": "仰向けで膝を立て、お尻を締めて腰を持ち上げる",
+        "illustrationId": "glute-bridge-supine"
       },
       {
         "id": "cat-fullbody-30-m1-s43",
@@ -428,11 +428,11 @@
         "id": "cat-fullbody-30-m1-s44",
         "orderIndex": 43,
         "sourceTemplateId": null,
-        "name": "腕立て伏せ ナロー",
+        "name": "ステップタッチ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "手幅を狭めにとって腕立て伏せ。膝をついてもOK",
-        "illustrationId": "push-up-prone"
+        "description": "左右に一歩ずつ踏んで足をそろえる。腕も振る",
+        "illustrationId": null
       },
       {
         "id": "cat-fullbody-30-m1-s45",
@@ -447,11 +447,11 @@
         "id": "cat-fullbody-30-m1-s46",
         "orderIndex": 45,
         "sourceTemplateId": null,
-        "name": "ロシアンツイスト",
+        "name": "ランジ",
         "durationSeconds": 45,
         "type": 1,
-        "description": "座って上体を少し倒し、手を左右へ振る",
-        "illustrationId": "russian-twist-seated"
+        "description": "大きく一歩踏み出し、前の膝を曲げて戻る。左右交互に",
+        "illustrationId": "lunge-forward"
       },
       {
         "id": "cat-fullbody-30-m1-s47",
@@ -466,11 +466,11 @@
         "id": "cat-fullbody-30-m1-s48",
         "orderIndex": 47,
         "sourceTemplateId": null,
-        "name": "バーピー",
+        "name": "プランク",
         "durationSeconds": 45,
         "type": 1,
-        "description": "しゃがんで手をつき、戻って立つ。つらければ歩いて",
-        "illustrationId": "plank-to-stand"
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
       },
       {
         "id": "cat-fullbody-30-m1-s49",
@@ -491,6 +491,6 @@
         "description": "歩いて呼吸を整え、全身を軽く伸ばす"
       }
     ],
-    "description": "ウォームアップ2分→24種目(各45秒+休憩15秒)→クールダウン4分(合計30分)。下半身・上半身・体幹・有酸素を順に回します。ジャンプが難しければ跳ばずに行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    "description": "ウォームアップ2分→6種目(スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ、プランク。各45秒+休憩15秒)を4周→クールダウン4分(合計30分)。ジャンプはありません。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
   }
 }

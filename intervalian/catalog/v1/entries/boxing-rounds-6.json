@@ -4,8 +4,8 @@
     "id": "cat-boxing-rounds-6-m1",
     "name": "ボクシング 3分×6ラウンド",
     "sets": 1,
-    "prepareSeconds": 30,
-    "prepareCountdownSeconds": 5,
+    "prepareSeconds": 0,
+    "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
     "restBetweenSetsCountdownSeconds": 0,
     "workCountdownSeconds": 10,
@@ -19,6 +19,15 @@
         "id": "cat-boxing-rounds-6-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
+        "name": "準備",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く動いて体を温める"
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
         "name": "ラウンド1 ジャブ中心",
         "durationSeconds": 180,
         "type": 1,
@@ -26,46 +35,46 @@
         "illustrationId": null
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s2",
-        "orderIndex": 1,
+        "id": "cat-boxing-rounds-6-m1-s3",
+        "orderIndex": 2,
         "sourceTemplateId": null,
         "name": "休憩",
         "durationSeconds": 60,
         "type": 2,
         "description": "ガードを下ろして歩き、呼吸を整える"
-      },
-      {
-        "id": "cat-boxing-rounds-6-m1-s3",
-        "orderIndex": 2,
-        "sourceTemplateId": null,
-        "name": "ラウンド2 ジャブとストレート",
-        "durationSeconds": 180,
-        "type": 1,
-        "description": "ワンツーを繰り返す。打ったら手を戻す",
-        "illustrationId": null
       },
       {
         "id": "cat-boxing-rounds-6-m1-s4",
         "orderIndex": 3,
         "sourceTemplateId": null,
-        "name": "休憩",
-        "durationSeconds": 60,
-        "type": 2,
-        "description": "ガードを下ろして歩き、呼吸を整える"
+        "name": "ラウンド2 ワンツー",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "ジャブとストレートを繰り返す。打ったら手を戻す",
+        "illustrationId": null
       },
       {
         "id": "cat-boxing-rounds-6-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "ラウンド3 フックとアッパー",
-        "durationSeconds": 180,
-        "type": 1,
-        "description": "ワンツーのあとにフックかアッパーを足す",
-        "illustrationId": null
+        "name": "休憩",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "ガードを下ろして歩き、呼吸を整える"
       },
       {
         "id": "cat-boxing-rounds-6-m1-s6",
         "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "ラウンド3 フックを混ぜる",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "ワンツーのあとにフックを足す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s7",
+        "orderIndex": 6,
         "sourceTemplateId": null,
         "name": "休憩",
         "durationSeconds": 60,
@@ -73,56 +82,56 @@
         "description": "ガードを下ろして歩き、呼吸を整える"
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s7",
-        "orderIndex": 6,
+        "id": "cat-boxing-rounds-6-m1-s8",
+        "orderIndex": 7,
         "sourceTemplateId": null,
-        "name": "ラウンド4 コンビネーション",
+        "name": "ラウンド4 アッパーを混ぜる",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "ワンツーのあとにアッパーを足す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "ガードを下ろして歩き、呼吸を整える"
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "ラウンド5 コンビネーション",
         "durationSeconds": 180,
         "type": 1,
         "description": "3〜4発を組み合わせる。呼吸を止めない",
         "illustrationId": null
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s8",
-        "orderIndex": 7,
-        "sourceTemplateId": null,
-        "name": "休憩",
-        "durationSeconds": 60,
-        "type": 2,
-        "description": "ガードを下ろして歩き、呼吸を整える"
-      },
-      {
-        "id": "cat-boxing-rounds-6-m1-s9",
-        "orderIndex": 8,
-        "sourceTemplateId": null,
-        "name": "ラウンド5 ディフェンスと足さばき",
-        "durationSeconds": 180,
-        "type": 1,
-        "description": "ダッキングやステップを混ぜて打つ",
-        "illustrationId": null
-      },
-      {
-        "id": "cat-boxing-rounds-6-m1-s10",
-        "orderIndex": 9,
-        "sourceTemplateId": null,
-        "name": "休憩",
-        "durationSeconds": 60,
-        "type": 2,
-        "description": "ガードを下ろして歩き、呼吸を整える"
-      },
-      {
         "id": "cat-boxing-rounds-6-m1-s11",
         "orderIndex": 10,
         "sourceTemplateId": null,
-        "name": "ラウンド6 フリー",
+        "name": "休憩",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "ガードを下ろして歩き、呼吸を整える"
+      },
+      {
+        "id": "cat-boxing-rounds-6-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "ラウンド6 フリースタイル",
         "durationSeconds": 180,
         "type": 1,
         "description": "好きな組み合わせで最後まで動き続ける",
         "illustrationId": null
       },
       {
-        "id": "cat-boxing-rounds-6-m1-s12",
-        "orderIndex": 11,
+        "id": "cat-boxing-rounds-6-m1-s13",
+        "orderIndex": 12,
         "sourceTemplateId": null,
         "name": "休憩",
         "durationSeconds": 60,
@@ -130,6 +139,6 @@
         "description": "ガードを下ろして歩き、呼吸を整える"
       }
     ],
-    "description": "準備30秒→(ラウンド3分+休憩1分)×6(合計24分30秒)。シャドーボクシング前提で、サンドバッグでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    "description": "準備30秒→(ラウンド3分+休憩1分)×6(合計24分30秒)。ラウンドごとにジャブ中心、ワンツー、フック、アッパー、コンビネーション、フリースタイルと進みます。シャドーボクシング前提で、サンドバッグでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
   }
 }

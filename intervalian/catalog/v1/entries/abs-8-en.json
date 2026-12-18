@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-abs-8-m1",
     "name": "Abs Focus 8",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -90,8 +90,84 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "Catch your breath"
+      },
+      {
+        "id": "cat-abs-8-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Crunches",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On your back, knees bent. Curl up until your shoulder blades lift",
+        "illustrationId": "crunch-supine"
+      },
+      {
+        "id": "cat-abs-8-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-abs-8-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Leg raises",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "On your back, raise and lower both legs. Keep your lower back down",
+        "illustrationId": "leg-raise-supine"
+      },
+      {
+        "id": "cat-abs-8-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-abs-8-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Russian twists",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Sit back a little and swing your hands side to side",
+        "illustrationId": "russian-twist-seated"
+      },
+      {
+        "id": "cat-abs-8-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
+      },
+      {
+        "id": "cat-abs-8-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Plank",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Elbows under shoulders; keep head to heels in a line",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-abs-8-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Catch your breath"
       }
     ],
-    "description": "4 exercises (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Make the movements smaller if your lower back arches. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "Crunches, leg raises, Russian twists and plank (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Make the movements smaller if your lower back arches. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
   }
 }

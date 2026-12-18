@@ -917,8 +917,8 @@
         "en": "Boxing 3min x6 Rounds"
       },
       "description": {
-        "ja": "3分×6ラウンドのボクシング練習。ラウンドごとにジャブ中心、コンビネーション、ディフェンスとテーマを音声で案内します。シャドーボクシングで続けたい人向けです。体調に合わせて調整してください。",
-        "en": "Six 3-minute boxing rounds with a theme announced for each: jab focus, combinations, defense and footwork. For people who want to keep up shadow boxing. Adjust the intensity to how you feel."
+        "ja": "3分×6ラウンドのボクシング練習。ラウンドごとにジャブ中心、ワンツー、フック、アッパー、コンビネーション、フリースタイルと音声で案内します。シャドーボクシングで続けたい人向けです。体調に合わせて調整してください。",
+        "en": "Six 3-minute boxing rounds with a theme announced for each: jabs, one-twos, hooks, uppercuts, combinations and freestyle. For people who want to keep up shadow boxing. Adjust the intensity to how you feel."
       },
       "tags": [
         "sports",
@@ -940,7 +940,7 @@
         "en": "Boxing 3min x6 Rounds"
       },
       "description": {
-        "en": "Six 3-minute boxing rounds with a theme announced for each: jab focus, combinations, defense and footwork. For people who want to keep up shadow boxing. Adjust the intensity to how you feel."
+        "en": "Six 3-minute boxing rounds with a theme announced for each: jabs, one-twos, hooks, uppercuts, combinations and freestyle. For people who want to keep up shadow boxing. Adjust the intensity to how you feel."
       },
       "tags": [
         "sports",
@@ -1009,8 +1009,8 @@
         "en": "Glutes 10"
       },
       "description": {
-        "ja": "グルートブリッジ、ドンキーキック、ファイアハイドラント、スクワットを2周する10分。お尻まわりを動かしたい人向けです。体調に合わせて調整してください。",
-        "en": "A 10-minute glute menu: glute bridges, donkey kicks, fire hydrants and squats, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
+        "ja": "グルートブリッジ、ドンキーキック、ファイアハイドラントを左右それぞれ2周する10分。お尻まわりを動かしたい人向けです。体調に合わせて調整してください。",
+        "en": "A 10-minute glute menu: glute bridges, donkey kicks and fire hydrants on both sides, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
       },
       "tags": [
         "strength"
@@ -1031,7 +1031,7 @@
         "en": "Glutes 10"
       },
       "description": {
-        "en": "A 10-minute glute menu: glute bridges, donkey kicks, fire hydrants and squats, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
+        "en": "A 10-minute glute menu: glute bridges, donkey kicks and fire hydrants on both sides, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
       },
       "tags": [
         "strength"
@@ -1054,8 +1054,8 @@
         "en": "Arms & Shoulders 8"
       },
       "description": {
-        "ja": "椅子ディップス、パイクプッシュアップ、肩タップ、プランクの4種目を2周する8分。二の腕と肩まわりを動かしたい人向けです。体調に合わせて調整してください。",
-        "en": "An 8-minute arms and shoulders menu: chair dips, pike push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
+        "ja": "椅子ディップス、膝つきプッシュアップ、肩タップ、プランクの4種目を2周する8分。二の腕と肩まわりを動かしたい人向けです。体調に合わせて調整してください。",
+        "en": "An 8-minute arms and shoulders menu: chair dips, knee push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
       },
       "tags": [
         "strength"
@@ -1076,7 +1076,7 @@
         "en": "Arms & Shoulders 8"
       },
       "description": {
-        "en": "An 8-minute arms and shoulders menu: chair dips, pike push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
+        "en": "An 8-minute arms and shoulders menu: chair dips, knee push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
       },
       "tags": [
         "strength"
@@ -1099,8 +1099,8 @@
         "en": "Full-Body Home Workout 30"
       },
       "description": {
-        "ja": "ウォームアップのあと、下半身・上半身・体幹・有酸素の24種目(各45秒+休憩15秒)を巡回してクールダウンする30分。器具なしで全身を動かしたい中級者向けです。体調に合わせて調整してください。",
-        "en": "A 30-minute home workout: warm-up, 24 exercises cycling through lower body, upper body, core and cardio (45 seconds each with 15 seconds rest), then a cool-down. For intermediate home workouts with no equipment. Adjust the intensity to how you feel."
+        "ja": "ウォームアップのあと、スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ、プランクの6種目(各45秒+休憩15秒)を4周してクールダウンする30分。器具なしで全身を動かしたい人向けです。体調に合わせて調整してください。",
+        "en": "A 30-minute home workout: warm-up, 4 rounds of squats, knee push-ups, glute bridges, step touch, lunges and plank (45 seconds each with 15 seconds rest), then a cool-down. For full-body home workouts with no equipment. Adjust the intensity to how you feel."
       },
       "tags": [
         "hiit",
@@ -1123,7 +1123,7 @@
         "en": "Full-Body Home Workout 30"
       },
       "description": {
-        "en": "A 30-minute home workout: warm-up, 24 exercises cycling through lower body, upper body, core and cardio (45 seconds each with 15 seconds rest), then a cool-down. For intermediate home workouts with no equipment. Adjust the intensity to how you feel."
+        "en": "A 30-minute home workout: warm-up, 4 rounds of squats, knee push-ups, glute bridges, step touch, lunges and plank (45 seconds each with 15 seconds rest), then a cool-down. For full-body home workouts with no equipment. Adjust the intensity to how you feel."
       },
       "tags": [
         "hiit",
@@ -1148,8 +1148,8 @@
         "en": "Running Drills 15"
       },
       "description": {
-        "ja": "ウォームアップのあと、もも上げ、バウンディング、スキップ、流しのドリルを9本(各30秒+休憩30秒)行ってクールダウンする15分。ランニングのフォームづくりに取り組む人向けです。体調に合わせて調整してください。",
-        "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, bounding, skips and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
+        "ja": "ウォームアップのあと、膝上げ、スキップ、バウンディング、流しのドリルを9本(各30秒+休憩30秒)行ってクールダウンする15分。ランニングのフォームづくりに取り組む人向けです。体調に合わせて調整してください。",
+        "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, skips, bounding and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
       },
       "tags": [
         "sports",
@@ -1171,7 +1171,7 @@
         "en": "Running Drills 15"
       },
       "description": {
-        "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, bounding, skips and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
+        "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, skips, bounding and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
       },
       "tags": [
         "sports",
@@ -1285,8 +1285,8 @@
         "en": "Piano Finger Warm-Up 10"
       },
       "description": {
-        "ja": "5本指スケール、アルペジオ、オクターブ、指くぐりなど5種類を2周する10分の指ならし。ピアノ練習の前に手を温めたい人向けです。体調に合わせて調整してください。",
-        "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves, thumb-under crossings and more, twice through. For pianists who want to warm up before practice. Adjust it to how you feel."
+        "ja": "5本指スケール、アルペジオ、オクターブ、指くぐりを片手ずつ、最後に両手で行う10分の指ならし。ピアノ練習の前に手を温めたい人向けです。体調に合わせて調整してください。",
+        "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves and thumb-under crossings, one hand at a time and then both hands. For pianists who want to warm up before practice. Adjust it to how you feel."
       },
       "tags": [
         "music"
@@ -1307,7 +1307,7 @@
         "en": "Piano Finger Warm-Up 10"
       },
       "description": {
-        "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves, thumb-under crossings and more, twice through. For pianists who want to warm up before practice. Adjust it to how you feel."
+        "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves and thumb-under crossings, one hand at a time and then both hands. For pianists who want to warm up before practice. Adjust it to how you feel."
       },
       "tags": [
         "music"
@@ -1330,8 +1330,8 @@
         "en": "Pelvic Floor Training 5"
       },
       "description": {
-        "ja": "締める5秒と緩める5秒を30回繰り返す5分の骨盤底筋トレーニング。座ったまま音声の合図で取り組みたい人向けです。痛みや違和感があれば中止してください。",
-        "en": "Five minutes of pelvic floor training: tighten for 5 seconds and release for 5 seconds, 30 times. For people who want voice cues while seated. Stop if you feel pain or discomfort."
+        "ja": "ゆっくり締める8回、速く締める10回、ゆっくり8回を休憩を挟んで行う5分の骨盤底筋トレーニング。座ったまま音声の合図で取り組みたい人向けです。息を止めず、体調に合わせて無理のない範囲で行ってください。痛みや違和感がある場合は中止し、必要に応じて医療機関に相談してください。",
+        "en": "Five minutes of pelvic floor training: 8 slow squeezes, 10 quick squeezes and 8 more slow squeezes with rests between. For people who want voice cues while seated. Keep breathing normally and stay within a comfortable range. Stop if you feel pain or discomfort, and consult a medical professional if needed."
       },
       "tags": [
         "health"
@@ -1352,7 +1352,7 @@
         "en": "Pelvic Floor Training 5"
       },
       "description": {
-        "en": "Five minutes of pelvic floor training: tighten for 5 seconds and release for 5 seconds, 30 times. For people who want voice cues while seated. Stop if you feel pain or discomfort."
+        "en": "Five minutes of pelvic floor training: 8 slow squeezes, 10 quick squeezes and 8 more slow squeezes with rests between. For people who want voice cues while seated. Keep breathing normally and stay within a comfortable range. Stop if you feel pain or discomfort, and consult a medical professional if needed."
       },
       "tags": [
         "health"
@@ -1375,8 +1375,8 @@
         "en": "Balance Training 8"
       },
       "description": {
-        "ja": "片脚立ち、つま先立ち、かかと歩きを2周する8分のバランス訓練。椅子や壁の近くで行ってください。ふらついたら中止してください。足腰のバランスづくりに取り組む人向けです。",
-        "en": "Eight minutes of balance training: single-leg stands, heel raises and heel walking, twice through. Do this next to a chair or a wall. Stop if you feel unsteady. For people working on their balance."
+        "ja": "椅子につかまっての片脚立ちやかかと上げ下げ、壁の近くでのタンデム立ち、壁に沿ったかかと歩きとつま先歩きの8種目を行う8分のバランス訓練。必ず椅子や壁など、つかまれる場所の近くで行ってください。ふらついたらすぐに足をつき、めまいや痛みがある場合は中止してください。立てる秒数から始めて構いません。転倒を繰り返している方や持病のある方は、事前に医師などへ相談してください。",
+        "en": "Eight minutes of balance training: single-leg stands and heel raises holding a chair, tandem stances near a wall, then heel and toe walking along the wall. Always practise near a chair or wall you can hold. Put your foot down if you wobble, and stop if you feel dizzy or in pain. Start with as many seconds as you can manage. If you fall often or have a medical condition, consult a doctor first."
       },
       "tags": [
         "health"
@@ -1397,7 +1397,7 @@
         "en": "Balance Training 8"
       },
       "description": {
-        "en": "Eight minutes of balance training: single-leg stands, heel raises and heel walking, twice through. Do this next to a chair or a wall. Stop if you feel unsteady. For people working on their balance."
+        "en": "Eight minutes of balance training: single-leg stands and heel raises holding a chair, tandem stances near a wall, then heel and toe walking along the wall. Always practise near a chair or wall you can hold. Put your foot down if you wobble, and stop if you feel dizzy or in pain. Start with as many seconds as you can manage. If you fall often or have a medical condition, consult a doctor first."
       },
       "tags": [
         "health"
@@ -1465,8 +1465,8 @@
         "en": "Box Breathing 4"
       },
       "description": {
-        "ja": "吸う・止める・吐く・止めるを4秒ずつ15回繰り返す4分の呼吸メニュー。集中前や緊張したときに呼吸を整えたい人向けです。体調に合わせて調整してください。",
-        "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. Adjust it to how you feel."
+        "ja": "吸う・止める・吐く・止めるを4秒ずつ15回繰り返す4分の呼吸メニュー。集中前や緊張したときに呼吸を整えたい人向けです。息を止めるのが苦しい場合は、無理をせず通常の呼吸に戻してください。",
+        "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. If holding your breath feels uncomfortable, return to normal breathing."
       },
       "tags": [
         "health"
@@ -1487,7 +1487,7 @@
         "en": "Box Breathing 4"
       },
       "description": {
-        "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. Adjust it to how you feel."
+        "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. If holding your breath feels uncomfortable, return to normal breathing."
       },
       "tags": [
         "health"
@@ -1510,8 +1510,8 @@
         "en": "4-7-8 Breathing"
       },
       "description": {
-        "ja": "吸う4秒、止める7秒、吐く8秒を10回繰り返す就寝前の呼吸メニュー。寝る前に呼吸を落ち着けたい人向けです。体調に合わせて調整してください。",
-        "en": "A bedtime breathing menu: inhale 4 seconds, hold 7, exhale 8, 10 times. For people who want to calm their breathing before sleep. Adjust it to how you feel."
+        "ja": "吸う4秒、止める7秒、吐く8秒を10回繰り返す就寝前の呼吸メニュー。寝る前に呼吸を落ち着けたい人向けです。息を止めるのが苦しい場合は、無理をせず通常の呼吸に戻してください。",
+        "en": "A bedtime breathing menu: inhale 4 seconds, hold 7, exhale 8, 10 times. For people who want to calm their breathing before sleep. If holding your breath feels uncomfortable, return to normal breathing."
       },
       "tags": [
         "health"
@@ -1532,7 +1532,7 @@
         "en": "4-7-8 Breathing"
       },
       "description": {
-        "en": "A bedtime breathing menu: inhale 4 seconds, hold 7, exhale 8, 10 times. For people who want to calm their breathing before sleep. Adjust it to how you feel."
+        "en": "A bedtime breathing menu: inhale 4 seconds, hold 7, exhale 8, 10 times. For people who want to calm their breathing before sleep. If holding your breath feels uncomfortable, return to normal breathing."
       },
       "tags": [
         "health"
@@ -1555,8 +1555,8 @@
         "en": "One-Minute Speech Practice 9"
       },
       "description": {
-        "ja": "テーマに沿って1分話し、30秒振り返るを6回繰り返す9分。プレゼンや面接の練習をしたい人向けです。",
-        "en": "Nine minutes of speaking practice: talk on a given topic for 1 minute, then review for 30 seconds, 6 times. For people preparing for presentations or interviews."
+        "ja": "自己紹介から10年後の自分まで6つのテーマで1分話し、30秒振り返るを繰り返す9分。プレゼンや面接の練習をしたい人向けです。",
+        "en": "Nine minutes of speaking practice: talk on six topics, from introducing yourself to yourself in 10 years, 1 minute each with a 30-second review. For people preparing for presentations or interviews."
       },
       "tags": [
         "study"
@@ -1577,7 +1577,7 @@
         "en": "One-Minute Speech Practice 9"
       },
       "description": {
-        "en": "Nine minutes of speaking practice: talk on a given topic for 1 minute, then review for 30 seconds, 6 times. For people preparing for presentations or interviews."
+        "en": "Nine minutes of speaking practice: talk on six topics, from introducing yourself to yourself in 10 years, 1 minute each with a 30-second review. For people preparing for presentations or interviews."
       },
       "tags": [
         "study"
@@ -1645,8 +1645,8 @@
         "en": "Golf Swing Practice 10"
       },
       "description": {
-        "ja": "ハーフスイング、フルスイング、フォーム確認を2周する10分の素振りメニュー。自宅や練習場で素振りを習慣にしたい人向けです。周囲の安全を確認してください。",
-        "en": "A 10-minute swing practice: half swings, full swings and form checks, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."
+        "ja": "ハーフスイング、フルスイング、フォーム確認、片手スイングを2周する10分の素振りメニュー。自宅や練習場で素振りを習慣にしたい人向けです。周囲の安全を確認してください。",
+        "en": "A 10-minute swing practice: half swings, full swings, a form check and one-hand swings, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."
       },
       "tags": [
         "sports"
@@ -1667,7 +1667,7 @@
         "en": "Golf Swing Practice 10"
       },
       "description": {
-        "en": "A 10-minute swing practice: half swings, full swings and form checks, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."
+        "en": "A 10-minute swing practice: half swings, full swings, a form check and one-hand swings, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."
       },
       "tags": [
         "sports"
@@ -1690,8 +1690,8 @@
         "en": "Posture Reset 3"
       },
       "description": {
-        "ja": "首、肩、胸、体側のストレッチを30秒ずつ行い、深呼吸で締める3分。デスクワークの合間に姿勢を整えたい人向けです。体調に合わせて調整してください。",
-        "en": "Three minutes of neck, shoulder, chest and side stretches, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
+        "ja": "首、肩、胸、腰を30秒ずつ動かし、深呼吸で締める3分。デスクワークの合間に姿勢を整えたい人向けです。体調に合わせて調整してください。",
+        "en": "Three minutes of neck circles, shoulder rolls, a chest opener and torso twists, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
       },
       "tags": [
         "health",
@@ -1713,7 +1713,7 @@
         "en": "Posture Reset 3"
       },
       "description": {
-        "en": "Three minutes of neck, shoulder, chest and side stretches, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
+        "en": "Three minutes of neck circles, shoulder rolls, a chest opener and torso twists, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
       },
       "tags": [
         "health",

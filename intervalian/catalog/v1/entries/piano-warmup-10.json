@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-piano-warmup-10-m1",
     "name": "ピアノ指ウォームアップ 10分",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -19,10 +19,10 @@
         "id": "cat-piano-warmup-10-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "5本指スケール",
+        "name": "5本指スケール右手",
         "durationSeconds": 40,
         "type": 1,
-        "description": "ドからソまで片手ずつゆっくり上下する",
+        "description": "右手でドからソまでゆっくり上下する",
         "illustrationId": null
       },
       {
@@ -38,10 +38,10 @@
         "id": "cat-piano-warmup-10-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "ハノン風の反復",
+        "name": "5本指スケール左手",
         "durationSeconds": 40,
         "type": 1,
-        "description": "同じ型を半音ずつ上げながら両手で弾く",
+        "description": "左手でドからソまでゆっくり上下する",
         "illustrationId": null
       },
       {
@@ -57,10 +57,10 @@
         "id": "cat-piano-warmup-10-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "アルペジオ",
+        "name": "アルペジオ右手",
         "durationSeconds": 40,
         "type": 1,
-        "description": "分散和音をゆっくり均等な音で弾く",
+        "description": "右手で分散和音をゆっくり均等な音で弾く",
         "illustrationId": null
       },
       {
@@ -76,10 +76,10 @@
         "id": "cat-piano-warmup-10-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "オクターブ",
+        "name": "アルペジオ左手",
         "durationSeconds": 40,
         "type": 1,
-        "description": "手首を柔らかく保ってオクターブをゆっくり弾く",
+        "description": "左手で分散和音をゆっくり均等な音で弾く",
         "illustrationId": null
       },
       {
@@ -95,10 +95,10 @@
         "id": "cat-piano-warmup-10-m1-s9",
         "orderIndex": 8,
         "sourceTemplateId": null,
-        "name": "指くぐり",
+        "name": "オクターブ右手",
         "durationSeconds": 40,
         "type": 1,
-        "description": "親指をくぐらせるスケールを両手でゆっくり",
+        "description": "手首を柔らかく保ち、右手でオクターブをゆっくり",
         "illustrationId": null
       },
       {
@@ -109,8 +109,103 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "手を膝に置いて脱力する"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "オクターブ左手",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "手首を柔らかく保ち、左手でオクターブをゆっくり",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "手を膝に置いて脱力する"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "指くぐり右手",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "右手で親指をくぐらせるスケールをゆっくり",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "手を膝に置いて脱力する"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "指くぐり左手",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "左手で親指をくぐらせるスケールをゆっくり",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "手を膝に置いて脱力する"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "両手スケール",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両手でスケールをゆっくり上下する",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "手を膝に置いて脱力する"
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "両手アルペジオ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "両手で分散和音をゆっくり均等な音で弾く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-piano-warmup-10-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "手を膝に置いて脱力する"
       }
     ],
-    "description": "5種類(各40秒+休憩20秒)を2周(合計10分)。手首や指に痛みがあれば中止してください。体調に合わせて調整してください。"
+    "description": "5本指スケール、アルペジオ、オクターブ、指くぐりを左右の手で、最後に両手スケールと両手アルペジオ(各40秒+休憩20秒、合計10分)。手首や指に痛みがあれば中止してください。体調に合わせて調整してください。"
   }
 }

@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-balance-8-m1",
     "name": "バランス訓練 転倒予防 8分",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -19,10 +19,10 @@
         "id": "cat-balance-8-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "片脚立ち 右",
+        "name": "片脚立ち右（椅子につかまって）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "右脚で立つ。壁や椅子に手を添えてよい",
+        "description": "椅子に手を添えて右脚で立つ",
         "illustrationId": null
       },
       {
@@ -38,10 +38,10 @@
         "id": "cat-balance-8-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "片脚立ち 左",
+        "name": "片脚立ち左（椅子につかまって）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "左脚で立つ。壁や椅子に手を添えてよい",
+        "description": "椅子に手を添えて左脚で立つ",
         "illustrationId": null
       },
       {
@@ -57,10 +57,10 @@
         "id": "cat-balance-8-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "つま先立ち",
+        "name": "かかと上げ下げ（椅子につかまって）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "かかとを上げてつま先立ち、ゆっくり下ろす",
+        "description": "椅子に手を添えてかかとを上げ、ゆっくり下ろす",
         "illustrationId": null
       },
       {
@@ -76,10 +76,10 @@
         "id": "cat-balance-8-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "かかと歩き",
+        "name": "つま先上げ下げ（椅子につかまって）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "かかとで小さく歩く。壁の近くで行う",
+        "description": "椅子に手を添えてつま先を上げ、ゆっくり下ろす",
         "illustrationId": null
       },
       {
@@ -90,8 +90,84 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "タンデム立ち右足前（壁の近くで）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁の近くで右足を前にして一直線に立つ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "タンデム立ち左足前（壁の近くで）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁の近くで左足を前にして一直線に立つ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "かかと歩き（壁に沿って）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁に沿ってかかとで小さく歩く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
+      },
+      {
+        "id": "cat-balance-8-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "つま先歩き（壁に沿って）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁に沿ってつま先で小さく歩く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "椅子に手を添えて呼吸を整える"
       }
     ],
-    "description": "4種目(各40秒+休憩20秒)を2周(合計8分)。椅子や壁の近くで行ってください。ふらついたら中止してください。無理をせず、痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    "description": "片脚立ち左右、かかと上げ下げ、つま先上げ下げ(椅子につかまって)→タンデム立ち左右(壁の近くで)→かかと歩き、つま先歩き(壁に沿って)の8種目(各40秒+休憩20秒、合計8分)。必ず椅子や壁など、つかまれる場所の近くで行ってください。ふらついたらすぐに足をつき、めまいや痛みがある場合は中止してください。立てる秒数から始めて構いません。転倒を繰り返している方や持病のある方は、事前に医師などへ相談してください。"
   }
 }

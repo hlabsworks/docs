@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-balance-8-m1",
     "name": "Balance Training 8",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -19,10 +19,10 @@
         "id": "cat-balance-8-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "Single-leg stand (right)",
+        "name": "Single-leg stand, right (holding a chair)",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Stand on your right leg. A hand on a wall or chair is fine",
+        "description": "Hold the chair and stand on your right leg",
         "illustrationId": null
       },
       {
@@ -38,10 +38,10 @@
         "id": "cat-balance-8-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "Single-leg stand (left)",
+        "name": "Single-leg stand, left (holding a chair)",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Stand on your left leg. A hand on a wall or chair is fine",
+        "description": "Hold the chair and stand on your left leg",
         "illustrationId": null
       },
       {
@@ -57,10 +57,10 @@
         "id": "cat-balance-8-m1-s5",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "Heel raises",
+        "name": "Heel raises (holding a chair)",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Rise onto your toes and lower slowly",
+        "description": "Hold the chair, rise onto your toes and lower slowly",
         "illustrationId": null
       },
       {
@@ -76,10 +76,10 @@
         "id": "cat-balance-8-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "Heel walking",
+        "name": "Toe raises (holding a chair)",
         "durationSeconds": 40,
         "type": 1,
-        "description": "Walk on your heels with small steps, near a wall",
+        "description": "Hold the chair, lift your toes and lower slowly",
         "illustrationId": null
       },
       {
@@ -90,8 +90,84 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "Rest a hand on the chair and catch your breath"
+      },
+      {
+        "id": "cat-balance-8-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Tandem stance, right foot forward (near a wall)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Near a wall, stand heel to toe with the right foot in front",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest a hand on the chair and catch your breath"
+      },
+      {
+        "id": "cat-balance-8-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Tandem stance, left foot forward (near a wall)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Near a wall, stand heel to toe with the left foot in front",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest a hand on the chair and catch your breath"
+      },
+      {
+        "id": "cat-balance-8-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Heel walking (along a wall)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Walk on your heels with small steps along the wall",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest a hand on the chair and catch your breath"
+      },
+      {
+        "id": "cat-balance-8-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Toe walking (along a wall)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "Walk on your toes with small steps along the wall",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-balance-8-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Rest a hand on the chair and catch your breath"
       }
     ],
-    "description": "4 exercises (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Do this next to a chair or a wall. Stop if you feel unsteady. Do not push yourself. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "Eight exercises (40 seconds each with 20 seconds rest, 8 minutes in total): single-leg stands, heel raises and toe raises holding a chair, tandem stances near a wall, then heel walking and toe walking along the wall. Always practise near a chair or wall you can hold. Put your foot down if you wobble, and stop if you feel dizzy or in pain. Start with as many seconds as you can manage. If you fall often or have a medical condition, consult a doctor first."
   }
 }

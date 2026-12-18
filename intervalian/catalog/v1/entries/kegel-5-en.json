@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-kegel-5-m1",
     "name": "Pelvic Floor Training 5",
-    "sets": 30,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -19,6 +19,15 @@
         "id": "cat-kegel-5-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
+        "name": "Get ready",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "Sit comfortably and settle your breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
         "name": "Tighten",
         "durationSeconds": 5,
         "type": 1,
@@ -26,15 +35,517 @@
         "illustrationId": null
       },
       {
-        "id": "cat-kegel-5-m1-s2",
-        "orderIndex": 1,
+        "id": "cat-kegel-5-m1-s3",
+        "orderIndex": 2,
         "sourceTemplateId": null,
         "name": "Release",
         "durationSeconds": 5,
         "type": 2,
         "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s17",
+        "orderIndex": 16,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s18",
+        "orderIndex": 17,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Relax and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s19",
+        "orderIndex": 18,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s20",
+        "orderIndex": 19,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s21",
+        "orderIndex": 20,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s22",
+        "orderIndex": 21,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s23",
+        "orderIndex": 22,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s24",
+        "orderIndex": 23,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s25",
+        "orderIndex": 24,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s26",
+        "orderIndex": 25,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s27",
+        "orderIndex": 26,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s28",
+        "orderIndex": 27,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s29",
+        "orderIndex": 28,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s30",
+        "orderIndex": 29,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s31",
+        "orderIndex": 30,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s32",
+        "orderIndex": 31,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s33",
+        "orderIndex": 32,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s34",
+        "orderIndex": 33,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s35",
+        "orderIndex": 34,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s36",
+        "orderIndex": 35,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s37",
+        "orderIndex": 36,
+        "sourceTemplateId": null,
+        "name": "Quick squeeze",
+        "durationSeconds": 1,
+        "type": 1,
+        "description": "Squeeze quickly, then release right away",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s38",
+        "orderIndex": 37,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 2,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s39",
+        "orderIndex": 38,
+        "sourceTemplateId": null,
+        "name": "Rest",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Relax and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s40",
+        "orderIndex": 39,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s41",
+        "orderIndex": 40,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s42",
+        "orderIndex": 41,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s43",
+        "orderIndex": 42,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s44",
+        "orderIndex": 43,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s45",
+        "orderIndex": 44,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s46",
+        "orderIndex": 45,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s47",
+        "orderIndex": 46,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s48",
+        "orderIndex": 47,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s49",
+        "orderIndex": 48,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s50",
+        "orderIndex": 49,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s51",
+        "orderIndex": 50,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s52",
+        "orderIndex": 51,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s53",
+        "orderIndex": 52,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s54",
+        "orderIndex": 53,
+        "sourceTemplateId": null,
+        "name": "Tighten",
+        "durationSeconds": 5,
+        "type": 1,
+        "description": "Gently draw up and tighten your pelvic floor",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kegel-5-m1-s55",
+        "orderIndex": 54,
+        "sourceTemplateId": null,
+        "name": "Release",
+        "durationSeconds": 5,
+        "type": 2,
+        "description": "Let go and keep breathing"
+      },
+      {
+        "id": "cat-kegel-5-m1-s56",
+        "orderIndex": 55,
+        "sourceTemplateId": null,
+        "name": "Deep breaths",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "Breathe in through your nose, out slowly through your mouth"
       }
     ],
-    "description": "Tighten for 5 seconds and release for 5 seconds, 30 times (5 minutes in total). Keep breathing and keep your stomach and legs relaxed. Stop if you feel pain or discomfort, and talk to a healthcare professional about any symptoms that concern you. Adjust it to how you feel."
+    "description": "A 20-second get-ready, 8 slow squeezes (tighten 5 seconds, release 5 seconds), a 30-second rest, 10 quick squeezes (1 second on, 2 seconds off), another 30-second rest, 8 more slow squeezes, then 30 seconds of deep breathing (5 minutes in total). Keep breathing normally and stay within a comfortable range. Stop if you feel pain or discomfort, and consult a medical professional if needed."
   }
 }

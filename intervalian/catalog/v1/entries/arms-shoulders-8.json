@@ -3,7 +3,7 @@
   "menu": {
     "id": "cat-arms-shoulders-8-m1",
     "name": "二の腕・肩 8分",
-    "sets": 2,
+    "sets": 1,
     "prepareSeconds": 0,
     "prepareCountdownSeconds": 0,
     "restBetweenSetsSeconds": 0,
@@ -38,11 +38,11 @@
         "id": "cat-arms-shoulders-8-m1-s3",
         "orderIndex": 2,
         "sourceTemplateId": null,
-        "name": "パイクプッシュアップ",
+        "name": "膝つきプッシュアップ",
         "durationSeconds": 40,
         "type": 1,
-        "description": "お尻を高く上げ、頭を床に近づけて戻す",
-        "illustrationId": "pike-push-up"
+        "description": "膝をついて体を一直線に保ち、肘を曲げる",
+        "illustrationId": "push-up-prone"
       },
       {
         "id": "cat-arms-shoulders-8-m1-s4",
@@ -90,8 +90,84 @@
         "durationSeconds": 20,
         "type": 2,
         "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "椅子ディップス",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "椅子の縁に手をつき、肘を曲げて体を下ろす",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "膝つきプッシュアップ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "膝をついて体を一直線に保ち、肘を曲げる",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "肩タップ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "腕立ての姿勢で、交互に反対の肩に触れる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "プランク",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "肘を肩の下につき、頭からかかとを一直線に",
+        "illustrationId": "plank-forearm"
+      },
+      {
+        "id": "cat-arms-shoulders-8-m1-s16",
+        "orderIndex": 15,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
       }
     ],
-    "description": "4種目(各40秒+休憩20秒)を2周(合計8分)。椅子は動かないものを使ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
+    "description": "椅子ディップス、膝つきプッシュアップ、肩タップ、プランク(各40秒+休憩20秒)を2周(合計8分)。椅子は動かないものを使ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。"
   }
 }

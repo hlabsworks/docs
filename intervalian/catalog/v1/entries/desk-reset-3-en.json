@@ -19,11 +19,11 @@
         "id": "cat-desk-reset-3-m1-s1",
         "orderIndex": 0,
         "sourceTemplateId": null,
-        "name": "Neck side stretch",
+        "name": "Neck circles",
         "durationSeconds": 30,
         "type": 1,
-        "description": "15 seconds each side. Keep your shoulders down",
-        "illustrationId": "neck-side-stretch"
+        "description": "Circle your neck slowly. Change direction halfway",
+        "illustrationId": null
       },
       {
         "id": "cat-desk-reset-3-m1-s2",
@@ -76,11 +76,11 @@
         "id": "cat-desk-reset-3-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "Side bend",
+        "name": "Torso twists",
         "durationSeconds": 30,
         "type": 1,
-        "description": "Reach one arm up and bend to the side, 15 seconds each",
-        "illustrationId": "side-bend-standing"
+        "description": "Seated, twist your upper body slowly to each side",
+        "illustrationId": null
       },
       {
         "id": "cat-desk-reset-3-m1-s8",
@@ -101,6 +101,6 @@
         "description": "Breathe in through your nose, out slowly through your mouth"
       }
     ],
-    "description": "4 stretches (30 seconds each with 10 seconds rest), then 20 seconds of deep breathing (3 minutes in total). Can be done seated. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
+    "description": "Neck circles, shoulder rolls, a chest opener and torso twists (30 seconds each with 10 seconds rest), then 20 seconds of deep breathing (3 minutes in total). Can be done seated. Stop right away if you feel pain or feel unwell. Adjust it to how you feel."
   }
 }

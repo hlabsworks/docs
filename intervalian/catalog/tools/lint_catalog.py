@@ -71,6 +71,20 @@ TAG_VOCABULARY = frozenset(
 CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})
 LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
 
+# Locales a localised entry (index `languages`, menu/segment `names`, menu
+# `caution`) may carry. Script-tagged codes use BCP-47 hyphens; the app maps its
+# ARB codes (zh_Hant, pt_PT) onto these.
+CATALOG_LOCALES = frozenset(
+    {"ja", "en", "de", "fr", "es", "pt", "pt-PT", "it", "ru", "ko", "zh", "zh-Hans", "zh-Hant",
+     "ar", "hi", "id", "th", "vi", "my", "sw"}
+)
+# domain/value_objects/name_limits.dart kNameMaxLength: a resolved names[] value
+# must pass the same requireName check the plain name does.
+NAME_MAX_LENGTH = 100
+# segment ttsLang: a bare language tag ("en") or language-region ("en-GB");
+# the app resolves it through TtsLanguageResolver.
+_TTS_LANG = re.compile(r"^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})?$")
+
 # BackupDocumentParser.parseMenu defaults for omitted keys.
 MENU_INT_DEFAULTS = {
     "sets": 3,
@@ -94,7 +108,7 @@ _DART_DATETIME = re.compile(
 # Uri.parse(...).hasScheme: letters first, then scheme chars, then ':'.
 _URI_SCHEME = re.compile(r"^[A-Za-z][A-Za-z0-9+.\-]*:")
 _ENTRY_PATH_UNSAFE = re.compile(r"[^A-Za-z0-9._\-/]")
-_TITLE_MINUTES = re.compile(r"(\d+)\s*(?:分|min)")
+_TITLE_MINUTES = re.compile(r"(\d+)\s*(?:分[钟鐘]?|min|นาที|မိနစ်)")
 # A minutes figure directly followed by a multiplier (「3分×6ラウンド」, "3min x6")
 # states a round length, not the total.
 _TITLE_MULTIPLIER = re.compile(r"\s*[×x]\s*\d")
@@ -125,6 +139,27 @@ class Report:
     def warn(self, file: str, rule: str, message: str) -> None:
         self.warnings += 1
         self.lines.append(f"WARN {file}: [{rule}] {message}")
+
+
+def parse_locale_map(raw, key: str, fail, max_length=None):
+    """An optional {locale: text} object. Returns the map, None when the key is
+    absent, or False after reporting through fail()."""
+    if raw is None:
+        return None
+    if not isinstance(raw, dict) or not raw:
+        fail("locale-map", f"{key} must be a non-empty object of locale -> text")
+        return False
+    for locale, text in raw.items():
+        if not is_nonempty_str(locale) or not isinstance(text, str) or not text.strip():
+            fail("locale-map", f"{key}.{locale!r} must be a non-empty string")
+            return False
+        if locale not in CATALOG_LOCALES:
+            fail("locale-map", f"{key} has unknown locale {locale!r} (known: {sorted(CATALOG_LOCALES)})")
+            return False
+        if max_length is not None and len(text.strip()) > max_length:
+            fail("locale-map", f"{key}.{locale} is {len(text.strip())} characters (over {max_length})")
+            return False
+    return raw
 
 
 def is_int(value) -> bool:
@@ -330,6 +365,15 @@ def parse_index_entry(raw, position: int, report: Report):
         fail("index-field", "menuEntryIds must be an array of strings when present")
 
     language = raw.get("language") if is_nonempty_str(raw.get("language")) else "en"
+    languages = raw.get("languages")
+    if languages is not None and (
+        not isinstance(languages, list)
+        or not languages
+        or not all(is_nonempty_str(code) and code in CATALOG_LOCALES for code in languages)
+        or len(set(languages)) != len(languages)
+    ):
+        fail("languages", f"languages must be a non-empty array of distinct known locales, got {languages!r}")
+        languages = None
     locale_maps = {}
     for key in ("title", "description"):
         value = raw.get(key)
@@ -351,6 +395,10 @@ def parse_index_entry(raw, position: int, report: Report):
                     + (" (language is ja)" if locale == "ja" else ""),
                 )
         locale_maps[key] = value
+    if languages and "title" in locale_maps:
+        for code in languages:
+            if not locale_maps["title"].get(code, "").strip():
+                fail("languages", f"languages lists {code!r} but title.{code} is missing or empty")
 
     if not ok:
         return None
@@ -365,6 +413,7 @@ def parse_index_entry(raw, position: int, report: Report):
         "menuCount": raw.get("menuCount"),
         "entryPath": raw["entryPath"],
         "language": language,
+        "languages": languages or [],
         "translationOf": raw.get("translationOf"),
         "category": raw.get("category"),
         "level": raw.get("level"),
@@ -465,6 +514,15 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
     description = raw.get("description")
     if description is not None and not isinstance(description, str):
         fail("menu-field", "description must be a string or null")
+    names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
+    descriptions = parse_locale_map(raw.get("descriptions"), "descriptions", fail)
+    caution = parse_locale_map(raw.get("caution"), "caution", fail)
+    if caution and descriptions is None:
+        fail(
+            "caution-without-descriptions",
+            "caution needs descriptions (the base text without the caution); otherwise a localised "
+            "app appends the caution to a description that already contains it",
+        )
 
     raw_segments = raw.get("segments")
     segments = []
@@ -500,6 +558,9 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
         id=raw["id"],
         name=raw["name"],
         description=trimmed_or_none(description),
+        names=names or None,
+        descriptions=descriptions or None,
+        caution=caution or None,
         segments=sorted(segments, key=lambda segment: segment["orderIndex"]),
     )
     return menu
@@ -539,6 +600,11 @@ def parse_segment(raw, position: int, menu_where: str, label: str, report: Repor
         if value is not None and not isinstance(value, str):
             fail("segment-field", f"{key} must be a string or null")
 
+    names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
+    tts_lang = raw.get("ttsLang")
+    if tts_lang is not None and not (isinstance(tts_lang, str) and _TTS_LANG.match(tts_lang)):
+        fail("tts-lang", f"ttsLang must be a language tag like 'en' or 'en-GB', got {tts_lang!r}")
+
     raw_illustration = raw.get("illustrationId")
     illustration = trimmed_or_none(raw_illustration) if isinstance(raw_illustration, str) else None
     if illustration is not None and len(illustration) > MAX_ILLUSTRATION_ID_LENGTH:
@@ -556,6 +622,8 @@ def parse_segment(raw, position: int, menu_where: str, label: str, report: Repor
         "description": trimmed_or_none(raw.get("description")),
         "illustrationId": illustration,
         "illustrationOptOut": "illustrationId" in raw and raw["illustrationId"] is None,
+        "names": names or None,
+        "ttsLang": tts_lang,
     }
 
 
@@ -628,6 +696,7 @@ def parse_routine(raw, label: str, report: Report):
             fail("routine-field", f"{key} is missing or not a string")
         elif not is_dart_datetime(value):
             fail("routine-field", f"{key} is not an ISO-8601 date-time: {value!r}")
+    names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
     raw_items = raw.get("items")
     items = []
     if not isinstance(raw_items, list) or not raw_items:
@@ -667,6 +736,7 @@ def parse_routine(raw, label: str, report: Report):
         return None
     return {
         "id": raw["id"],
+        "names": names or None,
         "items": sorted(items, key=lambda item: item["orderIndex"]),
     }
 
@@ -701,6 +771,7 @@ def lint_entry_document(root: Path, entry: dict, known_poses, report: Report):
         if menu is None:
             return None
         check_segment_content(menu, entry, label, known_poses, report)
+        check_locale_coverage(entry, [menu], None, label, report)
         if menu_total_seconds(menu) != entry["estimatedSeconds"]:
             report.error(
                 label,
@@ -729,6 +800,7 @@ def lint_entry_document(root: Path, entry: dict, known_poses, report: Report):
         by_id[menu["id"]] = menu
         check_segment_content(menu, entry, label, known_poses, report)
 
+    check_locale_coverage(entry, menus, routine, label, report)
     resolvable = True
     for item in routine["items"]:
         if item["menuId"] not in by_id:
@@ -756,11 +828,39 @@ def lint_entry_document(root: Path, entry: dict, known_poses, report: Report):
     return {"menus": menus, "routine": routine, "by_id": by_id}
 
 
+def check_locale_coverage(entry: dict, menus, routine, label: str, report: Report) -> None:
+    """Every locale the index declares in `languages` must have a name for the
+    routine, every menu and every segment, and a caution text where the menu
+    carries one (otherwise that locale's user gets a silent fallback, which is
+    exactly what `languages` promises not to happen)."""
+    codes = entry["languages"]
+    if not codes:
+        return
+
+    def require(where: str, key: str, values) -> None:
+        if values is None:
+            report.error(label, "names-locale", f"{where}: {key} is missing although the index declares languages")
+            return
+        missing = [code for code in codes if not values.get(code, "").strip()]
+        if missing:
+            report.error(label, "names-locale", f"{where}: {key} lacks {missing}")
+
+    if routine is not None:
+        require(f"routine {routine['id']}", "names", routine["names"])
+    for menu in menus:
+        where = f"menu {menu['id']}"
+        require(where, "names", menu["names"])
+        if menu["caution"] is not None:
+            require(where, "caution", menu["caution"])
+        for segment in menu["segments"]:
+            require(f"{where}, segment {segment['id']}", "names", segment["names"])
+
+
 # ------------------------------------------------------------ cross-file checks
 
 
 def describe_diff(inline: dict, standalone: dict):
-    for key in MENU_SETTING_KEYS + ("description",):
+    for key in MENU_SETTING_KEYS + ("description", "names", "descriptions", "caution"):
         if inline[key] != standalone[key]:
             return f"{key} differs (inline {inline[key]!r} vs standalone {standalone[key]!r})"
     if len(inline["segments"]) != len(standalone["segments"]):
@@ -769,7 +869,10 @@ def describe_diff(inline: dict, standalone: dict):
             f"standalone {len(standalone['segments'])})"
         )
     for position, (a, b) in enumerate(zip(inline["segments"], standalone["segments"])):
-        for key in ("orderIndex", "sourceTemplateId", "name", "durationSeconds", "type", "description", "illustrationId"):
+        for key in (
+            "orderIndex", "sourceTemplateId", "name", "durationSeconds", "type", "description",
+            "illustrationId", "names", "ttsLang",
+        ):
             if a[key] != b[key]:
                 return f"segment #{position + 1} {key} differs (inline {a[key]!r} vs standalone {b[key]!r})"
     return None
@@ -973,7 +1076,7 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
     if source is not None and (source == entry["id"] or source not in by_id):
         report.warn(label, "translation-of", f"{where}: translationOf {source!r} is not another index id")
     elif source is not None:
-        for key in ("category", "level"):
+        for key in ("category", "level", "languages"):
             if entry[key] != by_id[source][key]:
                 report.error(
                     label,

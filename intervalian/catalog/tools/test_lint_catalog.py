@@ -803,8 +803,9 @@ class WarningTest(LintCase):
 
     def test_title_minutes_round_half_up(self):
         _, out = self.lint()
-        # tidy-up-15 is intentionally named for its 15-minute block, not its 18-minute total.
-        unexpected = [l for l in out.splitlines() if "[title-minutes]" in l and "entry tidy-up-15:" not in l]
+        # tidy-up-15 (and its -en twin, whose localised titles repeat the figure) is
+        # intentionally named for its 15-minute block, not its 18-minute total.
+        unexpected = [l for l in out.splitlines() if "[title-minutes]" in l and "entry tidy-up-15" not in l]
         self.assertEqual(unexpected, [], out)
 
     def test_unknown_tag_warns(self):
@@ -948,6 +949,154 @@ class Batch3RoutineTest(LintCase):
         self.edit_index_entry(SINGLE, lambda e: e["title"].update(en=f"{expected} min talks, 1 min"))
         _, out = self.lint()
         self.assertRegex(out, r"\[title-minutes\].*sat-pm-recovery.*says 1 min")
+
+
+class LocalisedEntryTest(LintCase):
+    """names / descriptions / caution / ttsLang on entry documents and
+    languages on index entries (2026-12 all-language catalog)."""
+
+    MENU = "kegel-5"  # 18-locale names, caution + descriptions
+    FLASHCARDS = "voice-flashcards-en-50"  # segments with ttsLang "en"
+    ROUTINE = "routine-study-full"  # embeds pomodoro-25-5 with names
+
+    def test_real_catalog_declares_eighteen_languages_everywhere_it_says_so(self):
+        for entry in self.index()["entries"]:
+            if entry.get("languages"):
+                self.assertEqual(len(entry["languages"]), 18, entry["id"])
+                for code in entry["languages"]:
+                    self.assertTrue(entry["title"].get(code, "").strip(), (entry["id"], code))
+
+    def test_declared_language_missing_from_a_segment_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["segments"][0]["names"].pop("de")),
+            "names-locale",
+            "lacks ['de']",
+        )
+
+    def test_declared_language_missing_from_the_menu_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["names"].pop("sw")),
+            "names-locale",
+            "names lacks ['sw']",
+        )
+
+    def test_declared_language_missing_from_the_caution_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["caution"].pop("th")),
+            "names-locale",
+            "caution lacks ['th']",
+        )
+
+    def test_segment_without_names_is_rejected_when_languages_are_declared(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["segments"][1].pop("names")),
+            "names-locale",
+            "names is missing",
+        )
+
+    def test_routine_name_missing_a_declared_language_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.ROUTINE, lambda d: d["routine"]["names"].pop("ko")),
+            "names-locale",
+            "routine",
+        )
+
+    def test_caution_without_descriptions_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"].pop("descriptions")),
+            "caution-without-descriptions",
+        )
+
+    def test_empty_localised_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["names"].update(fr="  ")),
+            "locale-map",
+            "names.'fr'",
+        )
+
+    def test_unknown_locale_key_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["names"].update(xx="x")),
+            "locale-map",
+            "unknown locale 'xx'",
+        )
+
+    def test_over_long_localised_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["segments"][0]["names"].update(de="x" * 101)),
+            "locale-map",
+            "101 characters",
+        )
+
+    def test_tts_lang_must_be_a_language_tag(self):
+        self.red_green(
+            lambda: self.edit_entry(self.FLASHCARDS, lambda d: d["menu"]["segments"][0].update(ttsLang="English!")),
+            "tts-lang",
+        )
+        self.red_green(
+            lambda: self.edit_entry(self.FLASHCARDS, lambda d: d["menu"]["segments"][0].update(ttsLang=1)),
+            "tts-lang",
+        )
+
+    def test_real_flashcards_mark_only_the_english_words(self):
+        doc = json.loads(self.entry_path(self.FLASHCARDS).read_text(encoding="utf-8"))
+        tagged = [s["name"] for s in doc["menu"]["segments"] if s.get("ttsLang") == "en"]
+        self.assertEqual(len(tagged), 50)
+        self.assertTrue(all(name.isascii() for name in tagged), tagged)
+
+    def test_languages_must_each_have_a_title(self):
+        def drop_title(entry):
+            del entry["title"]["vi"]
+
+        self.red_green(lambda: self.edit_index_entry(self.MENU, drop_title), "languages", "title.vi")
+
+    def test_languages_must_be_known_and_distinct(self):
+        self.red_green(
+            lambda: self.edit_index_entry(self.MENU, lambda e: e["languages"].append("xx")),
+            "languages",
+        )
+        self.red_green(
+            lambda: self.edit_index_entry(self.MENU, lambda e: e["languages"].append("ja")),
+            "languages",
+        )
+
+    def test_translation_must_declare_the_same_languages(self):
+        self.red_green(
+            lambda: self.edit_index_entry(self.MENU + "-en", lambda e: e["languages"].remove("de")),
+            "translation-metadata",
+            "languages",
+        )
+
+    # routine-run-full's last item is the neck-shoulder-stretch copy; with one
+    # item and one menuEntryIds entry left, a drift there is reported precisely.
+    TAIL_ROUTINE = "routine-run-full"
+
+    def test_inline_copy_with_drifted_names_is_reported(self):
+        self.red_green(
+            lambda: self.edit_entry(
+                self.TAIL_ROUTINE, lambda d: d["menus"][-1]["segments"][0]["names"].update(de="Nackenrolle")
+            ),
+            "inline-menu-mismatch",
+            "names",
+        )
+
+    def test_inline_copy_with_drifted_tts_lang_is_reported(self):
+        self.red_green(
+            lambda: self.edit_entry(self.TAIL_ROUTINE, lambda d: d["menus"][-1]["segments"][0].update(ttsLang="en")),
+            "inline-menu-mismatch",
+            "ttsLang",
+        )
+
+    def test_inline_copy_with_drifted_caution_is_reported(self):
+        def drift(d):
+            d["menus"][-1]["caution"] = {code: "x" for code in self.index_entry(self.TAIL_ROUTINE)["languages"]}
+
+        self.red_green(lambda: self.edit_entry(self.TAIL_ROUTINE, drift), "inline-menu-mismatch", "caution")
+
+    def test_title_minutes_understands_chinese_and_thai_units(self):
+        self.assertEqual(lint_catalog.title_minutes("HIIT 燃脂 20分钟"), 20)
+        self.assertEqual(lint_catalog.title_minutes("拳击 3分钟×6回合"), None)
+        self.assertEqual(lint_catalog.title_minutes("ฝึกพูด 1 นาที 9 นาที"), 9)
 
 
 class PoseIdsFileTest(LintCase):

@@ -23,7 +23,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "ゆっくり首を回す。途中で向きを変える",
-        "illustrationId": null,
+        "illustrationId": "neck-side-stretch",
         "names": {
           "ja": "首を回す",
           "en": "Neck circles",

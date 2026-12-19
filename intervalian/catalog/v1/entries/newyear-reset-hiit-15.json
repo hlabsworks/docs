@@ -53,7 +53,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "その場で軽く走る。跳ばず足踏みでもOK",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "その場ジョグ",
           "en": "Jogging in place",
@@ -407,7 +407,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "その場で軽く走る。跳ばず足踏みでもOK",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "その場ジョグ",
           "en": "Jogging in place",

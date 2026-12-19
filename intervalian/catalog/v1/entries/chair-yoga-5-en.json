@@ -82,7 +82,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "Roll your neck slowly, within a pain-free range",
-        "illustrationId": null,
+        "illustrationId": "neck-side-stretch",
         "names": {
           "ja": "首回し",
           "en": "Neck rolls",

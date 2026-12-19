@@ -23,7 +23,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Circle your neck slowly. Change direction halfway",
-        "illustrationId": null,
+        "illustrationId": "neck-side-stretch",
         "names": {
           "ja": "首を回す",
           "en": "Neck circles",

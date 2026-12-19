@@ -23,7 +23,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "その場でリズムよく足を上げて踏む",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "その場足踏み",
           "en": "Marching in place",
@@ -259,7 +259,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "その場で膝を腰の高さまで交互に上げる",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "膝上げ",
           "en": "Knee lifts",
@@ -436,7 +436,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "首をゆっくり大きく回す。痛みのない範囲で",
-        "illustrationId": null,
+        "illustrationId": "neck-side-stretch",
         "names": {
           "ja": "首回し",
           "en": "Neck rolls",
@@ -495,7 +495,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "その場でリズムよく足を上げて踏む",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "その場足踏み",
           "en": "Marching in place",

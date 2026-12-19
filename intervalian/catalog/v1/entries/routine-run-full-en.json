@@ -1151,7 +1151,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Slowly tilt your head to the right. No bouncing",
-          "illustrationId": null,
+          "illustrationId": "neck-side-stretch",
           "names": {
             "ja": "首を右へ",
             "en": "Tilt neck right",
@@ -1210,7 +1210,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Slowly tilt your head to the left. No bouncing",
-          "illustrationId": null,
+          "illustrationId": "neck-side-stretch",
           "names": {
             "ja": "首を左へ",
             "en": "Tilt neck left",
@@ -1328,7 +1328,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Clasp hands behind you, lift the chest, pull shoulders back",
-          "illustrationId": null,
+          "illustrationId": "chest-stretch-doorway",
           "names": {
             "ja": "胸を開く",
             "en": "Open the chest",

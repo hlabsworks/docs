@@ -1151,7 +1151,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "右へゆっくり首を倒す。反動をつけない",
-          "illustrationId": null,
+          "illustrationId": "neck-side-stretch",
           "names": {
             "ja": "首を右へ",
             "en": "Tilt neck right",
@@ -1210,7 +1210,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "左へゆっくり首を倒す。反動をつけない",
-          "illustrationId": null,
+          "illustrationId": "neck-side-stretch",
           "names": {
             "ja": "首を左へ",
             "en": "Tilt neck left",
@@ -1328,7 +1328,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "両手を後ろで組み、胸を張って肩を後ろへ",
-          "illustrationId": null,
+          "illustrationId": "chest-stretch-doorway",
           "names": {
             "ja": "胸を開く",
             "en": "Open the chest",

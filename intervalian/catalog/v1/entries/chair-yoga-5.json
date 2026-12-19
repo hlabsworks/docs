@@ -82,7 +82,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "首をゆっくり大きく回す。痛みのない範囲で",
-        "illustrationId": null,
+        "illustrationId": "neck-side-stretch",
         "names": {
           "ja": "首回し",
           "en": "Neck rolls",

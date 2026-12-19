@@ -23,7 +23,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Lift your knees and step in place at an easy rhythm",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "その場足踏み",
           "en": "Marching in place",
@@ -259,7 +259,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Lift each knee toward hip height in turn",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "膝上げ",
           "en": "Knee lifts",
@@ -436,7 +436,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Roll your neck slowly, within a pain-free range",
-        "illustrationId": null,
+        "illustrationId": "neck-side-stretch",
         "names": {
           "ja": "首回し",
           "en": "Neck rolls",
@@ -495,7 +495,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Lift your knees and step in place at an easy rhythm",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "その場足踏み",
           "en": "Marching in place",

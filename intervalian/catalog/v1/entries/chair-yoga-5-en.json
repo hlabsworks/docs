@@ -200,7 +200,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "Seated, reach one arm up and lean sideways. Alternate sides",
-        "illustrationId": "side-bend-standing",
+        "illustrationId": null,
         "names": {
           "ja": "体側伸ばし",
           "en": "Side bends",

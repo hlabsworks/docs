@@ -82,7 +82,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "On all fours, right knee bent, push the heel toward the ceiling",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック右",
           "en": "Donkey kicks (right)",
@@ -141,7 +141,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "On all fours, left knee bent, push the heel toward the ceiling",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック左",
           "en": "Donkey kicks (left)",
@@ -377,7 +377,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "On all fours, right knee bent, push the heel toward the ceiling",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック右",
           "en": "Donkey kicks (right)",
@@ -436,7 +436,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "On all fours, left knee bent, push the heel toward the ceiling",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック左",
           "en": "Donkey kicks (left)",

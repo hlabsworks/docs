@@ -82,7 +82,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "四つ這いで右脚を曲げたまま、かかとを天井へ",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック右",
           "en": "Donkey kicks (right)",
@@ -141,7 +141,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "四つ這いで左脚を曲げたまま、かかとを天井へ",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック左",
           "en": "Donkey kicks (left)",
@@ -377,7 +377,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "四つ這いで右脚を曲げたまま、かかとを天井へ",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック右",
           "en": "Donkey kicks (right)",
@@ -436,7 +436,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "四つ這いで左脚を曲げたまま、かかとを天井へ",
-        "illustrationId": "bird-dog-quadruped",
+        "illustrationId": null,
         "names": {
           "ja": "ドンキーキック左",
           "en": "Donkey kicks (left)",

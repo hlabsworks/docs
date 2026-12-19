@@ -200,7 +200,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座って片手を上げ、体を横に倒す。左右交互に",
-        "illustrationId": "side-bend-standing",
+        "illustrationId": null,
         "names": {
           "ja": "体側伸ばし",
           "en": "Side bends",

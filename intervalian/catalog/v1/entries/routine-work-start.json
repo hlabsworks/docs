@@ -247,7 +247,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "座ったまま上体を左右にゆっくりひねる",
-          "illustrationId": "russian-twist-seated",
+          "illustrationId": null,
           "names": {
             "ja": "腰をひねる",
             "en": "Torso twists",

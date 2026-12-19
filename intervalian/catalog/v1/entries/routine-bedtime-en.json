@@ -247,7 +247,7 @@
           "durationSeconds": 50,
           "type": 1,
           "description": "Sit with legs apart and fold forward with a long back",
-          "illustrationId": "hamstring-fold-standing",
+          "illustrationId": null,
           "names": {
             "ja": "開脚前屈",
             "en": "Wide-leg fold",

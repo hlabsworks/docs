@@ -141,7 +141,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Hands on a wall; bring your chest in, then push back",
-        "illustrationId": "push-up-prone",
+        "illustrationId": null,
         "names": {
           "ja": "壁腕立て",
           "en": "Wall push-ups",

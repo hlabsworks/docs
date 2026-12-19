@@ -141,7 +141,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "Roll your shoulders back in big, slow circles",
-        "illustrationId": null,
+        "illustrationId": "arm-circles-standing",
         "names": {
           "ja": "肩回し",
           "en": "Shoulder circles",
@@ -200,7 +200,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "Seated, reach one arm up and lean sideways. Alternate sides",
-        "illustrationId": null,
+        "illustrationId": "side-bend-standing",
         "names": {
           "ja": "体側伸ばし",
           "en": "Side bends",

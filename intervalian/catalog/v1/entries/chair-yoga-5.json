@@ -141,7 +141,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "肩を大きく後ろへ回す。力まずゆっくり",
-        "illustrationId": null,
+        "illustrationId": "arm-circles-standing",
         "names": {
           "ja": "肩回し",
           "en": "Shoulder circles",
@@ -200,7 +200,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座って片手を上げ、体を横に倒す。左右交互に",
-        "illustrationId": null,
+        "illustrationId": "side-bend-standing",
         "names": {
           "ja": "体側伸ばし",
           "en": "Side bends",

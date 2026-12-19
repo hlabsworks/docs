@@ -200,7 +200,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Seated, twist your upper body slowly to each side",
-        "illustrationId": null,
+        "illustrationId": "russian-twist-seated",
         "names": {
           "ja": "腰をひねる",
           "en": "Torso twists",

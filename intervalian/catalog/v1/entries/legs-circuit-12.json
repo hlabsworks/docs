@@ -318,7 +318,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "壁に背をつけ、膝を曲げた姿勢で静止する",
-        "illustrationId": null,
+        "illustrationId": "squat-bodyweight",
         "names": {
           "ja": "壁座り",
           "en": "Wall sit",

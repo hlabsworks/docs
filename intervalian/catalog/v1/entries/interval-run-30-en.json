@@ -53,7 +53,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "Run fast enough that talking gets broken up",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "速く",
           "en": "Fast",
@@ -112,7 +112,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "Run fast enough that talking gets broken up",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "速く",
           "en": "Fast",
@@ -171,7 +171,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "Run fast enough that talking gets broken up",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "速く",
           "en": "Fast",
@@ -230,7 +230,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "Run fast enough that talking gets broken up",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "速く",
           "en": "Fast",

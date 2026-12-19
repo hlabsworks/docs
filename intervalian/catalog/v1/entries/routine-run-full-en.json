@@ -171,7 +171,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Skip high with arm swings. Short ground contact",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "スキップ",
             "en": "Skips",
@@ -230,7 +230,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Bound forward with long, springy strides",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "バウンディング",
             "en": "Bounding",
@@ -289,7 +289,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Run smoothly at about 80 percent effort. Stay relaxed",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "流し",
             "en": "Strides",
@@ -407,7 +407,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Skip high with arm swings. Short ground contact",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "スキップ",
             "en": "Skips",
@@ -466,7 +466,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Bound forward with long, springy strides",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "バウンディング",
             "en": "Bounding",
@@ -525,7 +525,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Run smoothly at about 80 percent effort. Stay relaxed",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "流し",
             "en": "Strides",
@@ -584,7 +584,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Run smoothly at about 80 percent effort. Stay relaxed",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "流し",
             "en": "Strides",
@@ -815,7 +815,7 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "速く",
             "en": "Fast",
@@ -874,7 +874,7 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "速く",
             "en": "Fast",
@@ -933,7 +933,7 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "速く",
             "en": "Fast",
@@ -992,7 +992,7 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "Run fast enough that talking gets broken up",
-          "illustrationId": null,
+          "illustrationId": "high-knees-run",
           "names": {
             "ja": "速く",
             "en": "Fast",

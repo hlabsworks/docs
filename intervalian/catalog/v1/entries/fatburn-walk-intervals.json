@@ -23,7 +23,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "会話できるペースで心拍を少し上げる",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       },
       {
         "id": "cat-walk-m1-s2",
@@ -33,7 +33,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       },
       {
         "id": "cat-walk-m1-s3",
@@ -52,7 +52,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       },
       {
         "id": "cat-walk-m1-s5",
@@ -71,7 +71,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       },
       {
         "id": "cat-walk-m1-s7",
@@ -90,7 +90,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       },
       {
         "id": "cat-walk-m1-s9",
@@ -109,7 +109,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       },
       {
         "id": "cat-walk-m1-s11",
@@ -128,7 +128,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": null
+        "illustrationId": "high-knees-run"
       }
     ],
     "description": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。"

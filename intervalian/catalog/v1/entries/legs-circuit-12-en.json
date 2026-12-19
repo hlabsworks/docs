@@ -318,7 +318,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "Back against a wall, hold a seated position",
-        "illustrationId": null,
+        "illustrationId": "squat-bodyweight",
         "names": {
           "ja": "壁座り",
           "en": "Wall sit",

@@ -112,7 +112,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腕を振って高くスキップ。接地は短く",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "スキップ",
           "en": "Skips",
@@ -171,7 +171,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "大きく弾むように跳びながら前へ進む",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "バウンディング",
           "en": "Bounding",
@@ -230,7 +230,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "8割の速さで気持ちよく走る。力まない",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "流し",
           "en": "Strides",
@@ -348,7 +348,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腕を振って高くスキップ。接地は短く",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "スキップ",
           "en": "Skips",
@@ -407,7 +407,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "大きく弾むように跳びながら前へ進む",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "バウンディング",
           "en": "Bounding",
@@ -466,7 +466,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "8割の速さで気持ちよく走る。力まない",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "流し",
           "en": "Strides",
@@ -525,7 +525,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "8割の速さで気持ちよく走る。力まない",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "流し",
           "en": "Strides",

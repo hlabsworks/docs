@@ -82,7 +82,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "On your back, extend opposite arm and leg, then switch",
-        "illustrationId": null,
+        "illustrationId": "hollow-body-hold",
         "names": {
           "ja": "デッドバグ",
           "en": "Dead bug",

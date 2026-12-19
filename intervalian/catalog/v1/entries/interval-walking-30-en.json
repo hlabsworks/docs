@@ -23,7 +23,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "Walk fast enough to breathe harder but still talk",
-        "illustrationId": null,
+        "illustrationId": "high-knees-run",
         "names": {
           "ja": "速歩",
           "en": "Brisk walk",

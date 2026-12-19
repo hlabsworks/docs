@@ -141,7 +141,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "壁に手をつき、胸を近づけて押し返す",
-        "illustrationId": null,
+        "illustrationId": "push-up-prone",
         "names": {
           "ja": "壁腕立て",
           "en": "Wall push-ups",

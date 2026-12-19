@@ -82,7 +82,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで腕と脚を上げ、対角の手足を伸ばす",
-        "illustrationId": null,
+        "illustrationId": "hollow-body-hold",
         "names": {
           "ja": "デッドバグ",
           "en": "Dead bug",

@@ -607,6 +607,8 @@
       }
     ],
     "description": "Half swings, full swings, a slow form check and one-hand swings on each side (40 seconds each with 20 seconds rest) twice through (10 minutes in total). Make sure nobody and nothing is within reach before you swing. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "estimatedKcalMin": 20,
+    "estimatedKcalMax": 30,
     "names": {
       "ja": "ゴルフ素振り 10分",
       "en": "Golf Swing Practice 10",

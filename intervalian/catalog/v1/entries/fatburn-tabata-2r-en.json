@@ -159,6 +159,8 @@
         "illustrationId": "skater-hop"
       }
     ],
-    "description": "One minute to prepare, then eight rounds of 20 seconds all-out and 10 seconds rest, a 2-minute break, a second round, and a 1-minute cooldown. Swap jumps for squats or marching if needed. Stop right away if you feel pain or unwell."
+    "description": "One minute to prepare, then eight rounds of 20 seconds all-out and 10 seconds rest, a 2-minute break, a second round, and a 1-minute cooldown. Swap jumps for squats or marching if needed. Stop right away if you feel pain or unwell.",
+    "estimatedKcalMin": 65,
+    "estimatedKcalMax": 90
   }
 }

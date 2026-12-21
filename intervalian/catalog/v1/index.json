@@ -2461,6 +2461,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1470,
+      "estimatedKcalMin": 130,
+      "estimatedKcalMax": 185,
       "language": "ja",
       "languages": [
         "ja",
@@ -2520,6 +2522,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1470,
+      "estimatedKcalMin": 130,
+      "estimatedKcalMax": 185,
       "language": "en",
       "languages": [
         "ja",
@@ -2580,6 +2584,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "ja",
       "languages": [
         "ja",
@@ -2638,6 +2644,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "en",
       "languages": [
         "ja",
@@ -2698,6 +2706,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "ja",
       "languages": [
         "ja",
@@ -2756,6 +2766,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "en",
       "languages": [
         "ja",
@@ -2816,6 +2828,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "ja",
       "languages": [
         "ja",
@@ -2874,6 +2888,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "en",
       "languages": [
         "ja",
@@ -2936,6 +2952,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 140,
+      "estimatedKcalMax": 200,
       "language": "ja",
       "languages": [
         "ja",
@@ -2996,6 +3014,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 140,
+      "estimatedKcalMax": 200,
       "language": "en",
       "languages": [
         "ja",
@@ -3057,6 +3077,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 900,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 95,
       "language": "ja",
       "languages": [
         "ja",
@@ -3116,6 +3138,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 900,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 95,
       "language": "en",
       "languages": [
         "ja",
@@ -4356,6 +4380,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 30,
       "language": "ja",
       "languages": [
         "ja",
@@ -4414,6 +4440,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 30,
       "language": "en",
       "languages": [
         "ja",
@@ -5740,6 +5768,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 90,
       "language": "ja",
       "entryPath": "entries/fatburn-tabata-2r.json"
     },
@@ -5760,6 +5790,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 90,
       "language": "en",
       "translationOf": "fatburn-tabata-2r",
       "entryPath": "entries/fatburn-tabata-2r-en.json"
@@ -5782,6 +5814,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
+      "estimatedKcalMin": 110,
+      "estimatedKcalMax": 155,
       "language": "ja",
       "entryPath": "entries/fatburn-walk-intervals.json"
     },
@@ -5801,6 +5835,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
+      "estimatedKcalMin": 110,
+      "estimatedKcalMax": 155,
       "language": "en",
       "translationOf": "fatburn-walk-intervals",
       "entryPath": "entries/fatburn-walk-intervals-en.json"
@@ -5825,6 +5861,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
+      "estimatedKcalMin": 95,
+      "estimatedKcalMax": 135,
       "language": "ja",
       "entryPath": "entries/fatburn-lowimpact-circuit.json"
     },
@@ -5846,6 +5884,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
+      "estimatedKcalMin": 95,
+      "estimatedKcalMax": 135,
       "language": "en",
       "translationOf": "fatburn-lowimpact-circuit",
       "entryPath": "entries/fatburn-lowimpact-circuit-en.json"
@@ -5869,6 +5909,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "language": "ja",
       "entryPath": "entries/fatburn-bike-z2.json"
     },
@@ -5889,6 +5931,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "language": "en",
       "translationOf": "fatburn-bike-z2",
       "entryPath": "entries/fatburn-bike-z2-en.json"

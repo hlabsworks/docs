@@ -121,6 +121,8 @@
         "illustrationId": "glute-bridge-supine"
       }
     ],
-    "description": "One minute to prepare, then six moves (40 seconds each, 20-second rests) for three rounds with a 1-minute break between rounds, and a 1-minute cooldown. Every move is jump-free and quiet. Stop right away if you feel pain or unwell."
+    "description": "One minute to prepare, then six moves (40 seconds each, 20-second rests) for three rounds with a 1-minute break between rounds, and a 1-minute cooldown. Every move is jump-free and quiet. Stop right away if you feel pain or unwell.",
+    "estimatedKcalMin": 95,
+    "estimatedKcalMax": 135
   }
 }

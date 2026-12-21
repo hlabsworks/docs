@@ -666,6 +666,8 @@
         }
       ],
       "description": "A 3-minute warm-up, 9 drills (30 seconds each with 30 seconds rest), then a 3-minute cool-down (15 minutes in total). High knees, skips, bounding and strides twice through, then one more set of strides. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 95,
       "names": {
         "ja": "ランニング ドリル 15分",
         "en": "Running Drills 15",

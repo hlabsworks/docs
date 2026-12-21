@@ -488,6 +488,8 @@
         }
       ],
       "description": "30 seconds of breathing, 6 moves (40 seconds each with 10 seconds rest), then 30 seconds of breathing (6 minutes in total). Your body can be stiff just after waking, so start slow and small. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "朝のモビリティ 6分",
         "en": "Morning Mobility 6",
@@ -1722,6 +1724,8 @@
         }
       ],
       "description": "1-minute warm-up, 6 exercises (40 seconds each with 20 seconds rest) three times, then a 1-minute cool-down (20 minutes in total). Skip the jumps if they are hard on you. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "estimatedKcalMin": 125,
+      "estimatedKcalMax": 170,
       "names": {
         "ja": "HIIT脂肪燃焼 20分",
         "en": "HIIT Fat-Burn 20",
@@ -2294,6 +2298,8 @@
         }
       ],
       "description": "40 seconds of breathing, 8 moves (40 seconds each with 10 seconds rest), then 40 seconds of breathing (8 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "estimatedKcalMin": 14,
+      "estimatedKcalMax": 19,
       "names": {
         "ja": "肩こり・首ストレッチ 8分",
         "en": "Neck & Shoulder Stretch",

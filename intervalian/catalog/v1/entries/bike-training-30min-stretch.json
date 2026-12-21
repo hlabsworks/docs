@@ -76,6 +76,8 @@
         "illustrationId": "cycling-riding"
       }
     ],
-    "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。消費カロリー目安: 約20〜30kcal"
+    "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
+    "estimatedKcalMin": 20,
+    "estimatedKcalMax": 30
   }
 }

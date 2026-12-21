@@ -429,6 +429,8 @@
       }
     ],
     "description": "30 seconds of breathing, 6 moves (40 seconds each with 10 seconds rest), then 30 seconds of breathing (6 minutes in total). Your body can be stiff just after waking, so start slow and small. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "朝のモビリティ 6分",
       "en": "Morning Mobility 6",

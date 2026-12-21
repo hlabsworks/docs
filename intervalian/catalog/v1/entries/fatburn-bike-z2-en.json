@@ -66,6 +66,8 @@
         "illustrationId": "cycling-riding"
       }
     ],
-    "description": "One minute to prepare, then easy spin (4 min), zone 2 (15), cadence lift (2), zone 2 (15), and easy spin (3). Stay at a pace where you can talk; shift lighter if it gets hard."
+    "description": "One minute to prepare, then easy spin (4 min), zone 2 (15), cadence lift (2), zone 2 (15), and easy spin (3). Stay at a pace where you can talk; shift lighter if it gets hard.",
+    "estimatedKcalMin": 215,
+    "estimatedKcalMax": 300
   }
 }

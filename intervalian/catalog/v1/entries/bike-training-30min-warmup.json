@@ -75,6 +75,8 @@
         "illustrationId": "cycling-riding"
       }
     ],
-    "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。消費カロリー目安: 約25〜35kcal"
+    "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
+    "estimatedKcalMin": 25,
+    "estimatedKcalMax": 35
   }
 }

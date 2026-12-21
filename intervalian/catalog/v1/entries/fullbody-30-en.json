@@ -1492,6 +1492,8 @@
       }
     ],
     "description": "A 2-minute warm-up, then 4 rounds of 6 exercises (squats, knee push-ups, glute bridges, step touch, lunges and plank; 45 seconds each with 15 seconds rest), then a 4-minute cool-down (30 minutes in total). No jumping. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "estimatedKcalMin": 140,
+    "estimatedKcalMax": 200,
     "names": {
       "ja": "全身宅トレ 30分",
       "en": "Full-Body Home Workout 30",

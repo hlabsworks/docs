@@ -121,6 +121,8 @@
         "illustrationId": "cat-cow-quadruped"
       }
     ],
-    "description": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。消費カロリー目安: 約12〜24kcal"
+    "description": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
   }
 }

@@ -39,6 +39,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 900,
+      "estimatedKcalMin": 85,
+      "estimatedKcalMax": 120,
       "language": "ja",
       "languages": [
         "ja",
@@ -98,6 +100,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 900,
+      "estimatedKcalMin": 85,
+      "estimatedKcalMax": 120,
       "language": "en",
       "languages": [
         "ja",
@@ -276,6 +280,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 250,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 40,
       "language": "ja",
       "languages": [
         "ja",
@@ -334,6 +340,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 250,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 40,
       "language": "en",
       "languages": [
         "ja",
@@ -395,6 +403,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 1200,
+      "estimatedKcalMin": 125,
+      "estimatedKcalMax": 170,
       "language": "ja",
       "languages": [
         "ja",
@@ -454,6 +464,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 1200,
+      "estimatedKcalMin": 125,
+      "estimatedKcalMax": 170,
       "language": "en",
       "languages": [
         "ja",
@@ -514,6 +526,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 60,
       "language": "ja",
       "languages": [
         "ja",
@@ -572,6 +586,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 60,
       "language": "en",
       "languages": [
         "ja",
@@ -632,6 +648,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 95,
+      "estimatedKcalMax": 135,
       "language": "ja",
       "languages": [
         "ja",
@@ -690,6 +708,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 95,
+      "estimatedKcalMax": 135,
       "language": "en",
       "languages": [
         "ja",
@@ -750,6 +770,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 14,
+      "estimatedKcalMax": 19,
       "language": "ja",
       "languages": [
         "ja",
@@ -808,6 +830,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 14,
+      "estimatedKcalMax": 19,
       "language": "en",
       "languages": [
         "ja",
@@ -868,6 +892,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 360,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -926,6 +952,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 360,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "en",
       "languages": [
         "ja",
@@ -986,6 +1014,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "ja",
       "languages": [
         "ja",
@@ -1044,6 +1074,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "en",
       "languages": [
         "ja",
@@ -1340,6 +1372,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 17,
+      "estimatedKcalMax": 25,
       "language": "ja",
       "languages": [
         "ja",
@@ -1398,6 +1432,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 17,
+      "estimatedKcalMax": 25,
       "language": "en",
       "languages": [
         "ja",
@@ -1458,6 +1494,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "language": "ja",
       "languages": [
         "ja",
@@ -1516,6 +1554,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "language": "en",
       "languages": [
         "ja",
@@ -1577,6 +1617,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "ja",
       "languages": [
         "ja",
@@ -1636,6 +1678,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "en",
       "languages": [
         "ja",
@@ -1696,6 +1740,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 720,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "ja",
       "languages": [
         "ja",
@@ -1754,6 +1800,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 720,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "en",
       "languages": [
         "ja",
@@ -1814,6 +1862,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 720,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "ja",
       "languages": [
         "ja",
@@ -1872,6 +1922,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 720,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "en",
       "languages": [
         "ja",
@@ -1932,6 +1984,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 300,
+      "estimatedKcalMin": 8,
+      "estimatedKcalMax": 11,
       "language": "ja",
       "languages": [
         "ja",
@@ -1990,6 +2044,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-17",
       "estimatedSeconds": 300,
+      "estimatedKcalMin": 8,
+      "estimatedKcalMax": 11,
       "language": "en",
       "languages": [
         "ja",
@@ -2405,6 +2461,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1470,
+      "estimatedKcalMin": 130,
+      "estimatedKcalMax": 185,
       "language": "ja",
       "languages": [
         "ja",
@@ -2464,6 +2522,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1470,
+      "estimatedKcalMin": 130,
+      "estimatedKcalMax": 185,
       "language": "en",
       "languages": [
         "ja",
@@ -2524,6 +2584,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "ja",
       "languages": [
         "ja",
@@ -2582,6 +2644,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "en",
       "languages": [
         "ja",
@@ -2642,6 +2706,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "ja",
       "languages": [
         "ja",
@@ -2700,6 +2766,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 70,
       "language": "en",
       "languages": [
         "ja",
@@ -2760,6 +2828,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "ja",
       "languages": [
         "ja",
@@ -2818,6 +2888,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 480,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 55,
       "language": "en",
       "languages": [
         "ja",
@@ -2880,6 +2952,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 140,
+      "estimatedKcalMax": 200,
       "language": "ja",
       "languages": [
         "ja",
@@ -2940,6 +3014,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 140,
+      "estimatedKcalMax": 200,
       "language": "en",
       "languages": [
         "ja",
@@ -3001,6 +3077,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 900,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 95,
       "language": "ja",
       "languages": [
         "ja",
@@ -3060,6 +3138,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 900,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 95,
       "language": "en",
       "languages": [
         "ja",
@@ -4300,6 +4380,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 30,
       "language": "ja",
       "languages": [
         "ja",
@@ -4358,6 +4440,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 30,
       "language": "en",
       "languages": [
         "ja",
@@ -5684,6 +5768,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 90,
       "language": "ja",
       "entryPath": "entries/fatburn-tabata-2r.json"
     },
@@ -5704,6 +5790,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 90,
       "language": "en",
       "translationOf": "fatburn-tabata-2r",
       "entryPath": "entries/fatburn-tabata-2r-en.json"
@@ -5726,6 +5814,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
+      "estimatedKcalMin": 110,
+      "estimatedKcalMax": 155,
       "language": "ja",
       "entryPath": "entries/fatburn-walk-intervals.json"
     },
@@ -5745,6 +5835,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
+      "estimatedKcalMin": 110,
+      "estimatedKcalMax": 155,
       "language": "en",
       "translationOf": "fatburn-walk-intervals",
       "entryPath": "entries/fatburn-walk-intervals-en.json"
@@ -5769,6 +5861,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
+      "estimatedKcalMin": 95,
+      "estimatedKcalMax": 135,
       "language": "ja",
       "entryPath": "entries/fatburn-lowimpact-circuit.json"
     },
@@ -5790,6 +5884,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
+      "estimatedKcalMin": 95,
+      "estimatedKcalMax": 135,
       "language": "en",
       "translationOf": "fatburn-lowimpact-circuit",
       "entryPath": "entries/fatburn-lowimpact-circuit-en.json"
@@ -5813,6 +5909,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "language": "ja",
       "entryPath": "entries/fatburn-bike-z2.json"
     },
@@ -5833,6 +5931,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "language": "en",
       "translationOf": "fatburn-bike-z2",
       "entryPath": "entries/fatburn-bike-z2-en.json"
@@ -5858,6 +5958,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1860,
+      "estimatedKcalMin": 205,
+      "estimatedKcalMax": 285,
       "menuCount": 4,
       "menuEntryIds": [
         "bike-training-30min-warmup",
@@ -5887,6 +5989,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 1860,
+      "estimatedKcalMin": 205,
+      "estimatedKcalMax": 285,
       "menuCount": 4,
       "menuEntryIds": [
         "bike-training-30min-warmup-en",
@@ -5920,6 +6024,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
+      "estimatedKcalMin": 25,
+      "estimatedKcalMax": 35,
       "language": "ja",
       "entryPath": "entries/bike-training-30min-warmup.json"
     },
@@ -5943,6 +6049,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
+      "estimatedKcalMin": 25,
+      "estimatedKcalMax": 35,
       "language": "en",
       "translationOf": "bike-training-30min-warmup",
       "entryPath": "entries/bike-training-30min-warmup-en.json"
@@ -5968,6 +6076,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 140,
       "language": "ja",
       "entryPath": "entries/bike-training-30min-main1.json"
     },
@@ -5990,6 +6100,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 140,
       "language": "en",
       "translationOf": "bike-training-30min-main1",
       "entryPath": "entries/bike-training-30min-main1-en.json"
@@ -6015,6 +6127,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 540,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 80,
       "language": "ja",
       "entryPath": "entries/bike-training-30min-main2.json"
     },
@@ -6037,6 +6151,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 540,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 80,
       "language": "en",
       "translationOf": "bike-training-30min-main2",
       "entryPath": "entries/bike-training-30min-main2-en.json"
@@ -6063,6 +6179,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 30,
       "language": "ja",
       "entryPath": "entries/bike-training-30min-stretch.json"
     },
@@ -6086,6 +6204,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 30,
       "language": "en",
       "translationOf": "bike-training-30min-stretch",
       "entryPath": "entries/bike-training-30min-stretch-en.json"
@@ -6108,6 +6228,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
+      "estimatedKcalMin": 124,
+      "estimatedKcalMax": 208,
       "menuCount": 4,
       "menuEntryIds": [
         "mon-chest-shoulders-warmup",
@@ -6137,6 +6259,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/mon-chest-shoulders-warmup.json"
     },
@@ -6158,6 +6282,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 80,
       "language": "ja",
       "entryPath": "entries/mon-chest-shoulders-main1.json"
     },
@@ -6179,6 +6305,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72,
       "language": "ja",
       "entryPath": "entries/mon-chest-shoulders-main2.json"
     },
@@ -6201,6 +6329,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/mon-chest-shoulders-stretch.json"
     },
@@ -6223,6 +6353,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
+      "estimatedKcalMin": 154,
+      "estimatedKcalMax": 248,
       "menuCount": 4,
       "menuEntryIds": [
         "tue-fullbody-hiit-warmup",
@@ -6253,6 +6385,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/tue-fullbody-hiit-warmup.json"
     },
@@ -6275,6 +6409,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 80,
+      "estimatedKcalMax": 120,
       "language": "ja",
       "entryPath": "entries/tue-fullbody-hiit-main1.json"
     },
@@ -6297,6 +6433,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72,
       "language": "ja",
       "entryPath": "entries/tue-fullbody-hiit-main2.json"
     },
@@ -6320,6 +6458,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/tue-fullbody-hiit-stretch.json"
     },
@@ -6341,6 +6481,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
+      "estimatedKcalMin": 124,
+      "estimatedKcalMax": 208,
       "menuCount": 4,
       "menuEntryIds": [
         "wed-back-warmup",
@@ -6370,6 +6512,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/wed-back-warmup.json"
     },
@@ -6391,6 +6535,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 80,
       "language": "ja",
       "entryPath": "entries/wed-back-main1.json"
     },
@@ -6412,6 +6558,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72,
       "language": "ja",
       "entryPath": "entries/wed-back-main2.json"
     },
@@ -6434,6 +6582,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/wed-back-stretch.json"
     },
@@ -6455,6 +6605,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
+      "estimatedKcalMin": 124,
+      "estimatedKcalMax": 208,
       "menuCount": 4,
       "menuEntryIds": [
         "thu-chest-arms-warmup",
@@ -6484,6 +6636,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/thu-chest-arms-warmup.json"
     },
@@ -6505,6 +6659,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 80,
       "language": "ja",
       "entryPath": "entries/thu-chest-arms-main1.json"
     },
@@ -6526,6 +6682,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72,
       "language": "ja",
       "entryPath": "entries/thu-chest-arms-main2.json"
     },
@@ -6548,6 +6706,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/thu-chest-arms-stretch.json"
     },
@@ -6570,6 +6730,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
+      "estimatedKcalMin": 154,
+      "estimatedKcalMax": 248,
       "menuCount": 4,
       "menuEntryIds": [
         "fri-fullbody-core-warmup",
@@ -6600,6 +6762,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/fri-fullbody-core-warmup.json"
     },
@@ -6622,6 +6786,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 80,
+      "estimatedKcalMax": 120,
       "language": "ja",
       "entryPath": "entries/fri-fullbody-core-main1.json"
     },
@@ -6644,6 +6810,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72,
       "language": "ja",
       "entryPath": "entries/fri-fullbody-core-main2.json"
     },
@@ -6667,6 +6835,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/fri-fullbody-core-stretch.json"
     },
@@ -6689,6 +6859,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2050,
+      "estimatedKcalMin": 222,
+      "estimatedKcalMax": 310,
       "menuCount": 4,
       "menuEntryIds": [
         "sat-am-hill-bike-warmup",
@@ -6719,6 +6891,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 42,
       "language": "ja",
       "entryPath": "entries/sat-am-hill-bike-warmup.json"
     },
@@ -6741,6 +6915,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 600,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 140,
       "language": "ja",
       "entryPath": "entries/sat-am-hill-bike-main1.json"
     },
@@ -6763,6 +6939,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 540,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 80,
       "language": "ja",
       "entryPath": "entries/sat-am-hill-bike-main2.json"
     },
@@ -6786,6 +6964,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 32,
+      "estimatedKcalMax": 48,
       "language": "ja",
       "entryPath": "entries/sat-am-hill-bike-stretch.json"
     },
@@ -6808,6 +6988,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1800,
+      "estimatedKcalMin": 110,
+      "estimatedKcalMax": 140,
       "language": "ja",
       "entryPath": "entries/sat-pm-recovery.json"
     },
@@ -6830,6 +7012,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
+      "estimatedKcalMin": 154,
+      "estimatedKcalMax": 248,
       "menuCount": 4,
       "menuEntryIds": [
         "sun-am-circuit-warmup",
@@ -6860,6 +7044,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/sun-am-circuit-warmup.json"
     },
@@ -6882,6 +7068,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 80,
+      "estimatedKcalMax": 120,
       "language": "ja",
       "entryPath": "entries/sun-am-circuit-main1.json"
     },
@@ -6904,6 +7092,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72,
       "language": "ja",
       "entryPath": "entries/sun-am-circuit-main2.json"
     },
@@ -6927,6 +7117,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/sun-am-circuit-stretch.json"
     },
@@ -6948,6 +7140,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1880,
+      "estimatedKcalMin": 80,
+      "estimatedKcalMax": 142,
       "menuCount": 4,
       "menuEntryIds": [
         "sun-pm-conditioning-warmup",
@@ -6976,6 +7170,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 270,
+      "estimatedKcalMin": 8,
+      "estimatedKcalMax": 16,
       "language": "ja",
       "entryPath": "entries/sun-pm-conditioning-warmup.json"
     },
@@ -6997,6 +7193,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 40,
       "language": "ja",
       "entryPath": "entries/sun-pm-conditioning-main1.json"
     },
@@ -7018,6 +7216,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 36,
+      "estimatedKcalMax": 54,
       "language": "ja",
       "entryPath": "entries/sun-pm-conditioning-main2.json"
     },
@@ -7039,6 +7239,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32,
       "language": "ja",
       "entryPath": "entries/sun-pm-conditioning-stretch.json"
     },
@@ -7061,6 +7263,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 1880,
+      "estimatedKcalMin": 144,
+      "estimatedKcalMax": 233,
       "menuCount": 4,
       "menuEntryIds": [
         "belly-fat-burn-warmup",
@@ -7091,6 +7295,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 390,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/belly-fat-burn-warmup.json"
     },
@@ -7113,6 +7319,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 580,
+      "estimatedKcalMin": 80,
+      "estimatedKcalMax": 120,
       "language": "ja",
       "entryPath": "entries/belly-fat-burn-main1.json"
     },
@@ -7135,6 +7343,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 510,
+      "estimatedKcalMin": 40,
+      "estimatedKcalMax": 65,
       "language": "ja",
       "entryPath": "entries/belly-fat-burn-main2.json"
     },
@@ -7158,6 +7368,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 400,
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24,
       "language": "ja",
       "entryPath": "entries/belly-fat-burn-stretch.json"
     }

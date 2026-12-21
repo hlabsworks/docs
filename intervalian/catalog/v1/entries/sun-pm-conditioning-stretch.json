@@ -159,6 +159,8 @@
         "illustrationId": "corpse-pose-supine"
       }
     ],
-    "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。消費カロリー目安: 約16〜32kcal"
+    "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
   }
 }

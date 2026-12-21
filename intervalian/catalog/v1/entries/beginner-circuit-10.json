@@ -607,6 +607,8 @@
       }
     ],
     "description": "8種目(各30秒+休憩30秒)に、最初の2種目をもう1周して合計10分。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",
+    "estimatedKcalMin": 40,
+    "estimatedKcalMax": 60,
     "names": {
       "ja": "初心者サーキット 10分",
       "en": "Beginner Circuit 10",

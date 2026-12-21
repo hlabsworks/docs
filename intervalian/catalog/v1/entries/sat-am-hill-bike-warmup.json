@@ -121,6 +121,8 @@
         "illustrationId": "wrist-forearm-stretch"
       }
     ],
-    "description": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。消費カロリー目安: 約30〜42kcal"
+    "description": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
+    "estimatedKcalMin": 30,
+    "estimatedKcalMax": 42
   }
 }

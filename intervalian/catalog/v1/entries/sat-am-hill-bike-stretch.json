@@ -159,6 +159,8 @@
         "illustrationId": "hamstring-fold-standing"
       }
     ],
-    "description": "坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒+休憩20秒のペースでケアするクールダウンストレッチ。消費カロリー目安: 約32〜48kcal"
+    "description": "坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+    "estimatedKcalMin": 32,
+    "estimatedKcalMax": 48
   }
 }

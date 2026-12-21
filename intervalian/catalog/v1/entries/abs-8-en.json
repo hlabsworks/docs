@@ -489,6 +489,8 @@
       }
     ],
     "description": "Crunches, leg raises, Russian twists and plank (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Make the movements smaller if your lower back arches. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "estimatedKcalMin": 40,
+    "estimatedKcalMax": 55,
     "names": {
       "ja": "腹筋集中 8分",
       "en": "Abs Focus 8",

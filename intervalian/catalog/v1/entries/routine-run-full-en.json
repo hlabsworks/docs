@@ -666,6 +666,8 @@
         }
       ],
       "description": "A 3-minute warm-up, 9 drills (30 seconds each with 30 seconds rest), then a 3-minute cool-down (15 minutes in total). High knees, skips, bounding and strides twice through, then one more set of strides. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+      "estimatedKcalMin": 65,
+      "estimatedKcalMax": 95,
       "names": {
         "ja": "ランニング ドリル 15分",
         "en": "Running Drills 15",
@@ -1074,6 +1076,8 @@
         }
       ],
       "description": "5-minute warm-up, then 4 rounds of 3 minutes fast and 2 minutes easy, and a 5-minute cool-down (30 minutes in total). Fast means hard enough that talking gets broken up. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "estimatedKcalMin": 215,
+      "estimatedKcalMax": 300,
       "names": {
         "ja": "インターバル走 30分",
         "en": "Interval Run 30",
@@ -1646,6 +1650,8 @@
         }
       ],
       "description": "40 seconds of breathing, 8 moves (40 seconds each with 10 seconds rest), then 40 seconds of breathing (8 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+      "estimatedKcalMin": 14,
+      "estimatedKcalMax": 19,
       "names": {
         "ja": "肩こり・首ストレッチ 8分",
         "en": "Neck & Shoulder Stretch",

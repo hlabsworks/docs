@@ -11,6 +11,7 @@ the app's own parsers so a bad entry is caught before it is pushed:
   lib/data/services/backup_document_parser.dart menu / segment / routine rules
   lib/services/catalog/http_catalog_gateway.dart entryPath rules, byte limits
   lib/domain/logic/*_duration_calculator.dart   estimatedSeconds formula
+  KcalEstimate.tryFrom / KcalEstimate.scaled    estimatedKcalMin / estimatedKcalMax
 
 Usage (stdlib only, Python 3.9+):
   python3 intervalian/catalog/tools/lint_catalog.py [--root intervalian/catalog/v1]
@@ -68,6 +69,13 @@ TAG_VOCABULARY = frozenset(
 # Optional index fields for catalog browsing. CatalogEntry.fromJson ignores unknown
 # keys, so older apps are unaffected; when present the value must be one of these.
 # Mirrors the app's CatalogCategory enum (lib/domain/value_objects/catalog_category.dart).
+# CatalogEntry.fromJson / BackupDocumentParser.parseMenu / KcalEstimate.tryFrom
+# in the app accept the estimatedKcalMin/Max pair only when both are ints with
+# 0 < min <= max <= KCAL_MAX; otherwise they silently ignore it.
+KCAL_MAX = 100000
+KCAL_CATEGORIES = frozenset({"hiit", "strength", "cardio", "stretch", "sports"})
+_KCAL_IN_TEXT = re.compile(r"kcal|消費カロリー", re.IGNORECASE)
+
 CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})
 LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
 
@@ -185,6 +193,30 @@ def is_dart_datetime(value: str) -> bool:
         if match[group] is not None and int(match[group]) > upper:
             return False
     return True
+
+
+def parse_kcal_pair(raw: dict, fail):
+    """The optional estimatedKcalMin / estimatedKcalMax pair. Returns
+    (min, max), or None when absent or invalid ([kcal-range] via fail)."""
+    present = [key for key in ("estimatedKcalMin", "estimatedKcalMax") if key in raw]
+    if not present:
+        return None
+    if len(present) == 1:
+        fail("kcal-range", f"{present[0]} is present without its partner; the app ignores a lone key")
+        return None
+    low, high = raw["estimatedKcalMin"], raw["estimatedKcalMax"]
+    if not is_int(low) or not is_int(high):
+        fail("kcal-range", f"estimatedKcalMin/Max must both be ints, got {low!r} and {high!r}")
+    elif low <= 0 or low > high or high > KCAL_MAX:
+        fail("kcal-range", f"estimatedKcalMin/Max must satisfy 0 < min <= max <= {KCAL_MAX}, got {low} and {high}")
+    else:
+        return (low, high)
+    return None
+
+
+def scale_kcal(value: int, sets_override: int, sets: int) -> int:
+    """KcalEstimate.scaled: value x override / sets, rounded half up, at least 1."""
+    return max(1, (2 * value * sets_override + sets) // (2 * sets))
 
 
 def trimmed_or_none(value):
@@ -364,6 +396,8 @@ def parse_index_entry(raw, position: int, report: Report):
     ):
         fail("index-field", "menuEntryIds must be an array of strings when present")
 
+    kcal = parse_kcal_pair(raw, fail)
+
     language = raw.get("language") if is_nonempty_str(raw.get("language")) else "en"
     languages = raw.get("languages")
     if languages is not None and (
@@ -410,6 +444,7 @@ def parse_index_entry(raw, position: int, report: Report):
         "description": locale_maps["description"],
         "tags": tags,
         "estimatedSeconds": raw["estimatedSeconds"],
+        "estimatedKcal": kcal,
         "menuCount": raw.get("menuCount"),
         "entryPath": raw["entryPath"],
         "language": language,
@@ -514,6 +549,7 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
     description = raw.get("description")
     if description is not None and not isinstance(description, str):
         fail("menu-field", "description must be a string or null")
+    kcal = parse_kcal_pair(raw, fail)
     names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
     descriptions = parse_locale_map(raw.get("descriptions"), "descriptions", fail)
     caution = parse_locale_map(raw.get("caution"), "caution", fail)
@@ -558,6 +594,7 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
         id=raw["id"],
         name=raw["name"],
         description=trimmed_or_none(description),
+        estimatedKcal=kcal,
         names=names or None,
         descriptions=descriptions or None,
         caution=caution or None,
@@ -860,7 +897,7 @@ def check_locale_coverage(entry: dict, menus, routine, label: str, report: Repor
 
 
 def describe_diff(inline: dict, standalone: dict):
-    for key in MENU_SETTING_KEYS + ("description", "names", "descriptions", "caution"):
+    for key in MENU_SETTING_KEYS + ("description", "estimatedKcal", "names", "descriptions", "caution"):
         if inline[key] != standalone[key]:
             return f"{key} differs (inline {inline[key]!r} vs standalone {standalone[key]!r})"
     if len(inline["segments"]) != len(standalone["segments"]):
@@ -1076,13 +1113,67 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
     if source is not None and (source == entry["id"] or source not in by_id):
         report.warn(label, "translation-of", f"{where}: translationOf {source!r} is not another index id")
     elif source is not None:
-        for key in ("category", "level", "languages"):
+        for key in ("category", "level", "languages", "estimatedKcal"):
             if entry[key] != by_id[source][key]:
                 report.error(
                     label,
                     "translation-metadata",
                     f"{where}: {key} {entry[key]!r} differs from its source {source!r} ({by_id[source][key]!r})",
                 )
+
+
+def expected_routine_kcal(doc: dict):
+    """The routine's pair: the sum over its items of each menu's pair (scaled
+    by setsOverride / sets), or None when any item's menu has no pair."""
+    low = high = 0
+    for item in doc["routine"]["items"]:
+        menu = doc["by_id"].get(item["menuId"])
+        if menu is None or menu["estimatedKcal"] is None:
+            return None
+        pair = menu["estimatedKcal"]
+        if item["setsOverride"] is not None:
+            pair = tuple(scale_kcal(value, item["setsOverride"], menu["sets"]) for value in pair)
+        low += pair[0]
+        high += pair[1]
+    return (low, high)
+
+
+def check_kcal(entry: dict, docs: dict, report: Report) -> None:
+    label = "index.json"
+    where = f"entry {entry['id']}"
+    stated = entry["estimatedKcal"]
+    if stated is not None and entry["category"] is not None and entry["category"] not in KCAL_CATEGORIES:
+        report.warn(
+            label,
+            "kcal-category",
+            f"{where}: has estimatedKcal but category {entry['category']!r} is not one of {sorted(KCAL_CATEGORIES)}",
+        )
+    texts = list(entry["description"].values())
+    doc = docs.get(entry["id"])
+    if doc is not None:
+        for menu in doc["menus"]:
+            texts.extend(filter(None, [menu["description"]]))
+            texts.extend((menu["descriptions"] or {}).values())
+    if any(_KCAL_IN_TEXT.search(text) for text in texts):
+        report.warn(
+            label,
+            "kcal-in-text",
+            f"{where}: a description mentions kcal / 消費カロリー; keep the estimate in estimatedKcalMin/Max only",
+        )
+    if doc is None:
+        return
+    if entry["type"] == "menu":
+        expected = doc["menus"][0]["estimatedKcal"]
+        source = "its menu document"
+    else:
+        expected = expected_routine_kcal(doc)
+        source = "the sum of its embedded menus (absent unless every item has one)"
+    if stated != expected:
+        report.error(
+            label,
+            "kcal-mismatch",
+            f"{where}: index estimatedKcal is {stated!r} but {source} gives {expected!r}",
+        )
 
 
 def lint(root: Path, pose_ids_path: Path):
@@ -1127,6 +1218,7 @@ def lint(root: Path, pose_ids_path: Path):
 
     for entry in by_id.values():
         check_entry_metadata(entry, by_id, report)
+        check_kcal(entry, docs, report)
         if entry["type"] == "routine":
             check_routine_links(entry, by_id, docs, report)
     check_global_ids(docs, by_id, report)

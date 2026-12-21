@@ -121,6 +121,8 @@
         "illustrationId": "corpse-pose-supine"
       }
     ],
-    "description": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。消費カロリー目安: 約12〜24kcal"
+    "description": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
   }
 }

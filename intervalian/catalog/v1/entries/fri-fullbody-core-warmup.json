@@ -121,6 +121,8 @@
         "illustrationId": "thoracic-rotation-quadruped"
       }
     ],
-    "description": "全身を大きく動かして温める動的ウォームアップ。消費カロリー目安: 約12〜24kcal"
+    "description": "全身を大きく動かして温める動的ウォームアップ。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
   }
 }

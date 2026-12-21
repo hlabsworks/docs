@@ -607,6 +607,8 @@
       }
     ],
     "description": "Glute bridges, donkey kicks and fire hydrants on both sides (40 seconds each with 20 seconds rest) twice through (10 minutes in total). On all fours, avoid arching your back too much. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "estimatedKcalMin": 50,
+    "estimatedKcalMax": 70,
     "names": {
       "ja": "お尻トレ 10分",
       "en": "Glutes 10",

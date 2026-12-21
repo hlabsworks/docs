@@ -116,7 +116,9 @@
           "illustrationId": "corpse-pose-supine"
         }
       ],
-      "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。消費カロリー目安: 約8〜16kcal"
+      "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
+      "estimatedKcalMin": 8,
+      "estimatedKcalMax": 16
     },
     {
       "id": "cat-sunpm-m1",
@@ -277,7 +279,9 @@
           "illustrationId": "calf-stretch-wall"
         }
       ],
-      "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。消費カロリー目安: 約20〜40kcal"
+      "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
+      "estimatedKcalMin": 20,
+      "estimatedKcalMax": 40
     },
     {
       "id": "cat-sunpm-m2",
@@ -419,7 +423,9 @@
           "illustrationId": "plank-forearm"
         }
       ],
-      "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。消費カロリー目安: 約36〜54kcal"
+      "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
+      "estimatedKcalMin": 36,
+      "estimatedKcalMax": 54
     },
     {
       "id": "cat-sunpm-m3",
@@ -580,7 +586,9 @@
           "illustrationId": "corpse-pose-supine"
         }
       ],
-      "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。消費カロリー目安: 約16〜32kcal"
+      "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32
     }
   ]
 }

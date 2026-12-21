@@ -400,6 +400,8 @@
       }
     ],
     "description": "A 30-second get-ready, then 6 rounds of 3 minutes with 1 minute of rest (24 minutes 30 seconds in total). The rounds move from jabs to one-twos, hooks, uppercuts, combinations and freestyle. Designed for shadow boxing; a heavy bag works too. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "estimatedKcalMin": 130,
+    "estimatedKcalMax": 185,
     "names": {
       "ja": "ボクシング 3分×6ラウンド",
       "en": "Boxing 3min x6 Rounds",

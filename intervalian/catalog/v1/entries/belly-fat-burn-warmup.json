@@ -121,6 +121,8 @@
         "illustrationId": "thoracic-rotation-quadruped"
       }
     ],
-    "description": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。消費カロリー目安: 約12〜24kcal"
+    "description": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
   }
 }

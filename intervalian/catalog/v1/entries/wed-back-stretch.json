@@ -159,6 +159,8 @@
         "illustrationId": "neck-side-stretch"
       }
     ],
-    "description": "背面種目とサイドプランクで疲労した脊柱起立筋・広背筋・僧帽筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。消費カロリー目安: 約16〜32kcal"
+    "description": "背面種目とサイドプランクで疲労した脊柱起立筋・広背筋・僧帽筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
   }
 }

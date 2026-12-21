@@ -743,15 +743,22 @@ class MenuAndSegmentTest(LintCase):
         self.assertEqual(lint_catalog.menu_total_seconds(menu, sets=0), 0)
 
     def test_routine_sets_override_is_honoured(self):
-        def override():
-            self.edit_entry(INTERVAL_ROUTINE, lambda d: d["routine"]["items"][1].update(setsOverride=4))
-
-        override()
+        for entry_id in (INTERVAL_ROUTINE, TRANSLATION):  # a twin shares its source's items
+            self.edit_entry(entry_id, lambda d: d["routine"]["items"][1].update(setsOverride=4))
         rc, out = self.lint()
         self.assertRed(out, rc, "estimated-seconds", INTERVAL_ROUTINE)
         # 8 sets -> 4 sets removes 4 x (40 + 20) seconds; the app's
         # RoutineDurationCalculator would show exactly that total.
-        self.edit_index_entry(INTERVAL_ROUTINE, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] - 240))
+        for entry_id in (INTERVAL_ROUTINE, TRANSLATION):
+            self.edit_index_entry(entry_id, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] - 240))
+        # the kcal pair of that item halves too (KcalEstimate.scaled: 100-140 x 4/8 = 50-70)
+        rc, out = self.lint()
+        self.assertRed(out, rc, "kcal-mismatch", INTERVAL_ROUTINE)
+        for entry_id in (INTERVAL_ROUTINE, TRANSLATION):
+            self.edit_index_entry(
+                entry_id,
+                lambda e: e.update(estimatedKcalMin=e["estimatedKcalMin"] - 50, estimatedKcalMax=e["estimatedKcalMax"] - 70),
+            )
         rc, out = self.lint()
         self.assertEqual((rc, self.error_lines(out)), (0, []), out)
 
@@ -1097,6 +1104,182 @@ class LocalisedEntryTest(LintCase):
         self.assertEqual(lint_catalog.title_minutes("HIIT 燃脂 20分钟"), 20)
         self.assertEqual(lint_catalog.title_minutes("拳击 3分钟×6回合"), None)
         self.assertEqual(lint_catalog.title_minutes("ฝึกพูด 1 นาที 9 นาที"), 9)
+
+
+class KcalEstimateTest(LintCase):
+    """estimatedKcalMin / estimatedKcalMax (app: KcalEstimate.tryFrom)."""
+
+    def set_pair(self, entry_id, low, high):
+        def index_fn(e):
+            e["estimatedKcalMin"], e["estimatedKcalMax"] = low, high
+
+        def doc_fn(d):
+            d["menu"]["estimatedKcalMin"], d["menu"]["estimatedKcalMax"] = low, high
+
+        self.edit_index_entry(entry_id, index_fn)
+        self.edit_entry(entry_id, doc_fn)
+
+    def test_real_catalog_carries_pairs_on_the_fixtures(self):
+        for entry_id in (INTERVAL_MENU, INTERVAL_ROUTINE, TRANSLATION, ROUTINE, STANDALONE):
+            entry = self.index_entry(entry_id)
+            self.assertIn("estimatedKcalMin", entry, entry_id)
+            self.assertIn("estimatedKcalMax", entry, entry_id)
+
+    def test_one_key_only_in_the_index_fails(self):
+        self.red_green(
+            lambda: self.edit_index_entry(INTERVAL_MENU, lambda e: e.pop("estimatedKcalMax")),
+            "kcal-range",
+            "estimatedKcalMin is present without its partner",
+        )
+
+    def test_one_key_only_in_the_menu_fails(self):
+        self.red_green(
+            lambda: self.edit_entry(INTERVAL_MENU, lambda d: d["menu"].pop("estimatedKcalMin")),
+            "kcal-range",
+            "estimatedKcalMax is present without its partner",
+        )
+
+    def test_min_above_max_fails(self):
+        def mutate():
+            self.edit_index_entry(INTERVAL_MENU, lambda e: e.update(estimatedKcalMin=141))
+            self.edit_entry(INTERVAL_MENU, lambda d: d["menu"].update(estimatedKcalMin=141))
+
+        self.red_green(mutate, "kcal-range", "min <= max")
+
+    def test_zero_min_fails(self):
+        self.red_green(
+            lambda: self.edit_index_entry(INTERVAL_MENU, lambda e: e.update(estimatedKcalMin=0)),
+            "kcal-range",
+        )
+
+    def test_max_above_100000_fails_and_100000_passes(self):
+        self.set_pair(SINGLE, 1, 100000)
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.red_green(
+            lambda: self.edit_entry(SINGLE, lambda d: d["menu"].update(estimatedKcalMin=1, estimatedKcalMax=100001)),
+            "kcal-range",
+            "100001",
+        )
+
+    def test_float_fails(self):
+        self.red_green(
+            lambda: self.edit_index_entry(INTERVAL_MENU, lambda e: e.update(estimatedKcalMax=140.5)),
+            "kcal-range",
+            "ints",
+        )
+
+    def test_index_pair_differing_from_the_menu_fails(self):
+        self.red_green(
+            lambda: self.edit_index_entry(INTERVAL_MENU, lambda e: e.update(estimatedKcalMax=150)),
+            "kcal-mismatch",
+            INTERVAL_MENU,
+        )
+
+    def test_index_pair_present_but_menu_has_none_fails(self):
+        def mutate():
+            def drop(d):
+                d["menu"].pop("estimatedKcalMin")
+                d["menu"].pop("estimatedKcalMax")
+
+            self.edit_entry(INTERVAL_MENU, drop)
+
+        self.red_green(mutate, "kcal-mismatch", "None")
+
+    def test_routine_pair_not_equal_to_the_sum_fails(self):
+        self.red_green(
+            lambda: self.edit_index_entry(INTERVAL_ROUTINE, lambda e: e.update(estimatedKcalMin=1)),
+            "kcal-mismatch",
+            INTERVAL_ROUTINE,
+        )
+
+    def test_routine_pair_is_the_sum_of_its_menus(self):
+        entry = self.index_entry(INTERVAL_ROUTINE)
+        parts = [self.index_entry(f"bike-training-30min-{part}") for part in ("warmup", "main1", "main2", "stretch")]
+        self.assertEqual(entry["estimatedKcalMin"], sum(p["estimatedKcalMin"] for p in parts))
+        self.assertEqual(entry["estimatedKcalMax"], sum(p["estimatedKcalMax"] for p in parts))
+
+    def test_dropping_a_pair_from_one_embedded_menu_while_the_routine_keeps_its_pair_fails(self):
+        def mutate():
+            def drop(d):
+                d["menus"][0].pop("estimatedKcalMin")
+                d["menus"][0].pop("estimatedKcalMax")
+
+            self.edit_entry(ROUTINE, drop)
+
+        self.red_green(mutate, "kcal-mismatch", ROUTINE)
+
+    def test_routine_without_a_pair_when_every_menu_has_one_fails(self):
+        def mutate():
+            def drop(e):
+                e.pop("estimatedKcalMin")
+                e.pop("estimatedKcalMax")
+
+            self.edit_index_entry(ROUTINE, drop)
+
+        self.red_green(mutate, "kcal-mismatch", "None")
+
+    def test_routine_with_a_pairless_menu_must_have_no_pair(self):
+        # batch-3 routines embed rest-only gap menus without a pair
+        routine = self.index_entry("routine-morning-full")
+        self.assertNotIn("estimatedKcalMin", routine)
+        self.red_green(
+            lambda: self.edit_index_entry("routine-morning-full", lambda e: e.update(estimatedKcalMin=1, estimatedKcalMax=2)),
+            "kcal-mismatch",
+            "routine-morning-full",
+        )
+
+    def test_translation_with_a_different_pair_fails(self):
+        def mutate():
+            self.edit_index_entry(TRANSLATION, lambda e: e.update(estimatedKcalMin=1))
+
+        self.red_green(mutate, "translation-metadata", "estimatedKcal")
+
+    def test_inline_copy_differing_from_the_standalone_entry_fails(self):
+        def mutate():
+            self.edit_entry(ROUTINE, lambda d: d["menus"][0].update(estimatedKcalMax=999))
+
+        self.red_green(mutate, "inline-menu-mismatch", "estimatedKcal")
+
+    def test_pair_on_a_study_entry_only_warns(self):
+        for entry_id in ("exam-final-60-10", "exam-final-60-10-en"):
+            self.set_pair(entry_id, 10, 20)
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.assertRegex(out, r"WARN index\.json: \[kcal-category\] entry exam-final-60-10:.*'study'")
+
+    def test_kcal_in_a_description_warns(self):
+        self.edit_entry(SINGLE, lambda d: d["menu"].update(description=d["menu"]["description"] + "消費カロリー目安: 約1〜2kcal"))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.assertRegex(out, rf"WARN index\.json: \[kcal-in-text\] entry {SINGLE}:")
+
+    def test_kcal_in_the_index_description_warns(self):
+        self.edit_index_entry(SINGLE, lambda e: e["description"].update(en=e["description"]["en"] + " About 10 kcal."))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.assertRegex(out, rf"WARN index\.json: \[kcal-in-text\] entry {SINGLE}:")
+
+    def test_clean_catalog_has_no_kcal_warnings(self):
+        _, out = self.lint()
+        self.assertNotIn("kcal-category", out)
+        self.assertNotIn("kcal-in-text", out)
+
+    def test_scaling_rounds_half_up_with_a_floor_of_one(self):
+        self.assertEqual(lint_catalog.scale_kcal(100, 4, 8), 50)
+        self.assertEqual(lint_catalog.scale_kcal(5, 1, 2), 3)  # 2.5 -> 3
+        self.assertEqual(lint_catalog.scale_kcal(3, 1, 8), 1)  # 0.375 -> floor of 1
+        self.assertEqual(lint_catalog.scale_kcal(7, 3, 3), 7)
+
+    def test_routine_sum_scales_items_by_sets_override(self):
+        menu = {"sets": 4, "estimatedKcal": (40, 60)}
+        doc = {
+            "by_id": {"m": menu},
+            "routine": {"items": [{"menuId": "m", "setsOverride": 2}, {"menuId": "m", "setsOverride": None}]},
+        }
+        self.assertEqual(lint_catalog.expected_routine_kcal(doc), (60, 90))
+        menu["estimatedKcal"] = None
+        self.assertIsNone(lint_catalog.expected_routine_kcal(doc))
 
 
 class PoseIdsFileTest(LintCase):

@@ -489,6 +489,8 @@
       }
     ],
     "description": "Chair dips, knee push-ups, shoulder taps and plank (40 seconds each with 20 seconds rest) twice through (8 minutes in total). Use a chair that does not slide. Stop right away if you feel pain or feel unwell. Adjust it to how you feel.",
+    "estimatedKcalMin": 40,
+    "estimatedKcalMax": 55,
     "names": {
       "ja": "二の腕・肩 8分",
       "en": "Arms & Shoulders 8",

@@ -61,7 +61,29 @@ MAX_ILLUSTRATION_ID_LENGTH = 40
 JA_WORK_DESCRIPTION_MAX = 40
 
 # Tags used by the entries published so far; a new tag is only a WARN.
-TAG_VOCABULARY = frozenset({"cardio", "hiit", "strength", "mobility", "cycling", "study"})
+TAG_VOCABULARY = frozenset(
+    {"cardio", "hiit", "strength", "mobility", "cycling", "study", "life", "sports", "music", "health"}
+)
+
+# Optional index fields for catalog browsing. CatalogEntry.fromJson ignores unknown
+# keys, so older apps are unaffected; when present the value must be one of these.
+# Mirrors the app's CatalogCategory enum (lib/domain/value_objects/catalog_category.dart).
+CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})
+LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
+
+# Locales a localised entry (index `languages`, menu/segment `names`, menu
+# `caution`) may carry. Script-tagged codes use BCP-47 hyphens; the app maps its
+# ARB codes (zh_Hant, pt_PT) onto these.
+CATALOG_LOCALES = frozenset(
+    {"ja", "en", "de", "fr", "es", "pt", "pt-PT", "it", "ru", "ko", "zh", "zh-Hans", "zh-Hant",
+     "ar", "hi", "id", "th", "vi", "my", "sw"}
+)
+# domain/value_objects/name_limits.dart kNameMaxLength: a resolved names[] value
+# must pass the same requireName check the plain name does.
+NAME_MAX_LENGTH = 100
+# segment ttsLang: a bare language tag ("en") or language-region ("en-GB");
+# the app resolves it through TtsLanguageResolver.
+_TTS_LANG = re.compile(r"^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})?$")
 
 # BackupDocumentParser.parseMenu defaults for omitted keys.
 MENU_INT_DEFAULTS = {
@@ -86,7 +108,22 @@ _DART_DATETIME = re.compile(
 # Uri.parse(...).hasScheme: letters first, then scheme chars, then ':'.
 _URI_SCHEME = re.compile(r"^[A-Za-z][A-Za-z0-9+.\-]*:")
 _ENTRY_PATH_UNSAFE = re.compile(r"[^A-Za-z0-9._\-/]")
-_TITLE_MINUTES = re.compile(r"(\d+)\s*(?:分|min)")
+_TITLE_MINUTES = re.compile(r"(\d+)\s*(?:分[钟鐘]?|min|นาที|မိနစ်)")
+# A minutes figure directly followed by a multiplier (「3分×6ラウンド」, "3min x6")
+# states a round length, not the total.
+_TITLE_MULTIPLIER = re.compile(r"\s*[×x]\s*\d")
+
+
+def title_minutes(title: str):
+    """The total minutes a title states, or None. Takes the LAST figure, so
+    「1分スピーチ練習 9分」 reads as 9, and skips a figure followed by a
+    multiplier (see _TITLE_MULTIPLIER)."""
+    figure = None
+    for match in _TITLE_MINUTES.finditer(title):
+        if _TITLE_MULTIPLIER.match(title, match.end()):
+            continue
+        figure = int(match[1])
+    return figure
 
 
 class Report:
@@ -102,6 +139,27 @@ class Report:
     def warn(self, file: str, rule: str, message: str) -> None:
         self.warnings += 1
         self.lines.append(f"WARN {file}: [{rule}] {message}")
+
+
+def parse_locale_map(raw, key: str, fail, max_length=None):
+    """An optional {locale: text} object. Returns the map, None when the key is
+    absent, or False after reporting through fail()."""
+    if raw is None:
+        return None
+    if not isinstance(raw, dict) or not raw:
+        fail("locale-map", f"{key} must be a non-empty object of locale -> text")
+        return False
+    for locale, text in raw.items():
+        if not is_nonempty_str(locale) or not isinstance(text, str) or not text.strip():
+            fail("locale-map", f"{key}.{locale!r} must be a non-empty string")
+            return False
+        if locale not in CATALOG_LOCALES:
+            fail("locale-map", f"{key} has unknown locale {locale!r} (known: {sorted(CATALOG_LOCALES)})")
+            return False
+        if max_length is not None and len(text.strip()) > max_length:
+            fail("locale-map", f"{key}.{locale} is {len(text.strip())} characters (over {max_length})")
+            return False
+    return raw
 
 
 def is_int(value) -> bool:
@@ -292,6 +350,9 @@ def parse_index_entry(raw, position: int, report: Report):
 
     if raw.get("menuCount") is not None and not is_int(raw.get("menuCount")):
         fail("index-field", "menuCount must be an int or null")
+    for key, allowed, rule in (("category", CATEGORY_VALUES, "index-category"), ("level", LEVEL_VALUES, "index-level")):
+        if key in raw and not (isinstance(raw[key], str) and raw[key] in allowed):
+            fail(rule, f"{key} must be one of {sorted(allowed)} when present, got {raw[key]!r}")
     for key in ("language", "translationOf"):
         value = raw.get(key)
         if value is not None and not is_nonempty_str(value):
@@ -304,6 +365,15 @@ def parse_index_entry(raw, position: int, report: Report):
         fail("index-field", "menuEntryIds must be an array of strings when present")
 
     language = raw.get("language") if is_nonempty_str(raw.get("language")) else "en"
+    languages = raw.get("languages")
+    if languages is not None and (
+        not isinstance(languages, list)
+        or not languages
+        or not all(is_nonempty_str(code) and code in CATALOG_LOCALES for code in languages)
+        or len(set(languages)) != len(languages)
+    ):
+        fail("languages", f"languages must be a non-empty array of distinct known locales, got {languages!r}")
+        languages = None
     locale_maps = {}
     for key in ("title", "description"):
         value = raw.get(key)
@@ -325,6 +395,10 @@ def parse_index_entry(raw, position: int, report: Report):
                     + (" (language is ja)" if locale == "ja" else ""),
                 )
         locale_maps[key] = value
+    if languages and "title" in locale_maps:
+        for code in languages:
+            if not locale_maps["title"].get(code, "").strip():
+                fail("languages", f"languages lists {code!r} but title.{code} is missing or empty")
 
     if not ok:
         return None
@@ -339,7 +413,10 @@ def parse_index_entry(raw, position: int, report: Report):
         "menuCount": raw.get("menuCount"),
         "entryPath": raw["entryPath"],
         "language": language,
+        "languages": languages or [],
         "translationOf": raw.get("translationOf"),
+        "category": raw.get("category"),
+        "level": raw.get("level"),
         "menuEntryIds": menu_entry_ids or [],
     }
 
@@ -437,6 +514,15 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
     description = raw.get("description")
     if description is not None and not isinstance(description, str):
         fail("menu-field", "description must be a string or null")
+    names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
+    descriptions = parse_locale_map(raw.get("descriptions"), "descriptions", fail)
+    caution = parse_locale_map(raw.get("caution"), "caution", fail)
+    if caution and descriptions is None:
+        fail(
+            "caution-without-descriptions",
+            "caution needs descriptions (the base text without the caution); otherwise a localised "
+            "app appends the caution to a description that already contains it",
+        )
 
     raw_segments = raw.get("segments")
     segments = []
@@ -472,6 +558,9 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
         id=raw["id"],
         name=raw["name"],
         description=trimmed_or_none(description),
+        names=names or None,
+        descriptions=descriptions or None,
+        caution=caution or None,
         segments=sorted(segments, key=lambda segment: segment["orderIndex"]),
     )
     return menu
@@ -511,6 +600,11 @@ def parse_segment(raw, position: int, menu_where: str, label: str, report: Repor
         if value is not None and not isinstance(value, str):
             fail("segment-field", f"{key} must be a string or null")
 
+    names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
+    tts_lang = raw.get("ttsLang")
+    if tts_lang is not None and not (isinstance(tts_lang, str) and _TTS_LANG.match(tts_lang)):
+        fail("tts-lang", f"ttsLang must be a language tag like 'en' or 'en-GB', got {tts_lang!r}")
+
     raw_illustration = raw.get("illustrationId")
     illustration = trimmed_or_none(raw_illustration) if isinstance(raw_illustration, str) else None
     if illustration is not None and len(illustration) > MAX_ILLUSTRATION_ID_LENGTH:
@@ -528,6 +622,8 @@ def parse_segment(raw, position: int, menu_where: str, label: str, report: Repor
         "description": trimmed_or_none(raw.get("description")),
         "illustrationId": illustration,
         "illustrationOptOut": "illustrationId" in raw and raw["illustrationId"] is None,
+        "names": names or None,
+        "ttsLang": tts_lang,
     }
 
 
@@ -600,6 +696,7 @@ def parse_routine(raw, label: str, report: Report):
             fail("routine-field", f"{key} is missing or not a string")
         elif not is_dart_datetime(value):
             fail("routine-field", f"{key} is not an ISO-8601 date-time: {value!r}")
+    names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
     raw_items = raw.get("items")
     items = []
     if not isinstance(raw_items, list) or not raw_items:
@@ -639,6 +736,7 @@ def parse_routine(raw, label: str, report: Report):
         return None
     return {
         "id": raw["id"],
+        "names": names or None,
         "items": sorted(items, key=lambda item: item["orderIndex"]),
     }
 
@@ -673,6 +771,7 @@ def lint_entry_document(root: Path, entry: dict, known_poses, report: Report):
         if menu is None:
             return None
         check_segment_content(menu, entry, label, known_poses, report)
+        check_locale_coverage(entry, [menu], None, label, report)
         if menu_total_seconds(menu) != entry["estimatedSeconds"]:
             report.error(
                 label,
@@ -701,6 +800,7 @@ def lint_entry_document(root: Path, entry: dict, known_poses, report: Report):
         by_id[menu["id"]] = menu
         check_segment_content(menu, entry, label, known_poses, report)
 
+    check_locale_coverage(entry, menus, routine, label, report)
     resolvable = True
     for item in routine["items"]:
         if item["menuId"] not in by_id:
@@ -728,11 +828,39 @@ def lint_entry_document(root: Path, entry: dict, known_poses, report: Report):
     return {"menus": menus, "routine": routine, "by_id": by_id}
 
 
+def check_locale_coverage(entry: dict, menus, routine, label: str, report: Report) -> None:
+    """Every locale the index declares in `languages` must have a name for the
+    routine, every menu and every segment, and a caution text where the menu
+    carries one (otherwise that locale's user gets a silent fallback, which is
+    exactly what `languages` promises not to happen)."""
+    codes = entry["languages"]
+    if not codes:
+        return
+
+    def require(where: str, key: str, values) -> None:
+        if values is None:
+            report.error(label, "names-locale", f"{where}: {key} is missing although the index declares languages")
+            return
+        missing = [code for code in codes if not values.get(code, "").strip()]
+        if missing:
+            report.error(label, "names-locale", f"{where}: {key} lacks {missing}")
+
+    if routine is not None:
+        require(f"routine {routine['id']}", "names", routine["names"])
+    for menu in menus:
+        where = f"menu {menu['id']}"
+        require(where, "names", menu["names"])
+        if menu["caution"] is not None:
+            require(where, "caution", menu["caution"])
+        for segment in menu["segments"]:
+            require(f"{where}, segment {segment['id']}", "names", segment["names"])
+
+
 # ------------------------------------------------------------ cross-file checks
 
 
 def describe_diff(inline: dict, standalone: dict):
-    for key in MENU_SETTING_KEYS + ("description",):
+    for key in MENU_SETTING_KEYS + ("description", "names", "descriptions", "caution"):
         if inline[key] != standalone[key]:
             return f"{key} differs (inline {inline[key]!r} vs standalone {standalone[key]!r})"
     if len(inline["segments"]) != len(standalone["segments"]):
@@ -741,7 +869,10 @@ def describe_diff(inline: dict, standalone: dict):
             f"standalone {len(standalone['segments'])})"
         )
     for position, (a, b) in enumerate(zip(inline["segments"], standalone["segments"])):
-        for key in ("orderIndex", "sourceTemplateId", "name", "durationSeconds", "type", "description", "illustrationId"):
+        for key in (
+            "orderIndex", "sourceTemplateId", "name", "durationSeconds", "type", "description",
+            "illustrationId", "names", "ttsLang",
+        ):
             if a[key] != b[key]:
                 return f"segment #{position + 1} {key} differs (inline {a[key]!r} vs standalone {b[key]!r})"
     return None
@@ -773,35 +904,113 @@ def check_routine_links(entry: dict, by_id: dict, docs: dict, report: Report) ->
         return
 
     if doc is not None and doc["routine"] is not None:
-        overrides = any(item["setsOverride"] is not None for item in doc["routine"]["items"])
-        if not overrides:
-            total = sum(target["estimatedSeconds"] for target in referenced_entries)
-            if total != entry["estimatedSeconds"]:
-                report.error(
-                    label,
-                    "estimated-seconds",
-                    f"{where}: estimatedSeconds is {entry['estimatedSeconds']} but its menu entries total {total}",
-                )
-        items = doc["routine"]["items"]
-        if len(items) != len(ids):
+        check_routine_items(entry, referenced_entries, doc, docs, report)
+
+
+def check_routine_items(entry: dict, referenced_entries: list, doc: dict, docs: dict, report: Report) -> None:
+    """Matches a routine document's items against the index's menuEntryIds.
+
+    Items are walked in order against menuEntryIds in order. An item whose
+    inline menu equals the next listed entry's standalone menu consumes it.
+    A routine may also embed menus that are NOT catalog entries — a break
+    between menus or a long break at the end; the app installs them with the
+    routine like any other bundled menu (`installRoutineEntry`), and the same
+    inline menu may be referenced by several items (RTN-05: items are
+    references). Such an inline-only menu must consist of rest segments only
+    (a menu with work steps is content that belongs in the catalog as its own
+    entry) and must not equal any standalone menu entry (then it belongs in
+    menuEntryIds). When the items
+    still to walk are exactly as many as the entries still to match, each
+    remaining item must correspond to its entry, so a drifted copy is
+    reported with the precise difference instead of being taken for an
+    inline-only menu.
+    """
+    label = "index.json"
+    where = f"entry {entry['id']}"
+    items = doc["routine"]["items"]
+    standalone_menus = {
+        other_id: other["menus"][0]
+        for other_id, other in docs.items()
+        if other["routine"] is None and other["menus"]
+    }
+
+    pointer = 0
+    inline_only: list = []
+    for position, item in enumerate(items):
+        inline = doc["by_id"].get(item["menuId"])
+        if inline is None:
+            continue  # already reported by lint_entry_document
+        target = referenced_entries[pointer] if pointer < len(referenced_entries) else None
+        standalone = docs.get(target["id"]) if target is not None else None
+        diff = describe_diff(inline, standalone["menus"][0]) if standalone is not None else None
+        if standalone is not None and diff is None:
+            pointer += 1
+            continue
+        if any(inline is menu for menu, _ in inline_only):
+            continue  # a break menu already classified above, referenced again
+        remaining_items = len(items) - position
+        remaining_targets = len(referenced_entries) - pointer
+        if standalone is not None and remaining_items == remaining_targets:
+            report.error(
+                entry["entryPath"],
+                "inline-menu-mismatch",
+                f"inline menu {inline['id']} differs from standalone entry {target['id']}: {diff}",
+            )
+            pointer += 1
+            continue
+        twin = next(
+            (other_id for other_id, menu in standalone_menus.items() if describe_diff(inline, menu) is None),
+            None,
+        )
+        if twin is not None:
             report.error(
                 entry["entryPath"],
                 "routine-menu-mismatch",
-                f"routine has {len(items)} items but index menuEntryIds has {len(ids)}",
+                f"inline menu {inline['id']} equals menu entry {twin!r}, which is not in the index menuEntryIds",
             )
-            return
-        for item, target in zip(items, referenced_entries):
-            standalone = docs.get(target["id"])
-            inline = doc["by_id"].get(item["menuId"])
-            if standalone is None or inline is None:
-                continue
-            diff = describe_diff(inline, standalone["menus"][0])
-            if diff:
+            continue
+        if inline["id"] not in [menu["id"] for menu, _ in inline_only]:
+            inline_only.append((inline, item["setsOverride"]))
+            work_segments = [s["id"] for s in inline["segments"] if s["type"] == SEGMENT_WORK]
+            if work_segments:
                 report.error(
                     entry["entryPath"],
-                    "inline-menu-mismatch",
-                    f"inline menu {inline['id']} differs from standalone entry {target['id']}: {diff}",
+                    "inline-only-menu",
+                    f"menu {inline['id']} is not a catalog entry but has work segments {work_segments}; "
+                    "a break menu must consist of rest segments only",
                 )
+            else:
+                report.warn(
+                    entry["entryPath"],
+                    "inline-only-menu",
+                    f"menu {inline['id']} is not a catalog entry; it is installed only as part of this routine",
+                )
+
+    if pointer < len(referenced_entries):
+        unmatched = [target["id"] for target in referenced_entries[pointer:]]
+        report.error(
+            entry["entryPath"],
+            "routine-menu-mismatch",
+            f"routine has {len(items)} items but index menuEntryIds has {len(referenced_entries)}; "
+            f"no inline menu matches {unmatched}",
+        )
+        return
+
+    overrides = any(item["setsOverride"] is not None for item in items)
+    if not overrides:
+        inline_total = 0
+        for item in items:
+            inline = doc["by_id"].get(item["menuId"])
+            if inline is not None and any(inline is menu for menu, _ in inline_only):
+                inline_total += menu_total_seconds(inline, item["setsOverride"])
+        total = sum(target["estimatedSeconds"] for target in referenced_entries) + inline_total
+        if total != entry["estimatedSeconds"]:
+            report.error(
+                label,
+                "estimated-seconds",
+                f"{where}: estimatedSeconds is {entry['estimatedSeconds']} but its menu entries total {total}"
+                + (f" (including {inline_total} s of inline-only menus)" if inline_total else ""),
+            )
 
 
 def translation_group_ok(entry_ids, by_id: dict) -> bool:
@@ -854,18 +1063,26 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
             report.warn(label, "tag-vocabulary", f"{where}: tag {tag!r} is not in {sorted(TAG_VOCABULARY)}")
     expected = (entry["estimatedSeconds"] + 30) // 60  # round half up, as the existing titles do
     for locale, title in sorted(entry["title"].items()):
-        match = _TITLE_MINUTES.search(title)
-        if match and int(match[1]) != expected:
+        stated = title_minutes(title)
+        if stated is not None and stated != expected:
             report.warn(
                 label,
                 "title-minutes",
-                f"{where}: title.{locale} says {match[1]} min but estimatedSeconds {entry['estimatedSeconds']} rounds to {expected}",
+                f"{where}: title.{locale} says {stated} min but estimatedSeconds {entry['estimatedSeconds']} rounds to {expected}",
             )
     if entry["type"] == "menu" and (entry["menuCount"] is not None or entry["menuEntryIds"]):
         report.warn(label, "menu-entry-ids", f"{where}: menu entries should not carry menuCount/menuEntryIds")
     source = entry["translationOf"]
     if source is not None and (source == entry["id"] or source not in by_id):
         report.warn(label, "translation-of", f"{where}: translationOf {source!r} is not another index id")
+    elif source is not None:
+        for key in ("category", "level", "languages"):
+            if entry[key] != by_id[source][key]:
+                report.error(
+                    label,
+                    "translation-metadata",
+                    f"{where}: {key} {entry[key]!r} differs from its source {source!r} ({by_id[source][key]!r})",
+                )
 
 
 def lint(root: Path, pose_ids_path: Path):

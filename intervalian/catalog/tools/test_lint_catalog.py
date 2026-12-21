@@ -192,6 +192,60 @@ class IndexEntryFieldTest(LintCase):
     def red_entry(self, entry_id, fn, rule, contains=""):
         self.red_green(lambda: self.edit_index_entry(entry_id, fn), rule, contains)
 
+    def test_category_and_level_are_optional_on_existing_entries(self):
+        self.assertNotIn("category", self.index_entry(SINGLE))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    def test_valid_category_and_level_pass(self):
+        self.edit_index_entry(SINGLE, lambda e: e.update(category="life", level="advanced"))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    SOURCE = "bike-training-30min"
+
+    def tag_pair(self, source_values, translation_values):
+        self.edit_index_entry(self.SOURCE, lambda e: e.update(**source_values))
+        self.edit_index_entry(TRANSLATION, lambda e: e.update(**translation_values))
+
+    def test_translation_with_same_category_and_level_passes(self):
+        self.tag_pair(dict(category="cardio", level="beginner"), dict(category="cardio", level="beginner"))
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    def test_translation_category_must_match_source(self):
+        self.red_green(
+            lambda: self.tag_pair(dict(category="cardio", level="beginner"), dict(category="hiit", level="beginner")),
+            "translation-metadata",
+            "category",
+        )
+
+    def test_translation_level_must_match_source(self):
+        self.red_green(
+            lambda: self.tag_pair(dict(category="cardio", level="beginner"), dict(category="cardio", level="advanced")),
+            "translation-metadata",
+            "level",
+        )
+
+    def test_translation_missing_level_when_source_has_it(self):
+        self.red_green(
+            lambda: self.tag_pair(dict(level="beginner"), {}),
+            "translation-metadata",
+            "level",
+        )
+
+    def test_unknown_category(self):
+        self.red_entry(SINGLE, lambda e: e.update(category="yoga"), "index-category", "yoga")
+
+    def test_category_must_be_string(self):
+        self.red_entry(SINGLE, lambda e: e.update(category=["hiit"]), "index-category", "category")
+
+    def test_unknown_level(self):
+        self.red_entry(SINGLE, lambda e: e.update(level="expert"), "index-level", "expert")
+
+    def test_level_null_is_rejected(self):
+        self.red_entry(SINGLE, lambda e: e.update(level=None), "index-level", "level")
+
     def test_missing_required_fields(self):
         for key in ("id", "type", "author", "entryPath", "publishedAt", "tags", "title", "description", "minSchemaVersion", "estimatedSeconds"):
             with self.subTest(key=key):
@@ -390,7 +444,9 @@ class IndexCrossReferenceTest(LintCase):
         self.red_green(mutate, "size-limit", "index.json")
 
     def test_index_over_75_percent_only_warns(self):
-        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * (400 * 1024)))
+        # Pad to ~80% of the limit from whatever size the real index has now.
+        padding = int(512 * 1024 * 0.8) - (self.root / "index.json").stat().st_size
+        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * padding))
         rc, out = self.lint()
         self.assertEqual(rc, 0, out)
         self.assertRegex(out, r"WARN index\.json: \[size-limit\]")
@@ -724,7 +780,7 @@ class WarningTest(LintCase):
 
     def test_interval_menu_ending_on_rest_is_accepted(self):
         _, out = self.lint()
-        self.assertNotIn("[last-segment]", out)
+        self.assertNotRegex(out, rf"{INTERVAL_MENU}(-en)?\.json: \[last-segment\]")
 
     def test_japanese_work_description_over_40_characters_warns(self):
         self.edit_entry(STANDALONE, lambda d: d["menu"]["segments"][0].update(description="あ" * 41))
@@ -747,7 +803,10 @@ class WarningTest(LintCase):
 
     def test_title_minutes_round_half_up(self):
         _, out = self.lint()
-        self.assertNotIn("[title-minutes]", out)
+        # tidy-up-15 (and its -en twin, whose localised titles repeat the figure) is
+        # intentionally named for its 15-minute block, not its 18-minute total.
+        unexpected = [l for l in out.splitlines() if "[title-minutes]" in l and "entry tidy-up-15" not in l]
+        self.assertEqual(unexpected, [], out)
 
     def test_unknown_tag_warns(self):
         self.edit_index_entry(SINGLE, lambda e: e["tags"].append("yoga"))
@@ -788,6 +847,256 @@ class WarningTest(LintCase):
         newer = lint_catalog.RELEASED_APP_SCHEMA_VERSION + 1
         self.edit_index_entry(SINGLE, lambda e: e.update(minSchemaVersion=newer))
         self.warn_only(r"WARN index\.json: \[min-schema-version\].*sat-pm-recovery")
+
+
+class Batch3RoutineTest(LintCase):
+    """Catalog batch 3 (2026-12-18): routines may embed break menus that are not
+    catalog entries, and the same inline menu may be referenced by several items."""
+
+    GAP_ROUTINE = "routine-morning-full"  # 3 menu entries + a 30 s break menu referenced twice
+    GAP_MENU_ID = "cat-routine-morning-full-gap"
+    UNLISTED = "breathing-5"  # a menu entry the routine does not list
+
+    def gap_routine_lines(self, out, rule):
+        return [l for l in out.splitlines() if f"[{rule}]" in l and f"{self.GAP_ROUTINE}.json" in l]
+
+    def test_real_batch3_routines_pass_with_inline_only_warning(self):
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        self.assertTrue(self.gap_routine_lines(out, "inline-only-menu"), out)
+        self.assertIn(self.GAP_MENU_ID, "\n".join(self.gap_routine_lines(out, "inline-only-menu")))
+
+    def test_same_inline_menu_referenced_twice_is_one_warning(self):
+        _, out = self.lint()
+        self.assertEqual(len(self.gap_routine_lines(out, "inline-only-menu")), 1, out)
+
+    def test_inline_only_menu_with_work_segment_is_rejected(self):
+        def mutate():
+            def make_gap_a_workout(d):
+                gap = next(m for m in d["menus"] if m["id"] == self.GAP_MENU_ID)
+                gap["segments"][0]["type"] = 1
+                gap["segments"][0]["illustrationId"] = None
+
+            self.edit_entry(self.GAP_ROUTINE, make_gap_a_workout)
+
+        self.red_green(mutate, "inline-only-menu", "must consist of rest segments only")
+
+    def test_inline_only_menu_counts_toward_estimate(self):
+        self.red_green(
+            lambda: self.edit_index_entry(self.GAP_ROUTINE, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] + 60)),
+            "estimated-seconds",
+            "including 60 s of inline-only menus",
+        )
+
+    def test_inline_menu_equal_to_unlisted_entry_is_rejected(self):
+        unlisted = json.loads(self.entry_path(self.UNLISTED).read_text(encoding="utf-8"))["menu"]
+
+        def mutate():
+            def replace_gap(d):
+                gap = next(m for m in d["menus"] if m["id"] == self.GAP_MENU_ID)
+                copy = dict(unlisted)
+                copy["id"] = gap["id"]
+                copy["segments"] = [dict(s, id=f"{gap['id']}-s{i + 1}") for i, s in enumerate(unlisted["segments"])]
+                d["menus"][d["menus"].index(gap)] = copy
+
+            self.edit_entry(self.GAP_ROUTINE, replace_gap)
+            # keep the index total consistent so only the link rule fires
+            self.edit_index_entry(self.GAP_ROUTINE, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] - 60 + 600))
+
+        self.red_green(mutate, "routine-menu-mismatch", f"equals menu entry '{self.UNLISTED}'")
+
+    def test_menu_entry_id_without_matching_inline_menu(self):
+        # routine-study-full has 2 items (Pomodoro x4, long break) and lists 1 entry;
+        # listing two more entries than the document embeds cannot be matched.
+        def mutate():
+            self.edit_index_entry(
+                "routine-study-full",
+                lambda e: e.update(
+                    menuEntryIds=e["menuEntryIds"] + [self.UNLISTED, "tidy-up-15"],
+                    menuCount=3,
+                    estimatedSeconds=e["estimatedSeconds"] + 300 + 1080,
+                ),
+            )
+
+        self.red_green(mutate, "routine-menu-mismatch", "no inline menu matches")
+
+    def test_drifted_copy_is_still_reported_precisely(self):
+        # With exactly as many items left as entries left, a differing copy is a drift, not a break menu.
+        self.red_green(
+            lambda: self.edit_entry(self.GAP_ROUTINE, lambda d: d["menus"][-1].update(prepareSeconds=61)),
+            "inline-menu-mismatch",
+            "prepareSeconds",
+        )
+
+    def test_new_categories_pass(self):
+        for category in ("sports", "music", "health"):
+            with self.subTest(category=category):
+                self.edit_index_entry(SINGLE, lambda e, c=category: e.update(category=c))
+                rc, out = self.lint()
+                self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+                self.restore()
+
+    def test_title_minutes_skips_round_length_before_multiplier(self):
+        self.edit_index_entry(SINGLE, lambda e: e["title"].update(en="Boxing 3min x6 Rounds"))
+        _, out = self.lint()
+        self.assertNotRegex(out, r"\[title-minutes\].*sat-pm-recovery")
+
+    def test_title_minutes_uses_last_figure(self):
+        expected = (self.index_entry(SINGLE)["estimatedSeconds"] + 30) // 60
+        self.edit_index_entry(SINGLE, lambda e: e["title"].update(en=f"1 min talks, {expected} min"))
+        _, out = self.lint()
+        self.assertNotRegex(out, r"\[title-minutes\].*sat-pm-recovery")
+        self.edit_index_entry(SINGLE, lambda e: e["title"].update(en=f"{expected} min talks, 1 min"))
+        _, out = self.lint()
+        self.assertRegex(out, r"\[title-minutes\].*sat-pm-recovery.*says 1 min")
+
+
+class LocalisedEntryTest(LintCase):
+    """names / descriptions / caution / ttsLang on entry documents and
+    languages on index entries (2026-12 all-language catalog)."""
+
+    MENU = "kegel-5"  # 18-locale names, caution + descriptions
+    FLASHCARDS = "voice-flashcards-en-50"  # segments with ttsLang "en"
+    ROUTINE = "routine-study-full"  # embeds pomodoro-25-5 with names
+
+    def test_real_catalog_declares_eighteen_languages_everywhere_it_says_so(self):
+        for entry in self.index()["entries"]:
+            if entry.get("languages"):
+                self.assertEqual(len(entry["languages"]), 18, entry["id"])
+                for code in entry["languages"]:
+                    self.assertTrue(entry["title"].get(code, "").strip(), (entry["id"], code))
+
+    def test_declared_language_missing_from_a_segment_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["segments"][0]["names"].pop("de")),
+            "names-locale",
+            "lacks ['de']",
+        )
+
+    def test_declared_language_missing_from_the_menu_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["names"].pop("sw")),
+            "names-locale",
+            "names lacks ['sw']",
+        )
+
+    def test_declared_language_missing_from_the_caution_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["caution"].pop("th")),
+            "names-locale",
+            "caution lacks ['th']",
+        )
+
+    def test_segment_without_names_is_rejected_when_languages_are_declared(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["segments"][1].pop("names")),
+            "names-locale",
+            "names is missing",
+        )
+
+    def test_routine_name_missing_a_declared_language_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.ROUTINE, lambda d: d["routine"]["names"].pop("ko")),
+            "names-locale",
+            "routine",
+        )
+
+    def test_caution_without_descriptions_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"].pop("descriptions")),
+            "caution-without-descriptions",
+        )
+
+    def test_empty_localised_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["names"].update(fr="  ")),
+            "locale-map",
+            "names.'fr'",
+        )
+
+    def test_unknown_locale_key_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["names"].update(xx="x")),
+            "locale-map",
+            "unknown locale 'xx'",
+        )
+
+    def test_over_long_localised_name_is_rejected(self):
+        self.red_green(
+            lambda: self.edit_entry(self.MENU, lambda d: d["menu"]["segments"][0]["names"].update(de="x" * 101)),
+            "locale-map",
+            "101 characters",
+        )
+
+    def test_tts_lang_must_be_a_language_tag(self):
+        self.red_green(
+            lambda: self.edit_entry(self.FLASHCARDS, lambda d: d["menu"]["segments"][0].update(ttsLang="English!")),
+            "tts-lang",
+        )
+        self.red_green(
+            lambda: self.edit_entry(self.FLASHCARDS, lambda d: d["menu"]["segments"][0].update(ttsLang=1)),
+            "tts-lang",
+        )
+
+    def test_real_flashcards_mark_only_the_english_words(self):
+        doc = json.loads(self.entry_path(self.FLASHCARDS).read_text(encoding="utf-8"))
+        tagged = [s["name"] for s in doc["menu"]["segments"] if s.get("ttsLang") == "en"]
+        self.assertEqual(len(tagged), 50)
+        self.assertTrue(all(name.isascii() for name in tagged), tagged)
+
+    def test_languages_must_each_have_a_title(self):
+        def drop_title(entry):
+            del entry["title"]["vi"]
+
+        self.red_green(lambda: self.edit_index_entry(self.MENU, drop_title), "languages", "title.vi")
+
+    def test_languages_must_be_known_and_distinct(self):
+        self.red_green(
+            lambda: self.edit_index_entry(self.MENU, lambda e: e["languages"].append("xx")),
+            "languages",
+        )
+        self.red_green(
+            lambda: self.edit_index_entry(self.MENU, lambda e: e["languages"].append("ja")),
+            "languages",
+        )
+
+    def test_translation_must_declare_the_same_languages(self):
+        self.red_green(
+            lambda: self.edit_index_entry(self.MENU + "-en", lambda e: e["languages"].remove("de")),
+            "translation-metadata",
+            "languages",
+        )
+
+    # routine-run-full's last item is the neck-shoulder-stretch copy; with one
+    # item and one menuEntryIds entry left, a drift there is reported precisely.
+    TAIL_ROUTINE = "routine-run-full"
+
+    def test_inline_copy_with_drifted_names_is_reported(self):
+        self.red_green(
+            lambda: self.edit_entry(
+                self.TAIL_ROUTINE, lambda d: d["menus"][-1]["segments"][0]["names"].update(de="Nackenrolle")
+            ),
+            "inline-menu-mismatch",
+            "names",
+        )
+
+    def test_inline_copy_with_drifted_tts_lang_is_reported(self):
+        self.red_green(
+            lambda: self.edit_entry(self.TAIL_ROUTINE, lambda d: d["menus"][-1]["segments"][0].update(ttsLang="en")),
+            "inline-menu-mismatch",
+            "ttsLang",
+        )
+
+    def test_inline_copy_with_drifted_caution_is_reported(self):
+        def drift(d):
+            d["menus"][-1]["caution"] = {code: "x" for code in self.index_entry(self.TAIL_ROUTINE)["languages"]}
+
+        self.red_green(lambda: self.edit_entry(self.TAIL_ROUTINE, drift), "inline-menu-mismatch", "caution")
+
+    def test_title_minutes_understands_chinese_and_thai_units(self):
+        self.assertEqual(lint_catalog.title_minutes("HIIT 燃脂 20分钟"), 20)
+        self.assertEqual(lint_catalog.title_minutes("拳击 3分钟×6回合"), None)
+        self.assertEqual(lint_catalog.title_minutes("ฝึกพูด 1 นาที 9 นาที"), 9)
 
 
 class PoseIdsFileTest(LintCase):

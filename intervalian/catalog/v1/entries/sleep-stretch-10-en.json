@@ -518,6 +518,8 @@
       }
     ],
     "description": "8 moves (50 seconds each with 10 seconds rest), then 2 minutes of deep breathing (10 minutes in total). Move slowly, with no bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 17,
+    "estimatedKcalMax": 25,
     "names": {
       "ja": "睡眠前ストレッチ 10分",
       "en": "Bedtime Stretch 10",

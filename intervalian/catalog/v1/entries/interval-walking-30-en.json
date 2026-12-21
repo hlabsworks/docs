@@ -76,6 +76,8 @@
       }
     ],
     "description": "3 minutes brisk walking and 3 minutes easy walking, 5 sets (30 minutes in total). Brisk means breathing harder but still able to talk. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 95,
+    "estimatedKcalMax": 135,
     "names": {
       "ja": "インターバルウォーキング 30分",
       "en": "Interval Walking 30",

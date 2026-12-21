@@ -312,6 +312,8 @@
       }
     ],
     "description": "EMOM style, approximated as 30 seconds of work and 30 seconds of rest per minute. Five moves, twice through (10 minutes in total). If you cannot finish the reps in 30 seconds, lower the count. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 50,
+    "estimatedKcalMax": 70,
     "names": {
       "ja": "EMOM 10分",
       "en": "EMOM 10",

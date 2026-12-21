@@ -312,6 +312,8 @@
       }
     ],
     "description": "5-minute warm-up, then 4 rounds of 3 minutes fast and 2 minutes easy, and a 5-minute cool-down (30 minutes in total). Fast means hard enough that talking gets broken up. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 215,
+    "estimatedKcalMax": 300,
     "names": {
       "ja": "インターバル走 30分",
       "en": "Interval Run 30",

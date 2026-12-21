@@ -312,6 +312,8 @@
       }
     ],
     "description": "Five moves (40 seconds each with 20 seconds rest), twice through (10 minutes in total). If your lower back arches and hurts, make the move smaller or skip it. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 50,
+    "estimatedKcalMax": 70,
     "names": {
       "ja": "コア10分",
       "en": "Core 10",

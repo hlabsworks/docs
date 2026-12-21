@@ -371,6 +371,8 @@
       }
     ],
     "description": "Six moves (40 seconds each with 10 seconds rest, 5 minutes in total). Use a stable chair without wheels, sit on its front edge, and move without bouncing, within a pain-free range. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 8,
+    "estimatedKcalMax": 11,
     "names": {
       "ja": "椅子ヨガ・デスクストレッチ 5分",
       "en": "Chair Yoga 5",

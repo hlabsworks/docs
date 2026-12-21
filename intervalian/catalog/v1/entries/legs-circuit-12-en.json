@@ -371,6 +371,8 @@
       }
     ],
     "description": "Six moves (40 seconds each with 20 seconds rest), twice through (12 minutes in total). If your knees hurt, make the move smaller or stop. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 60,
+    "estimatedKcalMax": 85,
     "names": {
       "ja": "脚トレ サーキット 12分",
       "en": "Legs Circuit 12",

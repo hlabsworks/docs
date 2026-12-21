@@ -253,6 +253,8 @@
       }
     ],
     "description": "10 seconds to get ready, then 20 seconds all-out and 10 seconds rest across 4 exercises, twice (8 rounds). This is all-out exercise. Avoid it if you have heart concerns. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 30,
+    "estimatedKcalMax": 40,
     "names": {
       "ja": "タバタ式ベーシック",
       "en": "Tabata Basic",

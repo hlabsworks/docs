@@ -1138,6 +1138,8 @@
       }
     ],
     "description": "1-minute warm-up, 6 exercises (40 seconds each with 20 seconds rest) three times, then a 1-minute cool-down (20 minutes in total). Skip the jumps if they are hard on you. Stop right away if you feel pain or feel unwell. Adjust the intensity to how you feel.",
+    "estimatedKcalMin": 125,
+    "estimatedKcalMax": 170,
     "names": {
       "ja": "HIIT脂肪燃焼 20分",
       "en": "HIIT Fat-Burn 20",

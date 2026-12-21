@@ -159,6 +159,8 @@
         "illustrationId": "side-bend-standing"
       }
     ],
-    "description": "全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。消費カロリー目安: 約16〜32kcal"
+    "description": "全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
   }
 }

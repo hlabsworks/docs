@@ -76,6 +76,8 @@
         "illustrationId": "cycling-riding"
       }
     ],
-    "description": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2. Approx. calories: 20-30 kcal"
+    "description": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2.",
+    "estimatedKcalMin": 20,
+    "estimatedKcalMax": 30
   }
 }

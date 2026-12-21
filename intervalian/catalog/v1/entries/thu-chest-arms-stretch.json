@@ -159,6 +159,8 @@
         "illustrationId": "side-bend-standing"
       }
     ],
-    "description": "プッシュアップとクランチ系種目で疲労した胸・三頭筋・手首・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。消費カロリー目安: 約16〜32kcal"
+    "description": "プッシュアップとクランチ系種目で疲労した胸・三頭筋・手首・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
   }
 }

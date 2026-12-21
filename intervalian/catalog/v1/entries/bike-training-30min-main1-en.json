@@ -35,6 +35,8 @@
         "description": "Spin easy in a light gear, recover your breathing for the next rep"
       }
     ],
-    "description": "Prep (1 min): spin in a light gear, settle breathing, check the road ahead. 8 reps of 40s hard + 20s easy. Cooldown (1 min): shift light and loosen the legs before Main 2. Approx. calories: 100-140 kcal (varies with weight/intensity)"
+    "description": "Prep (1 min): spin in a light gear, settle breathing, check the road ahead. 8 reps of 40s hard + 20s easy. Cooldown (1 min): shift light and loosen the legs before Main 2.",
+    "estimatedKcalMin": 100,
+    "estimatedKcalMax": 140
   }
 }

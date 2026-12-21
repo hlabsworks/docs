@@ -75,6 +75,8 @@
         "illustrationId": "cycling-riding"
       }
     ],
-    "description": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1. Approx. calories: 25-35 kcal"
+    "description": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1.",
+    "estimatedKcalMin": 25,
+    "estimatedKcalMax": 35
   }
 }

@@ -35,6 +35,8 @@
         "description": "Pedal lightly and release tension in shoulders and arms"
       }
     ],
-    "description": "Prep (1 min): shift light and check bar pressure and core engagement. 7 reps of 40s work + 20s easy. Cooldown (1 min): relax the upper body and roll into the final cooldown. Approx. calories: 60-80 kcal"
+    "description": "Prep (1 min): shift light and check bar pressure and core engagement. 7 reps of 40s work + 20s easy. Cooldown (1 min): relax the upper body and roll into the final cooldown.",
+    "estimatedKcalMin": 60,
+    "estimatedKcalMax": 80
   }
 }

@@ -159,6 +159,8 @@
         "illustrationId": "knee-hug-supine"
       }
     ],
-    "description": "プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒+休憩20秒のペースで一つずつケアするクールダウンストレッチ。消費カロリー目安: 約16〜32kcal"
+    "description": "プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒+休憩20秒のペースで一つずつケアするクールダウンストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
   }
 }

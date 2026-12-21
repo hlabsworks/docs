@@ -38,17 +38,30 @@ ERROR(ビルド失敗):
 - id の一意性: segment / menu / routine / routine item の id がカタログ全体で重複しない(`translationOf` で結ばれた翻訳版どうしは同じ id を共有してよい)(`duplicate-*-id`)
 - 全言語化(2026-12-19): index エントリの `languages`(宣言するロケールの配列。既知のロケールだけ、重複なし、各ロケールの `title` が必須。翻訳版と元エントリで同じ配列)(`languages`, `translation-metadata`)。entry 文書の menu / segment / routine の `names`、menu の `descriptions`(注意書きを含まない本文)と `caution` は `{ロケール: 文}` の形で、空文字・未知のロケール・100 文字超の名前は不可(`locale-map`)。`caution` を付けるなら `descriptions` も必須(新しいアプリは `descriptions` + `caution` を組み立てて表示するので、注意書き入りの `description` に足すと二重になる)(`caution-without-descriptions`)。index が `languages` を宣言しているエントリでは、routine・全 menu・全 segment の `names` と、`caution` を持つ menu の `caution` が宣言した全ロケールを持つこと(`names-locale`)。segment の `ttsLang` は `en` / `en-GB` のような言語タグ(`tts-lang`)。文字列の `name` / `description` は旧アプリ向けにそのまま残す(`minSchemaVersion` は上げない)
 - `estimatedSeconds`: アプリの所要時間計算(準備 + sets × segment 合計 + (sets-1) × セット間休憩 + クールダウン、routine は各 item の `setsOverride ?? sets` で合算)と一致。routine は構成 menu エントリの合計とも一致(`estimated-seconds`)
+- `estimatedKcalMin` / `estimatedKcalMax`(任意。index エントリと menu オブジェクトの両方): 片方だけ、整数でない、`min <= 0`、`min > max`、`max > 100000` のどれかなら ERROR(`kcal-range`。アプリの `CatalogEntry.fromJson` / `BackupDocumentParser.parseMenu` / `KcalEstimate.tryFrom` は条件を満たさないペアを黙って無視するので、書いたつもりで表示されない事故を防ぐ)。menu エントリの index のペアは文書の menu のペアと一致、routine エントリの index のペアは各 item の menu のペアの合計(`setsOverride` があれば `setsOverride / sets` 倍し、四捨五入・下限 1。アプリの `KcalEstimate.scaled` と同じ)と一致し、どれか 1 つでも menu にペアがなければ routine にも付けない(`kcal-mismatch`)。翻訳版は元エントリと同じペア(`translation-metadata`)
 - routine 内の menu が単体エントリと同内容(name・id・日時以外。`names` / `descriptions` / `caution` / `ttsLang` も比較する)(`inline-menu-mismatch`, `routine-menu-mismatch`)。item を順に `menuEntryIds` と突き合わせる。第 3 弾(2026-12-18)からは、単体エントリではない menu(メニュー間の休憩や最後の長休憩。休憩 1 セグメントだけの小メニュー)を routine 文書に埋め込んでよく、同じ埋め込み menu を複数の item から参照してもよい。そうした menu は `menuEntryIds` に載せず、lint は `inline-only-menu` の WARN を出すだけ。ただし、埋め込み専用 menu に work セグメントがあれば ERROR(`inline-only-menu`。運動の中身を持つ menu は単体エントリにする)。埋め込み menu がどれかの単体エントリと同内容なら `menuEntryIds` に載せるべきなので ERROR(`routine-menu-mismatch`)。`estimatedSeconds` の突き合わせ(`estimated-seconds`)には埋め込み専用 menu の時間も含める
 
 WARN(ビルドは失敗しない):
 
 - 日本語エントリの work segment の `description` が 40 文字超(実行画面で 2 行に収まらず切れる)(`ja-description-length`)
 - title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`。題名に数字が複数あれば最後のものを見る。「3分×6ラウンド」のように × が続く数字はラウンド長なので見ない。単位は 分 / 分钟 / 分鐘 / min / นาที / မိနစ် を読む)
+- `estimatedKcalMin` / `estimatedKcalMax` を持つエントリの `category` が `hiit` / `strength` / `cardio` / `stretch` 以外(`kcal-category`)
+- エントリの `description` / `descriptions`(index と文書の両方)に `kcal` や `消費カロリー` が残っている(`kcal-in-text`。数値は専用の 2 項目だけに置く)
 - 既存エントリにないタグ(`tag-vocabulary`。語彙は `cardio` `hiit` `strength` `mobility` `cycling` `study` `life` `sports` `music` `health`。`life` は片付け・目の休憩・呼吸など運動でも学習でもないメニュー用に 2026-12-17 に、`sports` `music` `health` は第 3 弾のカテゴリに合わせて 2026-12-18 に追加)
 - 単体エントリではない埋め込み menu(`inline-only-menu`、上記)
 - 1 セットの menu が work 以外で終わる(`last-segment`)、listing 順が orderIndex 順でない、index から参照されない entries ファイル、など
 
 文言や医療表現の妥当性は検査しない。
+
+## 消費カロリー目安(2026-12-21)
+
+- 任意の整数 2 項目 `estimatedKcalMin` / `estimatedKcalMax` を、index エントリと、entry 文書の `menu`(routine なら `menus[]` の各要素)に付ける。index では `estimatedSeconds` の直後、menu では `description` の直後(説明がなければ `name` の直後)に置く。
+- アプリが受け付けるのは、2 つとも整数で `0 < min <= max <= 100000` のときだけ。外れたペアは無視される(lint は `kcal-range` の ERROR にする)。アプリは説明文から kcal を読み取らない。
+- routine のペアは、その routine に入る menu(休憩だけの埋め込み menu を含む)のすべてがペアを持つときだけ付ける。合計は各 item の menu のペアの和で、1 つでも欠ければ routine には付けない。そのため第 3 弾の `routine-*`(休憩だけの合間 menu にはペアを付けない)は routine 側にペアがなく、中の運動 menu だけが持つ。勉強・生活・スポーツ・音楽・健康のエントリには付けない。
+- 説明文に kcal を書かない(`kcal-in-text`)。古いシリーズ(bike-training-30min、mon〜sun の週間メニュー、belly-fat-burn とそれぞれの warmup / main1 / main2 / stretch、`-en` 版)は説明の末尾に「消費カロリー目安: 約A〜Bkcal」「Approx. calories: A-B kcal」と書いていたが、2026-12-21 に構造化 2 項目へ移し、文は説明から取り除いた。古いシリーズの値は当時の作者が書いた幅をそのまま使っている。
+- 新しいエントリの値の出し方: `kcal/分 = MET × 3.5 × 体重(kg) / 200`。min は体重 50 kg、max は体重 70 kg で計算し、20 以上の値は 5 の倍数に丸める。運動と休憩の秒数は、繰り返しを展開した segment から数える(準備・クールダウン・セット間休憩は休憩側)。
+  - MET: hiit 10(タバタは 12)/ 筋トレのサーキット 8 / 有酸素のインターバルウォーキング 4.3(休憩側のゆっくり歩きは 3.0)/ インターバル走 9.8(休憩側のジョグは 6.0)/ ストレッチ 2.3(チェアヨガは 2.0)。
+  - 休憩側の MET: hiit・筋トレは 1.5、ストレッチは 1.3(インターバルウォーキング・インターバル走は上のゆっくり歩き・ジョグ)。
 
 ## known-pose-ids.txt の更新
 

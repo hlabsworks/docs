@@ -73,7 +73,7 @@ TAG_VOCABULARY = frozenset(
 # in the app accept the estimatedKcalMin/Max pair only when both are ints with
 # 0 < min <= max <= KCAL_MAX; otherwise they silently ignore it.
 KCAL_MAX = 100000
-KCAL_CATEGORIES = frozenset({"hiit", "strength", "cardio", "stretch"})
+KCAL_CATEGORIES = frozenset({"hiit", "strength", "cardio", "stretch", "sports"})
 _KCAL_IN_TEXT = re.compile(r"kcal|消費カロリー", re.IGNORECASE)
 
 CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})

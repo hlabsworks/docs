@@ -1124,25 +1124,36 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
 
 def expected_routine_kcal(doc: dict):
     """The routine's pair: the sum over its items of each menu's pair (scaled
-    by setsOverride / sets), or None when any item's menu has no pair."""
+    by setsOverride / sets). A menu without a pair (rest-only gap menus) counts
+    as 0, matching the app's RoutineKcalCalculator (owner decision 2026-12-22);
+    None only when no item contributes a pair."""
     low = high = 0
+    counted = False
     for item in doc["routine"]["items"]:
         menu = doc["by_id"].get(item["menuId"])
         if menu is None or menu["estimatedKcal"] is None:
-            return None
+            continue
         pair = menu["estimatedKcal"]
         if item["setsOverride"] is not None:
             pair = tuple(scale_kcal(value, item["setsOverride"], menu["sets"]) for value in pair)
         low += pair[0]
         high += pair[1]
-    return (low, high)
+        counted = True
+    return (low, high) if counted else None
 
 
 def check_kcal(entry: dict, docs: dict, report: Report) -> None:
     label = "index.json"
     where = f"entry {entry['id']}"
     stated = entry["estimatedKcal"]
-    if stated is not None and entry["category"] is not None and entry["category"] not in KCAL_CATEGORIES:
+    # A routine's pair is derived from its menus, so only a menu's own category
+    # says whether a pair belongs there.
+    if (
+        stated is not None
+        and entry["type"] == "menu"
+        and entry["category"] is not None
+        and entry["category"] not in KCAL_CATEGORIES
+    ):
         report.warn(
             label,
             "kcal-category",
@@ -1167,7 +1178,7 @@ def check_kcal(entry: dict, docs: dict, report: Report) -> None:
         source = "its menu document"
     else:
         expected = expected_routine_kcal(doc)
-        source = "the sum of its embedded menus (absent unless every item has one)"
+        source = "the sum of its embedded menus (menus without a pair count as 0; absent only when none has one)"
     if stated != expected:
         report.error(
             label,

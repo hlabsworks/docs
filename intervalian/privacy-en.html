@@ -22,7 +22,7 @@
   <div class="lang-switch"><a href="privacy.html">日本語</a></div>
 
   <h1>Intervalian Privacy Policy</h1>
-  <p class="updated">Last updated: November 27, 2026</p>
+  <p class="updated">Last updated: December 23, 2026</p>
 
   <p>H Labs Works ("we", "us", or "our") operates the mobile application "Intervalian" ("the App"). This privacy policy describes how we collect, use, and protect your information.</p>
 
@@ -36,12 +36,12 @@
   <table>
     <tr><th>Information</th><th>Purpose</th><th>Storage</th></tr>
     <tr><td>Menus, segments, templates</td><td>Creating and running timer menus</td><td>On device only</td></tr>
-    <tr><td>Execution history and usage counts</td><td>Showing past runs</td><td>On device only</td></tr>
+    <tr><td>Execution history and usage counts (for runs with a heart rate monitor, this may include the time spent in each heart rate zone; see 2.3)</td><td>Showing past runs</td><td>On device only</td></tr>
     <tr><td>App settings (voice, vibration, theme, language, etc.)</td><td>App configuration</td><td>On device only</td></tr>
     <tr><td>Purchase state (whether ads are removed)</td><td>Applying the one-time purchase</td><td>On device only</td></tr>
     <tr><td>Heart rate settings (birth year, maximum heart rate, identifier and name of the registered heart rate monitor)</td><td>Calculating heart rate zones and showing heart rate during a run (see 2.3)</td><td>On device only</td></tr>
   </table>
-  <p><strong>About backups:</strong> The export/import feature in Settings lets you save or restore your menus, execution history, and app settings to a local file or via your device's share sheet, entirely at your initiative. Purchase state and heart rate settings are not included in backups. We never receive this data.</p>
+  <p><strong>About backups:</strong> The export/import feature in Settings lets you save or restore your menus, execution history, and app settings to a local file or via your device's share sheet, entirely at your initiative. Execution history includes the time spent in each heart rate zone (see 2.3). Purchase state and heart rate settings are not included in backups. We never receive this data.</p>
 
   <h3>2.2 Information collected by third-party services</h3>
   <p>The App uses the following third-party services, each of which may collect information independently.</p>
@@ -69,28 +69,39 @@
     <li>Purchase management and refunds follow each store's policies.</li>
   </ul>
 
+  <h4>Google ML Kit (QR code scanning on Android)</h4>
+  <ul>
+    <li>On Android, the App uses the barcode scanning feature of Google ML Kit (Google Play services) to read a menu's QR code. The camera image and the scan result are processed on your device and are not sent to Google.</li>
+    <li>This feature may send device information (such as manufacturer, model, and OS version), app information (package name and version), device or per-installation identifiers, performance metrics, and API configuration to Google for diagnostics and usage analytics.</li>
+    <li>On iOS, ML Kit is not used (QR codes are read with a built-in OS feature).</li>
+    <li>Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  </ul>
+
   <h3>2.3 Heart rate monitor (Bluetooth)</h3>
   <ul>
     <li>The App can connect to a Bluetooth LE heart rate monitor that you choose (such as a chest strap or sports watch that supports the standard heart rate service) and show your heart rate during a timer run. It also uses the heart rate for voice announcements when your heart rate zone changes.</li>
-    <li>Heart rate values are handled in memory only for display and voice announcements. They are not saved, not sent, and not shared with third parties, including advertising providers.</li>
+    <li>Heart rate values themselves are handled in memory only for display and voice announcements. They are not saved, not sent, and not shared with third parties, including advertising providers.</li>
+    <li>When heart rate display on the run screen is turned on, your settings allow heart rate zones to be calculated (birth year or maximum heart rate), and you run a menu with a heart rate monitor connected, the App saves the time spent in each heart rate zone (how many seconds you were in each zone) on your device as part of that run's history. It is shown in History and, when you finish the run, on the completion screen. This record is included in the execution history of a backup (export), but it is never sent to our servers and is not shared with third parties, including advertising providers.</li>
     <li>Your birth year, maximum heart rate (if you enter one), and the identifier and name of the registered heart rate monitor are stored only on your device. They are not included in backups (export) and are never sent to our servers.</li>
-    <li>How to delete: on the "Heart rate monitor" screen in Settings, "Disconnect and forget" removes the registered monitor. Birth year and maximum heart rate are removed by clearing their input fields. "Delete heart rate settings" removes your birth year, maximum heart rate, and registered monitor from the device all at once.</li>
+    <li>How to delete: on the "Heart rate monitor" screen in Settings, "Disconnect and forget" removes the registered monitor. Birth year and maximum heart rate are removed by clearing their input fields. "Delete heart rate settings" removes your birth year, maximum heart rate, and registered monitor from the device all at once. The time spent in each heart rate zone is deleted together with its record when you delete that record (or clear all history) on the History screen.</li>
   </ul>
 
   <h2>3. Location, Camera, Microphone, and Bluetooth</h2>
   <ul>
-    <li>The App does not request camera or microphone permissions.</li>
+    <li>Camera: the App requests camera permission only when you scan a menu's QR code ("Import menu" → "Scan QR code"). It is not requested when the App starts. The camera image is processed on your device to read the QR code; the App does not save it as a photo or video and does not send it anywhere. On Android, QR codes are read with Google ML Kit (the barcode scanning feature of Google Play services, which runs on the device; see 2.2). You can use everything except QR scanning without allowing the camera (menus can also be imported from a file).</li>
+    <li>The App does not request microphone permission.</li>
     <li>Location: on Android 11 and earlier only, searching for a Bluetooth heart rate monitor requires the location permission (an OS requirement for Bluetooth scanning). The App requests it only when you search for or connect to a heart rate monitor, never at app launch. The App does not obtain or use your location.</li>
     <li>On Android 12 and later, no location permission is requested; the "Nearby devices" (Bluetooth) permission is used instead. On iOS, the Bluetooth permission is used.</li>
   </ul>
 
   <h2>4. Crash and Usage Analytics</h2>
-  <p>The App does not use any crash-reporting or usage-analytics service (such as Firebase), and does not collect data for those purposes.</p>
+  <p>The App does not use any crash-reporting or usage-analytics service (such as Firebase), and we do not collect data for those purposes. However, Google ML Kit, which is used to scan QR codes on Android, may send information to Google for diagnostics and usage analytics (see 2.2).</p>
 
   <h2>5. Sharing with Third Parties</h2>
   <p>We do not share your personal information with third parties except in the following cases.</p>
   <ul>
     <li>For advertising, the information described in section 2.2 is automatically sent to Google AdMob.</li>
+    <li>When you scan a QR code on Android, Google ML Kit may send the information described in section 2.2 to Google.</li>
     <li>When required by law.</li>
     <li>With your consent.</li>
   </ul>
@@ -105,7 +116,7 @@
 
   <h2>7. Data Retention and Deletion</h2>
   <ul>
-    <li>All data the App stores (menus, history, settings, purchase state, heart rate settings and the registered heart rate monitor) is kept on your device.</li>
+    <li>All data the App stores (menus, history including the time spent in each heart rate zone, settings, purchase state, heart rate settings and the registered heart rate monitor) is kept on your device.</li>
     <li>Heart rate settings can be deleted from the "Heart rate monitor" screen in Settings (see 2.3).</li>
     <li>Uninstalling the App deletes all local data.</li>
     <li>Deletion of data collected by Google AdMob follows Google's privacy policy.</li>

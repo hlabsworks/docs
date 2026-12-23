@@ -218,6 +218,10 @@
       "vi": "Thả lỏng xe đạp: 6 phút trên xe",
       "my": "စက်ဘီး အအေးခံ: စက်ဘီးပေါ်တွင် 6 မိနစ်",
       "sw": "Kupoa kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+    },
+    "descriptions": {
+      "ja": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
+      "en": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2."
     }
   }
 }

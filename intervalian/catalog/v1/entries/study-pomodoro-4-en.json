@@ -66,6 +66,10 @@
       "vi": "Pomodoro 4 hiệp",
       "my": "Pomodoro 4 စုံ",
       "sw": "Pomodoro Seti 4"
+    },
+    "descriptions": {
+      "ja": "準備1分→25分集中→5分休憩を4セット。最後のセットの後は休憩なしで終了。タイマーが鳴ったら区切りよく手を止め、休憩では必ず席を離れましょう。",
+      "en": "One minute to prepare, then four rounds of 25 minutes of focus and 5 minutes of rest (no rest after the last round). When the timer sounds, stop at a clean break, and really leave your seat during each rest."
     }
   }
 }

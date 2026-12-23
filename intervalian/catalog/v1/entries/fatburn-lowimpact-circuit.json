@@ -363,6 +363,10 @@
       "vi": "Vòng tập đốt mỡ ít va chạm",
       "my": "အဆီလောင်ကျွမ်း ဆောင့်အားနည်း စက်ဝိုင်း",
       "sw": "Mzunguko wa Kuchoma Mafuta wa Mshtuko Mdogo"
+    },
+    "descriptions": {
+      "ja": "準備1分→6種目(各40秒、間に休憩20秒)を3周(周回間休憩1分)→クールダウン1分。跳ばず静かに行える種目だけで構成しています。痛みや体調不良を感じたらすぐに中止してください。",
+      "en": "One minute to prepare, then six moves (40 seconds each, 20-second rests) for three rounds with a 1-minute break between rounds, and a 1-minute cooldown. Every move is jump-free and quiet. Stop right away if you feel pain or unwell."
     }
   }
 }

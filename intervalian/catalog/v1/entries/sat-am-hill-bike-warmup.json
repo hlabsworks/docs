@@ -363,6 +363,10 @@
       "vi": "Khởi động sáng thứ Bảy: Vận động linh hoạt chân",
       "my": "စနေ နံနက် အပူပေး: ခြေထောက် တက်ကြွ လှုပ်ရှားမှု",
       "sw": "Kuamsha Mwili Jumamosi Asubuhi: Uhamaji wa Miguu"
+    },
+    "descriptions": {
+      "ja": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
+      "en": "Pre-ride dynamic warm-up that moves and warms the hips, calves and grip for 30 seconds each."
     }
   }
 }

@@ -244,6 +244,10 @@
       "vi": "Toán: Bài mẫu→Tự giải→Giải lại",
       "my": "သင်္ချာ: ဥပမာပုစ္ဆာ→ကိုယ်တိုင်တွက်→ပြန်တွက်",
       "sw": "Hisabati: Mfano→Fanya Mwenyewe→Rudia"
+    },
+    "descriptions": {
+      "ja": "準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。",
+      "en": "One minute to prepare, then example (5 min), solo solving (15), break, redo (10), similar problems (11), break, and review notes (3). Resist peeking at the answers during the solo block; struggling is what makes it stick."
     }
   }
 }

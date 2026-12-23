@@ -184,6 +184,10 @@
       "vi": "Giờ làm bài tập của bé",
       "my": "ကလေး အိမ်စာချိန်",
       "sw": "Muda wa Kazi ya Nyumbani wa Watoto"
+    },
+    "descriptions": {
+      "ja": "準備1分→宿題10分→休憩3分→宿題10分→休憩2分→音読・見直し4分。休憩のときは画面を見ず、体を動かすのがコツです。",
+      "en": "One minute to prepare, then homework (10 min), break (3), homework (10), break (2), and read-aloud check (4). During breaks, skip screens and move around."
     }
   }
 }

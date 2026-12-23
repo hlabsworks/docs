@@ -363,6 +363,10 @@
       "vi": "Khởi động vùng bụng: Vận động linh hoạt toàn thân",
       "my": "ဝမ်းဗိုက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
       "sw": "Kuamsha Mwili Tumbo: Uhamaji wa Mwili Mzima"
+    },
+    "descriptions": {
+      "ja": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
+      "en": "Dynamic warm-up that raises your heart rate and moves the core area with marching in place and hip and spine movements. 30s + 30s rest."
     }
   }
 }

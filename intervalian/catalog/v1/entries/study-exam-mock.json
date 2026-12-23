@@ -185,6 +185,10 @@
       "vi": "Thi chứng chỉ: Giải đề cũ + ôn lại",
       "my": "လက်မှတ်စာမေးပွဲ: မေးခွန်းဟောင်း လေ့ကျင့်+ပြန်လေ့လာ",
       "sw": "Mtihani wa Cheti: Maswali ya Zamani + Mapitio"
+    },
+    "descriptions": {
+      "ja": "準備1分→過去問60分→休憩5分→採点5分→解説読み15分→弱点メモ4分。演習中は参考書やスマホを閉じ、本番と同じ条件で時間配分を練習しましょう。",
+      "en": "One minute to prepare, then past paper (60 min), break (5), marking (5), explanations (15), and weak-spot notes (4). Put away books and your phone during the paper so you practice real pacing."
     }
   }
 }

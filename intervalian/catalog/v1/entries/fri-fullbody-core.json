@@ -416,6 +416,10 @@
         "vi": "Khởi động thứ Sáu: Vận động linh hoạt toàn thân",
         "my": "သောကြာ အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
         "sw": "Kuamsha Mwili Ijumaa: Uhamaji wa Mwili Mzima"
+      },
+      "descriptions": {
+        "ja": "全身を大きく動かして温める動的ウォームアップ。",
+        "en": "Dynamic warm-up that warms the whole body with big movements."
       }
     },
     {
@@ -899,6 +903,10 @@
         "vi": "Phần chính 1 thứ Sáu: HIIT toàn thân",
         "my": "သောကြာ အဓိက 1: တစ်ကိုယ်လုံး HIIT",
         "sw": "Sehemu Kuu 1 Ijumaa: HIIT ya Mwili Mzima"
+      },
+      "descriptions": {
+        "ja": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→バーピー→ハイニー→スケーターホップを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
+        "en": "Prep (1 min): march lightly in place to raise your heart rate and check your landing form. Mountain climbers → burpees → high knees → skater hops, 40s + 20s rest, 2 rounds. Cooldown (1 min): settle your breathing and bring your heart rate down before Main 2."
       }
     },
     {
@@ -1323,6 +1331,10 @@
         "vi": "Phần chính 2 thứ Sáu: Giữ cơ lõi",
         "my": "သောကြာ အဓိက 2: ကိုယ် အလယ်ပိုင်း ထိန်းထား",
         "sw": "Sehemu Kuu 2 Ijumaa: Kushikilia Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: ホロウボディの姿勢(腰を床に押し付ける感覚)を確認する。ホロウボディホールド→プランクキープ→ロシアンツイストを30秒+休憩30秒で2周、仕上げにホロウボディホールドをもう1本追加。クールダウン1分: 体幹の力を抜いて呼吸を整える。",
+        "en": "Prep (1 min): check your hollow body position (feel your lower back press into the floor). Hollow body hold → plank hold → Russian twists, 30s + 30s rest, 2 rounds, then finish with one extra set of hollow body hold. Cooldown (1 min): relax your core and settle your breathing."
       }
     },
     {
@@ -1806,6 +1818,10 @@
         "vi": "Thả lỏng thứ Sáu: Giãn cơ chăm sóc toàn thân và cơ lõi",
         "my": "သောကြာ အအေးခံ: တစ်ကိုယ်လုံးနှင့် ကိုယ် အလယ်ပိုင်း ဂရုစိုက် ဆွဲဆန့်",
         "sw": "Kupoa Ijumaa: Kunyoosha kwa Kutunza Mwili Mzima na Kiini"
+      },
+      "descriptions": {
+        "ja": "全身HIITと体幹保持種目(ホロウボディホールド・ロシアンツイスト)で疲労した脚・胸・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+        "en": "Cooldown stretch that cares for the legs, chest and obliques tired from the full-body HIIT and core exercises (hollow body hold, Russian twists) at a pace of 40s + 20s rest."
       }
     }
   ]

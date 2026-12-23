@@ -270,6 +270,10 @@
         "vi": "Khởi động xe đạp: 6 phút trên xe",
         "my": "စက်ဘီး အပူပေး: စက်ဘီးပေါ်တွင် 6 မိနစ်",
         "sw": "Kuamsha Mwili kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+      },
+      "descriptions": {
+        "ja": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
+        "en": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1."
       }
     },
     {
@@ -369,6 +373,10 @@
         "vi": "Xe đạp phần chính 1: Đạp cường độ cao",
         "my": "စက်ဘီး အဓိက 1: ပြင်းအားမြင့် နင်းခြင်း",
         "sw": "Baiskeli Sehemu Kuu 1: Kukanyaga kwa Nguvu ya Juu"
+      },
+      "descriptions": {
+        "ja": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
+        "en": "Prep (1 min): spin in a light gear, settle breathing, check the road ahead. 8 reps of 40s hard + 20s easy. Cooldown (1 min): shift light and loosen the legs before Main 2."
       }
     },
     {
@@ -468,6 +476,10 @@
         "vi": "Xe đạp phần chính 2: Tăng cường thân trên & cơ lõi",
         "my": "စက်ဘီး အဓိက 2: အပေါ်ပိုင်းနှင့် ကိုယ် အလယ်ပိုင်း အားဖြည့်",
         "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
+        "en": "Prep (1 min): shift light and check bar pressure and core engagement. 7 reps of 40s work + 20s easy. Cooldown (1 min): relax the upper body and roll into the final cooldown."
       }
     },
     {
@@ -688,6 +700,10 @@
         "vi": "Thả lỏng xe đạp: 6 phút trên xe",
         "my": "စက်ဘီး အအေးခံ: စက်ဘီးပေါ်တွင် 6 မိနစ်",
         "sw": "Kupoa kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+      },
+      "descriptions": {
+        "ja": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
+        "en": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2."
       }
     }
   ]

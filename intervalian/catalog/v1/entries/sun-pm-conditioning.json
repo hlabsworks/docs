@@ -298,6 +298,10 @@
         "vi": "Khởi động chiều Chủ nhật: Thả lỏng khớp",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အပူပေး: အဆစ် ဖြေလျှော့",
         "sw": "Kuamsha Mwili Jumapili Alasiri: Kulegeza Viungo"
+      },
+      "descriptions": {
+        "ja": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
+        "en": "Light warm-up that loosens the joints by slowly moving the neck, wrists, ankles and shoulder blades for 30 seconds each."
       }
     },
     {
@@ -781,6 +785,10 @@
         "vi": "Phần chính 1 chiều Chủ nhật: Giãn cơ linh hoạt",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 1: လှုပ်ရှားမှု ဆွဲဆန့်",
         "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha kwa Uhamaji"
+      },
+      "descriptions": {
+        "ja": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
+        "en": "Prep (1 min): settle your breathing and check the joints you will move. 8 mobility stretches in the order shoulders → hips → spine → ankles, 40s + 20s rest. Cooldown (1 min): take deep breaths and let your body settle before Main 2."
       }
     },
     {
@@ -1205,6 +1213,10 @@
         "vi": "Phần chính 2 chiều Chủ nhật: Ổn định cơ lõi",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 2: ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု",
         "sw": "Sehemu Kuu 2 Jumapili Alasiri: Uthabiti wa Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
+        "en": "Prep (1 min): briefly check your plank position and focus on your core. 7 sets of core stability (plank), 30s + 30s rest. Cooldown (1 min): stretch your lower back and settle your breathing."
       }
     },
     {
@@ -1688,6 +1700,10 @@
         "vi": "Thả lỏng chiều Chủ nhật: Thư giãn sâu kết thúc",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အအေးခံ: အဆုံးသတ် နက်ရှိုင်းစွာ ဖြေလျှော့",
         "sw": "Kupoa Jumapili Alasiri: Utulivu wa Kina wa Kumalizia"
+      },
+      "descriptions": {
+        "ja": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
+        "en": "Finishing deep relaxation stretch, done lying on your back to loosen the whole body after the mobility stretches and core stability work."
       }
     }
   ]

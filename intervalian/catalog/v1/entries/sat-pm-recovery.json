@@ -68,6 +68,10 @@
       "vi": "Đạp xe hồi phục",
       "my": "ပြန်လည်နားနေ စက်ဘီးစီး",
       "sw": "Kuendesha baiskeli kwa kupumzika"
+    },
+    "descriptions": {
+      "ja": "準備1分: 呼吸を整え、歩き出しのペースを確認する。会話ができる強度で28分歩く(または軽く自転車を漕ぐ)。クールダウン1分: ペースを落として呼吸を整え、心拍を落ち着ける。",
+      "en": "Prep (1 min): settle your breathing and check your starting pace. Walk (or cycle lightly) for 28 minutes at an intensity where you can hold a conversation. Cooldown (1 min): slow down, settle your breathing and bring your heart rate down."
     }
   }
 }

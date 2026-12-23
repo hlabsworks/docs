@@ -416,6 +416,10 @@
         "vi": "Khởi động thứ Tư: Vận động linh hoạt lưng và cơ lõi",
         "my": "ဗုဒ္ဓဟူး အပူပေး: ကျောနှင့် ကိုယ် အလယ်ပိုင်း တက်ကြွ လှုပ်ရှားမှု",
         "sw": "Kuamsha Mwili Jumatano: Uhamaji wa Mgongo na Kiini"
+      },
+      "descriptions": {
+        "ja": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",
+        "en": "Dynamic warm-up that moves and warms the back, thoracic spine and hips for 30 seconds each."
       }
     },
     {
@@ -899,6 +903,10 @@
         "vi": "Phần chính 1 thứ Tư: Tăng cường mặt sau cơ thể",
         "my": "ဗုဒ္ဓဟူး အဓိက 1: ကိုယ်နောက်ပိုင်း အားဖြည့်",
         "sw": "Sehemu Kuu 1 Jumatano: Kuimarisha Upande wa Nyuma"
+      },
+      "descriptions": {
+        "ja": "準備1分: うつ伏せで肩甲骨を寄せる感覚を確認する。スーパーマン→リバーススノーエンジェル→プローンコブラ→Yレイズを40秒+休憩20秒で2周。クールダウン1分: 背中の力を抜いて息を整え、メイン②へ。",
+        "en": "Prep (1 min): lie face down and feel your shoulder blades draw together. Superman → reverse snow angels → prone cobra → Y raises, 40s + 20s rest, 2 rounds. Cooldown (1 min): relax your back and catch your breath before Main 2."
       }
     },
     {
@@ -1323,6 +1331,10 @@
         "vi": "Phần chính 2 thứ Tư: Cơ lõi hai bên",
         "my": "ဗုဒ္ဓဟူး အဓိက 2: ကိုယ် အလယ်ပိုင်း ဘေးဘက်",
         "sw": "Sehemu Kuu 2 Jumatano: Kiini cha Ubavuni"
+      },
+      "descriptions": {
+        "ja": "準備1分: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分: 体側を伸ばして呼吸を整える。",
+        "en": "Prep (1 min): briefly check your side plank position. Side plank (right) → side plank (left) → leg raises, 30s + 30s rest, 2 rounds, then finish with one extra set of side plank (right). Cooldown (1 min): stretch the sides of your body and settle your breathing."
       }
     },
     {
@@ -1806,6 +1818,10 @@
         "vi": "Thả lỏng thứ Tư: Giãn cơ chăm sóc lưng",
         "my": "ဗုဒ္ဓဟူး အအေးခံ: ကျော ဂရုစိုက် ဆွဲဆန့်",
         "sw": "Kupoa Jumatano: Kunyoosha kwa Kutunza Mgongo"
+      },
+      "descriptions": {
+        "ja": "背面種目とサイドプランクで疲労した脊柱起立筋・広背筋・僧帽筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+        "en": "Cooldown stretch that cares for the spinal erectors, lats and traps tired from the back exercises and side planks at a pace of 40s + 20s rest."
       }
     }
   ]

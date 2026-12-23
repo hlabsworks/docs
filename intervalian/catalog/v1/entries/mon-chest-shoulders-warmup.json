@@ -363,6 +363,10 @@
       "vi": "Khởi động thứ Hai: Vận động linh hoạt",
       "my": "တနင်္လာ အပူပေး: တက်ကြွ လှုပ်ရှားမှု",
       "sw": "Kuamsha Mwili Jumatatu: Uhamaji wa Mwendo"
+    },
+    "descriptions": {
+      "ja": "肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。",
+      "en": "Dynamic warm-up that moves and warms the shoulders, chest and front of the hips for 30 seconds each."
     }
   }
 }

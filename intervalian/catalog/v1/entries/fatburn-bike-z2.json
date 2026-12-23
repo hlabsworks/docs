@@ -188,6 +188,10 @@
       "vi": "Đạp xe Z2 đốt mỡ",
       "my": "အဆီလောင်ကျွမ်း စက်ဘီး Z2 စီးခြင်း",
       "sw": "Kuendesha Baiskeli Z2 Kuchoma Mafuta"
+    },
+    "descriptions": {
+      "ja": "準備1分→イージースピン4分→Z2 15分→ケイデンスアップ2分→Z2 15分→イージースピン3分。話せる強さを保ち、きつくなったらギアを軽くしてください。",
+      "en": "One minute to prepare, then easy spin (4 min), zone 2 (15), cadence lift (2), zone 2 (15), and easy spin (3). Stay at a pace where you can talk; shift lighter if it gets hard."
     }
   }
 }

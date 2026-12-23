@@ -416,6 +416,10 @@
         "vi": "Khởi động vùng bụng: Vận động linh hoạt toàn thân",
         "my": "ဝမ်းဗိုက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
         "sw": "Kuamsha Mwili Tumbo: Uhamaji wa Mwili Mzima"
+      },
+      "descriptions": {
+        "ja": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
+        "en": "Dynamic warm-up that raises your heart rate and moves the core area with marching in place and hip and spine movements. 30s + 30s rest."
       }
     },
     {
@@ -899,6 +903,10 @@
         "vi": "Phần chính 1 vùng bụng: HIIT đốt mỡ toàn thân",
         "my": "ဝမ်းဗိုက် အဓိက 1: တစ်ကိုယ်လုံး အဆီလောင်ကျွမ်း HIIT",
         "sw": "Sehemu Kuu 1 Tumbo: HIIT ya Kuchoma Mafuta Mwili Mzima"
+      },
+      "descriptions": {
+        "ja": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。",
+        "en": "Prep (1 min): march lightly in place to raise your heart rate and check your landing form. Mountain climbers → jump squats → high knees → skater hops, 40s + 20s rest, 2 rounds. If jumping is difficult, use low-impact variations. If your wrists are uncomfortable, do mountain climbers with your hands on the seat of a chair or sofa. Cooldown (1 min): settle your breathing and bring your heart rate down before Main 2. Stop immediately if you feel pain or unwell."
       }
     },
     {
@@ -1323,6 +1331,10 @@
         "vi": "Phần chính 2 vùng bụng: Cơ bụng và cơ lõi",
         "my": "ဝမ်းဗိုက် အဓိက 2: ဝမ်းဗိုက်နှင့် ကိုယ် အလယ်ပိုင်း",
         "sw": "Sehemu Kuu 2 Tumbo: Tumbo na Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
+        "en": "Prep (1 min): lie on your back on the floor and focus on your abs. Crunches → bicycle crunches → leg raises → Russian twists → forearm plank → side plank (left and right), 30s + 30s rest, 1 round. Cooldown (1 min): stretch your lower back and settle your breathing. Stop immediately if you feel pain or unwell."
       }
     },
     {
@@ -1688,6 +1700,10 @@
         "vi": "Thả lỏng vùng bụng: Thả lỏng lưng, thắt lưng và cơ lõi",
         "my": "ဝမ်းဗိုက် အအေးခံ: ကျော၊ ခါးနှင့် ကိုယ် အလယ်ပိုင်း ဖြေလျှော့",
         "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Kiini"
+      },
+      "descriptions": {
+        "ja": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
+        "en": "Cooldown stretch that loosens the abs and lower back area tired from the ab and core exercises at a pace of 40s + 20s rest."
       }
     }
   ]

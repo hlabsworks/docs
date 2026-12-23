@@ -291,6 +291,10 @@
         "vi": "Ngôn ngữ: Chu trình học từ vựng",
         "my": "ဘာသာစကား: စကားလုံး ကျက်မှတ် စက်ဝိုင်း",
         "sw": "Lugha: Mzunguko wa Kukariri Maneno"
+      },
+      "descriptions": {
+        "ja": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。",
+        "en": "One minute to prepare, then read aloud (5 min), test (5), break, write (5), retest (5), break, and sentence-making (5). Keep it to about 20 words so every pass stays quick."
       }
     },
     {
@@ -537,6 +541,10 @@
         "vi": "Toán: Bài mẫu→Tự giải→Giải lại",
         "my": "သင်္ချာ: ဥပမာပုစ္ဆာ→ကိုယ်တိုင်တွက်→ပြန်တွက်",
         "sw": "Hisabati: Mfano→Fanya Mwenyewe→Rudia"
+      },
+      "descriptions": {
+        "ja": "準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。",
+        "en": "One minute to prepare, then example (5 min), solo solving (15), break, redo (10), similar problems (11), break, and review notes (3). Resist peeking at the answers during the solo block; struggling is what makes it stick."
       }
     },
     {
@@ -813,6 +821,10 @@
         "vi": "Lịch sử & ghi nhớ: Đọc→Che→Viết",
         "my": "သမိုင်းနှင့် အလွတ်ကျက်: ဖတ်→ဖုံး→ရေး",
         "sw": "Historia na Kukariri: Soma→Ficha→Andika"
+      },
+      "descriptions": {
+        "ja": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。",
+        "en": "One minute to prepare, then read (8 min), write from memory (7), break, check (5), reread (5), break, write again (7), and final check (2). Recalling beats rereading, so spend your effort on the writing passes."
       }
     }
   ]

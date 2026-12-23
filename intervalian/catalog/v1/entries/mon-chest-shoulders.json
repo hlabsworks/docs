@@ -416,6 +416,10 @@
         "vi": "Khởi động thứ Hai: Vận động linh hoạt",
         "my": "တနင်္လာ အပူပေး: တက်ကြွ လှုပ်ရှားမှု",
         "sw": "Kuamsha Mwili Jumatatu: Uhamaji wa Mwendo"
+      },
+      "descriptions": {
+        "ja": "肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。",
+        "en": "Dynamic warm-up that moves and warms the shoulders, chest and front of the hips for 30 seconds each."
       }
     },
     {
@@ -899,6 +903,10 @@
         "vi": "Phần chính 1 thứ Hai: 4 kiểu chống đẩy",
         "my": "တနင်္လာ အဓိက 1: ဒိုက်ထိုး 4 မျိုး",
         "sw": "Sehemu Kuu 1 Jumatatu: Aina 4 za Push-up"
+      },
+      "descriptions": {
+        "ja": "準備1分: 手首・肩を軽く回して押す動作に備える。ワイド→デクライン→パイク→ダイヤモンドの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
+        "en": "Prep (1 min): gently circle your wrists and shoulders to get ready for pushing. 4 types of push-ups: wide → decline → pike → diamond, 40s + 20s rest, 2 rounds. Cooldown (1 min): relax your shoulders and chest and catch your breath before Main 2."
       }
     },
     {
@@ -1323,6 +1331,10 @@
         "vi": "Phần chính 2 thứ Hai: Bụng dưới",
         "my": "တနင်္လာ အဓိက 2: ဝမ်းဗိုက်အောက်ပိုင်း",
         "sw": "Sehemu Kuu 2 Jumatatu: Tumbo la Chini"
+      },
+      "descriptions": {
+        "ja": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。リバースクランチ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにリバースクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+        "en": "Prep (1 min): lie on your back, check your pelvic position and get ready to lightly engage your lower abs. Reverse crunches → bicycle crunches → plank knee-ins, 30s + 30s rest, 2 rounds, then finish with one extra set of reverse crunches. Cooldown (1 min): stretch your lower back and settle your breathing."
       }
     },
     {
@@ -1806,6 +1818,10 @@
         "vi": "Thả lỏng thứ Hai: Giãn cơ chăm sóc khi đau mỏi cơ",
         "my": "တနင်္လာ အအေးခံ: ကြွက်သားနာ ဂရုစိုက် ဆွဲဆန့်",
         "sw": "Kupoa Jumatatu: Kunyoosha kwa Maumivu ya Misuli"
+      },
+      "descriptions": {
+        "ja": "プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒+休憩20秒のペースで一つずつケアするクールダウンストレッチ。",
+        "en": "Cooldown stretch that cares for the chest, triceps, shoulders and core used in the push-ups and lower-ab exercises, one at a time at a pace of 40s + 20s rest."
       }
     }
   ]

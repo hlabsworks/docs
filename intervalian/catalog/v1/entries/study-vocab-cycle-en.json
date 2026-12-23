@@ -244,6 +244,10 @@
       "vi": "Ngôn ngữ: Chu trình học từ vựng",
       "my": "ဘာသာစကား: စကားလုံး ကျက်မှတ် စက်ဝိုင်း",
       "sw": "Lugha: Mzunguko wa Kukariri Maneno"
+    },
+    "descriptions": {
+      "ja": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。",
+      "en": "One minute to prepare, then read aloud (5 min), test (5), break, write (5), retest (5), break, and sentence-making (5). Keep it to about 20 words so every pass stays quick."
     }
   }
 }

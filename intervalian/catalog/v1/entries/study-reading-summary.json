@@ -155,6 +155,10 @@
       "vi": "Đọc sách: Đọc tập trung & tóm tắt",
       "my": "စာဖတ်: အာရုံစိုက်ဖတ်ခြင်းနှင့် အကျဉ်းချုပ်",
       "sw": "Kusoma Vitabu: Kusoma kwa Umakini na Muhtasari"
+    },
+    "descriptions": {
+      "ja": "準備1分→集中読書20分→休憩3分→続き15分→要約6分。読んでいる間は戻らず付箋だけにして、要約で内容を自分の言葉にまとめましょう。",
+      "en": "One minute to prepare, then focused reading (20 min), break (3), more reading (15), and summary (6). Do not go back while reading; flag and move on, then put it in your own words in the summary."
     }
   }
 }

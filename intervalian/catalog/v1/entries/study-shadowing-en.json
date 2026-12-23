@@ -214,6 +214,10 @@
       "vi": "Ngôn ngữ: Nghe & shadowing",
       "my": "ဘာသာစကား: နားထောင်ခြင်းနှင့် Shadowing",
       "sw": "Lugha: Kusikiliza na Shadowing"
+    },
+    "descriptions": {
+      "ja": "準備1分→通して聞く3分→復唱5分→休憩→シャドーイング5分→休憩→録音比較4分。音声は1〜2分ほどの短い素材を使うと繰り返しやすくなります。",
+      "en": "One minute to prepare, then listen (3 min), repeat with script (5), break, shadow (5), break, record and compare (4). Pick a clip of one or two minutes so you can loop it easily."
     }
   }
 }

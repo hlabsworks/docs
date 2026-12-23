@@ -274,6 +274,10 @@
       "vi": "Lịch sử & ghi nhớ: Đọc→Che→Viết",
       "my": "သမိုင်းနှင့် အလွတ်ကျက်: ဖတ်→ဖုံး→ရေး",
       "sw": "Historia na Kukariri: Soma→Ficha→Andika"
+    },
+    "descriptions": {
+      "ja": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。",
+      "en": "One minute to prepare, then read (8 min), write from memory (7), break, check (5), reread (5), break, write again (7), and final check (2). Recalling beats rereading, so spend your effort on the writing passes."
     }
   }
 }

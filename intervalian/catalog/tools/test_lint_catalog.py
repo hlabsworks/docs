@@ -305,6 +305,14 @@ class IndexEntryFieldTest(LintCase):
         self.red_entry(STANDALONE, lambda e: e["title"].update(ja=""), "locale-text", "title.ja")
 
     def test_english_entry_does_not_need_ja(self):
+        # Every entry now ships an 18-locale title, so drop ja from the English
+        # entry's title and from both twins' `languages` to check the rule itself.
+        def drop_ja(e):
+            e["title"].pop("ja", None)
+            e["languages"].remove("ja")
+
+        self.edit_index_entry(TRANSLATION, drop_ja)
+        self.edit_index_entry(TRANSLATION.removesuffix("-en"), lambda e: e["languages"].remove("ja"))
         self.assertNotIn("ja", self.index_entry(TRANSLATION)["title"])
         rc, out = self.lint()
         self.assertEqual(rc, 0, out)

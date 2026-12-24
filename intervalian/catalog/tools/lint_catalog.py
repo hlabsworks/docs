@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Validate the Intervalian public catalog (index.json + entries/*.json).
 
-main pushes publish this directory live, and the app's CatalogIndex.fromJson
-rejects the WHOLE index when a single entry is malformed. This lint mirrors
-the app's own parsers so a bad entry is caught before it is pushed:
+main pushes publish this directory live. Apps up to 1.0.25 reject the WHOLE
+index when a single entry is malformed; later ones drop that entry. This lint
+mirrors the app's own parsers so a bad entry is caught before it is pushed:
 
   lib/domain/entities/catalog_index.dart        top-level index fields
   lib/domain/entities/catalog_entry.dart        per-entry index fields
@@ -43,12 +43,8 @@ RELEASED_APP_SCHEMA_VERSION = 16
 
 # HttpCatalogGateway.maxIndexBytes / maxEntryBytes. The app rejects a body
 # strictly larger than the limit; the WARN threshold leaves headroom.
-#
-# index.json is served minified (minify_index.py, run by the deploy job), so
-# its limit is checked against those bytes, not this repository's
-# pretty-printed file. The binding limit is the OLDEST app still installed,
-# which refuses anything over 512 KiB; 1.0.34 and later accept 1 MiB. Raise
-# this only once no app below 1.0.34 is worth supporting.
+# MAX_INDEX_BYTES stays at 512 KiB although newer apps accept 1 MiB: 1.0.33
+# and earlier refuse anything larger and would show no catalog at all.
 MAX_INDEX_BYTES = 512 * 1024
 MAX_ENTRY_BYTES = 256 * 1024
 WARN_RATIO = 0.75
@@ -248,34 +244,36 @@ def _reject_constant(name):
     raise ValueError(f"non-standard JSON constant {name}")
 
 
-def load_json(path: Path, label: str, max_bytes, report: Report):
+def check_size(label: str, size: int, max_bytes: int, report: Report, note: str = "") -> None:
+    if size > max_bytes:
+        report.error(
+            label,
+            "size-limit",
+            f"{size} bytes{note} exceeds the app's {max_bytes}-byte limit; "
+            "the app refuses to load it",
+        )
+    elif size > max_bytes * WARN_RATIO:
+        report.warn(
+            label,
+            "size-limit",
+            f"{size} bytes{note} is over {int(WARN_RATIO * 100)}% of the app's "
+            f"{max_bytes}-byte limit",
+        )
+
+
+def load_json(path: Path, label: str, max_bytes: int | None, report: Report):
     """Reads like the app does: size limit, strict UTF-8, strict JSON.
 
-    [max_bytes] is None for a file the app never fetches the way it is stored
-    here — index.json, whose published size is checked by
-    [check_published_index_size] instead.
+    `max_bytes` is None when the app never fetches the file as it is stored
+    here, so its size on disk says nothing (index.json, see lint_index).
     """
     try:
         raw = path.read_bytes()
     except OSError as exc:
         report.error(label, "read", f"cannot read file: {exc}")
         return None
-    if max_bytes is None:
-        pass
-    elif len(raw) > max_bytes:
-        report.error(
-            label,
-            "size-limit",
-            f"{len(raw)} bytes exceeds the app's {max_bytes}-byte limit; "
-            "the app refuses to load it",
-        )
-    elif len(raw) > max_bytes * WARN_RATIO:
-        report.warn(
-            label,
-            "size-limit",
-            f"{len(raw)} bytes is over {int(WARN_RATIO * 100)}% of the app's "
-            f"{max_bytes}-byte limit",
-        )
+    if max_bytes is not None:
+        check_size(label, len(raw), max_bytes, report)
     try:
         text = raw.decode("utf-8")
     except UnicodeDecodeError as exc:
@@ -471,26 +469,6 @@ def parse_index_entry(raw, position: int, report: Report):
     }
 
 
-def check_published_index_size(data, report: Report) -> None:
-    """The index's size as GitHub Pages serves it (minified), against the
-    limit of the oldest app still installed (see MAX_INDEX_BYTES)."""
-    size = len(minified(data))
-    if size > MAX_INDEX_BYTES:
-        report.error(
-            "index.json",
-            "size-limit",
-            f"{size} minified bytes exceeds the {MAX_INDEX_BYTES}-byte limit "
-            "of apps before 1.0.34; they refuse to load the whole catalog",
-        )
-    elif size > MAX_INDEX_BYTES * WARN_RATIO:
-        report.warn(
-            "index.json",
-            "size-limit",
-            f"{size} minified bytes is over {int(WARN_RATIO * 100)}% of the "
-            f"{MAX_INDEX_BYTES}-byte limit of apps before 1.0.34",
-        )
-
-
 def lint_index(root: Path, report: Report):
     path = root / "index.json"
     if not path.is_file():
@@ -502,7 +480,13 @@ def lint_index(root: Path, report: Report):
     if not isinstance(data, dict):
         report.error("index.json", "index-field", "top-level value is not an object")
         return None
-    check_published_index_size(data, report)
+    # The deploy job publishes the minified form, so that is what the app fetches.
+    try:
+        published = minified(data)
+    except ValueError as exc:
+        report.error("index.json", "json", f"cannot be published: {exc}")
+        return None
+    check_size("index.json", len(published), MAX_INDEX_BYTES, report, note=" as published (minified)")
 
     version = data.get("catalogVersion")
     if not is_int(version):

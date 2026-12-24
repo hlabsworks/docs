@@ -164,6 +164,19 @@ class IndexFileTest(LintCase):
             "NaN",
         )
 
+    def test_index_that_cannot_be_published_is_reported(self):
+        # Valid JSON as stored, but minify_index.py cannot write it back out.
+        raw = (self.root / "index.json").read_text(encoding="utf-8")
+        for value in ('"\\ud83d"', "1e999"):
+            with self.subTest(value=value):
+                self.red_green(
+                    lambda: (self.root / "index.json").write_text(
+                        raw.replace('"catalogVersion"', f'"note": {value}, "catalogVersion"', 1), encoding="utf-8"
+                    ),
+                    "json",
+                    "cannot be published",
+                )
+
     def test_index_top_level_not_object(self):
         self.red_green(lambda: self.save_index([]), "index-field", "top-level")
 
@@ -452,33 +465,21 @@ class IndexCrossReferenceTest(LintCase):
 
         self.red_green(mutate, "size-limit", "index.json")
 
-    def published_index_bytes(self):
-        return len(minify_index.minified(self.index()))
-
     def test_index_over_75_percent_only_warns(self):
-        # Pad to ~80% of the limit from whatever the index publishes as now.
-        padding = int(512 * 1024 * 0.8) - self.published_index_bytes()
-        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * padding))
+        published = len(minify_index.minified(self.index()))
+        # Halfway between the WARN threshold (or today's size, once past it) and the limit.
+        target = (max(published, int(512 * 1024 * 0.75)) + 512 * 1024) // 2
+        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * (target - published)))
         rc, out = self.lint()
         self.assertEqual(rc, 0, out)
         self.assertRegex(out, r"WARN index\.json: \[size-limit\]")
 
-    def test_an_index_only_over_the_limit_when_pretty_printed_is_no_error(self):
-        # Pages serves the minified index, so the indentation and line breaks
-        # this repository keeps for reviewable diffs must not count against
-        # the app's limit.
-        padding = (
-            512 * 1024
-            + 2048  # clear of the limit even after the replaced value is gone
-            - (self.root / "index.json").stat().st_size
-            + len(self.index_entry(STANDALONE)["description"]["en"])
-        )
-        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * padding))
-        self.assertGreater((self.root / "index.json").stat().st_size, 512 * 1024)
-        self.assertLess(self.published_index_bytes(), 512 * 1024)
+    def test_indentation_does_not_count_towards_the_index_limit(self):
+        path = self.root / "index.json"
+        path.write_text(json.dumps(self.index(), ensure_ascii=False, indent=64), encoding="utf-8")
+        self.assertGreater(path.stat().st_size, 512 * 1024)
         rc, out = self.lint()
-        self.assertEqual(rc, 0, out)
-        self.assertNotRegex(out, r"ERROR index\.json: \[size-limit\]")
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
 
     def test_entry_over_size_limit(self):
         def mutate():
@@ -1312,52 +1313,55 @@ class KcalEstimateTest(LintCase):
 
 
 class MinifyIndexTest(LintCase):
-    """minify_index.py: what GitHub Pages actually serves."""
-
-    MINIFY = TOOLS_DIR / "minify_index.py"
-
-    def run_minify(self):
-        proc = subprocess.run(
-            [sys.executable, "-B", str(self.MINIFY), str(self.root)],
+    def run_minify(self, *args):
+        return subprocess.run(
+            [sys.executable, "-B", str(TOOLS_DIR / "minify_index.py"), *args],
             capture_output=True,
             text=True,
             encoding="utf-8",
         )
-        self.assertEqual(proc.stderr, "", "minify_index wrote to stderr (crash?)")
-        self.assertEqual(proc.returncode, 0, proc.stdout)
-        return proc.stdout
 
-    def test_minified_has_no_indentation_or_line_breaks(self):
+    def test_no_whitespace_is_left_outside_strings(self):
+        text = minify_index.minified(self.index()).decode("utf-8")
+        self.assertNotRegex(re.sub(r'"(?:[^"\\]|\\.)*"', '""', text), r"\s")
+
+    def test_content_is_unchanged_and_text_stays_utf8(self):
         data = self.index()
-        out = minify_index.minified(data).decode("utf-8")
-        pretty = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-        self.assertNotIn("\n", out)
-        self.assertNotIn('",  ', out)
-        self.assertLess(len(out.encode("utf-8")), len(pretty))
+        text = minify_index.minified(data).decode("utf-8")
+        self.assertEqual(json.loads(text), data)
+        self.assertNotIn("\\u", text)
 
-    def test_minified_keeps_the_same_json_and_raw_utf8(self):
-        data = self.index()
-        self.assertEqual(json.loads(minify_index.minified(data).decode("utf-8")), data)
-        self.assertNotIn("\\u", minify_index.minified(data).decode("utf-8"))
-
-    def test_cli_rewrites_only_the_index_and_matches_the_linted_size(self):
-        entries_before = {p.name: p.read_bytes() for p in (self.root / "entries").iterdir()}
+    def test_cli_rewrites_only_the_index_and_it_still_lints_clean(self):
+        entries = {p.name: p.read_bytes() for p in (self.root / "entries").iterdir()}
         expected = minify_index.minified(self.index())
-        out = self.run_minify()
+        proc = self.run_minify(str(self.root))
+        self.assertEqual((proc.returncode, proc.stderr), (0, ""), proc.stdout)
+        self.assertIn(f"-> {len(expected)} bytes", proc.stdout)
         self.assertEqual((self.root / "index.json").read_bytes(), expected)
-        self.assertEqual({p.name: p.read_bytes() for p in (self.root / "entries").iterdir()}, entries_before)
-        self.assertIn(f"-> {len(expected)} bytes", out)
-
-    def test_minifying_twice_changes_nothing(self):
-        self.run_minify()
-        once = (self.root / "index.json").read_bytes()
-        self.run_minify()
-        self.assertEqual((self.root / "index.json").read_bytes(), once)
-
-    def test_the_published_index_still_lints_clean(self):
-        self.run_minify()
+        self.assertEqual({p.name: p.read_bytes() for p in (self.root / "entries").iterdir()}, entries)
         rc, out = self.lint()
         self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    def test_deploy_job_minifies_before_uploading(self):
+        workflow = (TOOLS_DIR.parents[2] / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        deploy = workflow[workflow.index("\n  deploy:\n") :]
+        self.assertRegex(
+            deploy,
+            r"(?ms)^ +run: python3 -B intervalian/catalog/tools/minify_index\.py intervalian/catalog/v1$"
+            r".*^ +- uses: actions/upload-pages-artifact@",
+        )
+
+    def test_cli_without_a_directory_is_refused(self):
+        proc = self.run_minify()
+        self.assertEqual(proc.returncode, 2, proc.stdout)
+        self.assertIn("usage:", proc.stderr)
+
+    def test_cli_leaves_an_unparseable_index_untouched(self):
+        path = self.root / "index.json"
+        path.write_text('{"entries": [', encoding="utf-8")
+        proc = self.run_minify(str(self.root))
+        self.assertNotEqual(proc.returncode, 0)
+        self.assertEqual(path.read_text(encoding="utf-8"), '{"entries": [')
 
 
 class PoseIdsFileTest(LintCase):

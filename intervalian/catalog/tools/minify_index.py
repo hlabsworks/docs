@@ -1,42 +1,44 @@
 #!/usr/bin/env python3
-"""Rewrite index.json without indentation or line breaks, for publishing.
+"""Rewrite a catalog's index.json in place without indentation or line breaks.
 
-This repository keeps index.json pretty-printed so its diffs stay reviewable;
-GitHub Pages serves the minified form, which is ~23% smaller. The deploy job
-runs this on its own checkout (.github/workflows/pages.yml) — never on the
-repository itself.
+The deploy job (.github/workflows/pages.yml) runs this on its own checkout
+right before publishing. The repository's index.json stays pretty-printed so
+its diffs can be reviewed, which is why the directory has no default: a bare
+run must not rewrite the tracked file.
 
-The app's size limit applies to the bytes it fetches, so lint_catalog.py
-measures `minified()` from here instead of the file on disk: one
-implementation, not two that can silently drift apart.
+lint_catalog.py applies the app's size limit to `minified()`, so the lint and
+the deploy job agree on the published size.
 
 Usage (stdlib only, Python 3.9+):
-  python3 intervalian/catalog/tools/minify_index.py [intervalian/catalog/v1]
-
-Exit 0 = rewritten.
+  python3 intervalian/catalog/tools/minify_index.py path/to/v1
 """
+import argparse
 import json
 import sys
 from pathlib import Path
 
-DEFAULT_ROOT = "intervalian/catalog/v1"
-
 
 def minified(data) -> bytes:
-    """index.json's published bytes: no indentation, no line breaks, and the
-    text kept as UTF-8 — escaping it to \\uXXXX would make every Japanese
-    character 6 bytes instead of 3 and undo the saving."""
-    return json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    """`ensure_ascii=False` keeps the text as UTF-8: a \\uXXXX escape takes 6
+    bytes where a Japanese character takes 3.
+
+    Raises ValueError for data that cannot be written as strict JSON in UTF-8
+    (a lone surrogate, a number that overflowed to infinity).
+    """
+    text = json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
+    return text.encode("utf-8")
 
 
-def main(argv) -> int:
-    path = Path(argv[1] if len(argv) > 1 else DEFAULT_ROOT) / "index.json"
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description="Rewrite index.json without indentation or line breaks.")
+    parser.add_argument("root", type=Path, help="catalog directory holding index.json; the file is overwritten")
+    path = parser.parse_args(argv).root / "index.json"
     before = path.read_bytes()
     after = minified(json.loads(before.decode("utf-8")))
     path.write_bytes(after)
-    print(f"minify_index: {path} {len(before)} -> {len(after)} bytes")
+    print(f"{path}: {len(before)} -> {len(after)} bytes")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    sys.exit(main())

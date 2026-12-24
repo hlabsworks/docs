@@ -1,7 +1,7 @@
 # Intervalian カタログ lint
 
 `intervalian/catalog/v1/`(index.json + entries/*.json)をアプリが読めるかどうかを、公開前に機械的に確認するツール。
-アプリは index の1件が不正だと index 全体を読み込めない。公開前に必ず実行すること(公開の流れは下の「公開の流れ」を参照)。
+1.0.25 以前のアプリは index の 1 件が不正だと index 全体を読み込めず、1.0.26 以降はその 1 件が一覧から消える。公開前に必ず実行すること(公開の流れは下の「公開の流れ」を参照)。
 
 標準ライブラリのみの Python 3(3.9 以上)。外部依存・ネットワークアクセスなし。
 
@@ -12,7 +12,6 @@
 ```sh
 python3 -B intervalian/catalog/tools/lint_catalog.py            # 既定は intervalian/catalog/v1
 python3 -B intervalian/catalog/tools/lint_catalog.py --root path/to/v1
-python3 -B intervalian/catalog/tools/minify_index.py            # 公開形(字下げ・改行なし)に書き換える
 python3 -B -m unittest discover -s intervalian/catalog/tools -p 'test_*.py' -v
 ```
 
@@ -32,15 +31,13 @@ ERROR(ビルド失敗):
 - 翻訳版(`translationOf` あり)と元エントリの `category` / `level` が一致すること(`translation-metadata`)
 - `entryPath`: 相対パス、`..`・スキーム・`//`・`%` 等を含まない、`entries/` 配下の実在ファイル(大文字小文字も一致)(`entry-path`)
 - routine: `menuEntryIds` が実在する menu の id だけを指し、`menuCount` と件数が一致(`menu-entry-ids`, `routine-refs-menus`, `menu-count`)
-- サイズ: index は**公開される圧縮後**のバイト数(`minify_index.py` の出力。リポジトリの字下げ付きファイルはアプリが取りに来ない)が 512 KiB、各 entry はファイルそのものが 256 KiB を超えない(75% 超は WARN)(`size-limit`)。index の 512 KiB は 1.0.34 より前のアプリの上限で、1.0.34 以降のアプリは 1 MiB まで受け付ける
+- サイズ: index は公開される形(字下げ・改行なし)で 512 KiB、各 entry はファイルそのもので 256 KiB を超えない(75% 超は WARN)(`size-limit`)。理由は下の「index.json のサイズ」
 - entry ファイル: `schemaVersion` が整数で index の `minSchemaVersion` 以下(`schema-version`)。menu / routine / segment の必須項目と型はアプリの `BackupDocumentParser` と同じ(`menu-field`, `segment-field`, `routine-field`, `routine-items`)
 - segment: id が menu 内で一意、`orderIndex` が 0 からの連番、`durationSeconds` が正の整数、`type` が 1(work)か 2(rest)(`segment-id`, `order-index`, `duration`, `segment-type`)
 - 図解: work の `illustrationId` が `known-pose-ids.txt` に存在(キー欠落は ERROR、`"illustrationId": null` を明示した work は図なしとして許可)、rest には付けない(`illustration-id`, `illustration-on-rest`)
 - id の一意性: segment / menu / routine / routine item の id がカタログ全体で重複しない(`translationOf` で結ばれた翻訳版どうしは同じ id を共有してよい)(`duplicate-*-id`)
 - 全言語化(2026-12-19): index エントリの `languages`(宣言するロケールの配列。既知のロケールだけ、重複なし、各ロケールの `title` が必須。翻訳版と元エントリで同じ配列)(`languages`, `translation-metadata`)。entry 文書の menu / segment / routine の `names`、menu の `descriptions`(注意書きを含まない本文)と `caution` は `{ロケール: 文}` の形で、空文字・未知のロケール・100 文字超の名前は不可(`locale-map`)。`caution` を付けるなら `descriptions` も必須(新しいアプリは `descriptions` + `caution` を組み立てて表示するので、注意書き入りの `description` に足すと二重になる)(`caution-without-descriptions`)。index が `languages` を宣言しているエントリでは、routine・全 menu・全 segment の `names` と、`caution` を持つ menu の `caution` が宣言した全ロケールを持つこと(`names-locale`)。segment の `ttsLang` は `en` / `en-GB` のような言語タグ(`tts-lang`)。文字列の `name` / `description` は旧アプリ向けにそのまま残す(`minSchemaVersion` は上げない)
 - 2026-12-23 時点で全 170 エントリが `languages` 18 ロケールと 18 ロケールの `title`、全 menu / segment / routine が 18 ロケールの `names`、全 menu が `descriptions`(ja / en のみ。説明文の 18 言語化は未実施)を持つ。
-- index.json の公開形(2026-12-25 実測): リポジトリでは字下げ付き 394,733 バイト(約 395 KB)、公開されるのは `minify_index.py` が字下げと改行を落とした 303,619 バイト(約 304 KB)で、1.0.34 より前のアプリの上限 512 KiB の 58%。圧縮は deploy job が自分の checkout に対して行うので(`.github/workflows/pages.yml`)、リポジトリの index.json は読める形のまま残り、PR の diff も読める。
-- 増やせる量: 圧縮後 1 エントリ平均 1,786 バイト = 日英 1 組で約 3.6 KB。WARN(上限の 75%)まで約 25 組、上限まで約 62 組。**アプリ側の上限を 1 MiB にしても `MAX_INDEX_BYTES` は 512 KiB のまま**にすること: 上限を上げたのは 1.0.34 以降で、公開済みのアプリは 512 KiB を超えた時点でカタログ一覧を一切開けなくなる(一部が欠けるのではなく全体が `malformed`)。1 MiB に上げてよいのは 1.0.34 より前を切り捨ててよくなってから(そのときの余裕は約 209 組)。それより先に上限へ近づいたら、index から `description` を外す(アプリは詳細画面で entry 文書から読む)などの縮小を先に行う。
 - `estimatedSeconds`: アプリの所要時間計算(準備 + sets × segment 合計 + (sets-1) × セット間休憩 + クールダウン、routine は各 item の `setsOverride ?? sets` で合算)と一致。routine は構成 menu エントリの合計とも一致(`estimated-seconds`)
 - `estimatedKcalMin` / `estimatedKcalMax`(任意。index エントリと menu オブジェクトの両方): 片方だけ、整数でない、`min <= 0`、`min > max`、`max > 100000` のどれかなら ERROR(`kcal-range`。アプリの `CatalogEntry.fromJson` / `BackupDocumentParser.parseMenu` / `KcalEstimate.tryFrom` は条件を満たさないペアを黙って無視するので、書いたつもりで表示されない事故を防ぐ)。menu エントリの index のペアは文書の menu のペアと一致、routine エントリの index のペアは各 item の menu のペアの合計(`setsOverride` があれば `setsOverride / sets` 倍し、四捨五入・下限 1。アプリの `KcalEstimate.scaled` と同じ)と一致し、どれか 1 つでも menu にペアがなければ routine にも付けない(`kcal-mismatch`)。翻訳版は元エントリと同じペア(`translation-metadata`)
 - routine 内の menu が単体エントリと同内容(name・id・日時以外。`names` / `descriptions` / `caution` / `ttsLang` も比較する)(`inline-menu-mismatch`, `routine-menu-mismatch`)。item を順に `menuEntryIds` と突き合わせる。第 3 弾(2026-12-18)からは、単体エントリではない menu(メニュー間の休憩や最後の長休憩。休憩 1 セグメントだけの小メニュー)を routine 文書に埋め込んでよく、同じ埋め込み menu を複数の item から参照してもよい。そうした menu は `menuEntryIds` に載せず、lint は `inline-only-menu` の WARN を出すだけ。ただし、埋め込み専用 menu に work セグメントがあれば ERROR(`inline-only-menu`。運動の中身を持つ menu は単体エントリにする)。埋め込み menu がどれかの単体エントリと同内容なら `menuEntryIds` に載せるべきなので ERROR(`routine-menu-mismatch`)。`estimatedSeconds` の突き合わせ(`estimated-seconds`)には埋め込み専用 menu の時間も含める
@@ -91,8 +88,22 @@ git show origin/main:lib/core/illustrations/pose_art_data.dart | grep -o "^    i
 GitHub Pages は Actions 経由でデプロイされる(`.github/workflows/pages.yml`)。
 
 1. main に push すると、まず `catalog-lint` ジョブ(このツールの lint とテスト)が走る。
-2. lint が通ったときだけ `deploy` ジョブが動く。まず `minify_index.py` が index.json から字下げと改行を落とし(ジョブ自身の checkout だけ。リポジトリのファイルは変わらない)、そのうえでリポジトリ全体(`.git` / `.github` / ドットファイルを除く)を公開する。
+2. lint が通ったときだけ `deploy` ジョブが動く。index.json から字下げと改行を除き(`minify_index.py`。次の節)、リポジトリ全体(`.git` / `.github` / ドットファイルを除く)を公開する。
 3. **lint が失敗すると、カタログ以外(offlink / ecoloop / intervalist のマニュアル等)を含めて、その push は一切公開されない。** 直前の公開版がそのまま残るので、lint を直して再度 push するまで更新は反映されない(意図した動作)。
 4. 実行状況は GitHub の Actions タブ(workflow 名 `pages`)で確認する。失敗したジョブのログに `ERROR <ファイル>: [ルール名] ...` が出る。
 5. pull request ではカタログ関連のファイルを変更したときだけ lint が走り、デプロイはされない。
 6. 手動で再デプロイしたいときは Actions タブから `pages` を `Run workflow` で実行する(main で実行すること)。
+
+## index.json のサイズ
+
+2026-12-25 の実測(170 エントリ):
+
+| | バイト数 |
+|---|---|
+| リポジトリのファイル(字下げ・改行あり) | 394,733 |
+| 公開されるファイル(字下げ・改行なし) | 303,619(1 エントリ平均 1,786) |
+
+- **字下げと改行は公開の直前にだけ除く。** `deploy` ジョブが、自分で取り出したコピーに `minify_index.py` を実行する。リポジトリのファイルまで 1 行にすると、差分が読めなくなり、index.json を変える PR どうしが必ず衝突する。
+- **上限は公開済みのアプリで決まる。** 1.0.33 以前のアプリは 512 KiB を超える index.json を拒否し、カタログを 1 件も表示できない。アプリの上限(`HttpCatalogGateway.maxIndexBytes`)を 1 MiB に上げても、効くのはその変更を含む版だけなので、lint の `MAX_INDEX_BYTES` は 512 KiB のままにする。上げるのは、1.0.33 以前のアプリでカタログが開けなくなってもよいと決めてから。
+- **余裕**: 日英 1 組で約 3.6 KB 増える(全エントリの平均 × 2)。WARN(75%)まで約 25 組、上限まで約 61 組。
+- **`description` は index から外せない。** アプリの `CatalogEntry.fromJson` の必須項目(`en` が必要)で、欠けたエントリは一覧に出ない(1.0.25 以前は一覧全体が出ない)。

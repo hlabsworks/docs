@@ -949,12 +949,51 @@ class WarningTest(LintCase):
         self.assertEqual(len(lines), 1, out)
         self.assertIn("arrow in ja;", lines[0])
 
-    def test_arrows_outside_spoken_names_do_not_warn(self):
+    def test_arrow_in_a_step_description_warns_until_it_is_removed(self):
+        def mutate(menu, seg_type):
+            next(s for s in menu["segments"] if s["type"] == seg_type)["description"] = "A→B"
+
+        for seg_type in (lint_catalog.SEGMENT_WORK, lint_catalog.SEGMENT_REST):
+            with self.subTest(type=seg_type):
+                # A step description must match between a menu entry and its copy inside a routine.
+                self.edit_entry(STANDALONE, lambda d, t=seg_type: mutate(d["menu"], t))
+                self.edit_entry(ROUTINE, lambda d, t=seg_type: mutate(d["menus"][0], t))
+                out = self.lint_without_errors()
+                for entry_id in (STANDALONE, ROUTINE):
+                    lines = self.arrow_lines(out, entry_id)
+                    self.assertEqual(len(lines), 1, out)
+                    self.assertIn("arrow in description;", lines[0])
+                self.restore()
+                out = self.lint_without_errors()
+                self.assertEqual(self.arrow_lines(out, STANDALONE) + self.arrow_lines(out, ROUTINE), [], out)
+
+    def test_arrows_in_a_step_name_and_its_description_share_one_line(self):
+        self.edit_entry(SINGLE, lambda d: d["menu"]["segments"][0].update(name="上り→下り", description="坂→平地"))
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, SINGLE)
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("segment cat-satpm-m1-s1: arrow in name, description;", lines[0])
+        # The locales of the name are listed before the description.
+        self.edit_entry(SINGLE, lambda d: d["menu"]["segments"][0]["names"].update(en="Up → Down"))
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, SINGLE)
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("segment cat-satpm-m1-s1: arrow in name, en, description;", lines[0])
+
+    def test_arrow_in_a_step_description_of_an_english_twin_warns(self):
+        # No other rule compares the step descriptions of a menu and its -en twin.
+        self.edit_entry("balance-8-en", lambda d: d["menu"]["segments"][-1].update(description="A→B"))
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, "balance-8-en")
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("arrow in description;", lines[0])
+
+    def test_arrows_outside_spoken_text_do_not_warn(self):
         def mutate_menu(d):
             menu = d["menu"]
             menu["description"] = "A→B"
             menu["descriptions"]["ja"] = "A→B"
-            menu["segments"][0]["description"] = "A→B"
+            menu["caution"] = {code: "A→B" for code in menu["names"]}
 
         def mutate_routine(d):
             d["routine"]["name"] = "A→B"

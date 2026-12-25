@@ -58,7 +58,7 @@ WARN(ビルドは失敗しない):
 
 - 任意の整数 2 項目 `estimatedKcalMin` / `estimatedKcalMax` を、index エントリと、entry 文書の `menu`(routine なら `menus[]` の各要素)に付ける。index では `estimatedSeconds` の直後、menu では `description` の直後(説明がなければ `name` の直後)に置く。
 - アプリが受け付けるのは、2 つとも整数で `0 < min <= max <= 100000` のときだけ。外れたペアは無視される(lint は `kcal-range` の ERROR にする)。アプリは説明文から kcal を読み取らない。
-- routine のペアは、その routine に入る menu(休憩だけの埋め込み menu を含む)のすべてがペアを持つときだけ付ける。合計は各 item の menu のペアの和で、1 つでも欠ければ routine には付けない。そのため第 3 弾の `routine-*`(休憩だけの合間 menu にはペアを付けない)は routine 側にペアがなく、中の運動 menu だけが持つ。付けるのは運動のエントリ(hiit / strength / cardio / stretch / sports と、category なしの fatburn 系)だけで、勉強・生活・音楽・健康のエントリには付けない(`kcal-category` の WARN)。
+- routine のペアは、その routine に入る menu のペアの和(各 item の menu のペアを `setsOverride / sets` で按分)。ペアを持たない menu(休憩だけの合間 menu など)は 0 として数え、ペアを持つ menu が 1 つもない routine にだけ付けない(アプリの `RoutineKcalCalculator` と同じ規則。2026-12-22 のオーナー決定で、それまでの「全 menu にペアがあるときだけ」から改めた)。付けるのは運動のエントリ(hiit / strength / cardio / stretch / sports と、category なしの fatburn 系)だけで、勉強・生活・音楽・健康の menu には付けない(`kcal-category` の WARN。routine の category は中の menu から導いたペアに影響しないので検査しない)。
 - 説明文に kcal を書かない(`kcal-in-text`)。古いシリーズ(bike-training-30min、mon〜sun の週間メニュー、belly-fat-burn とそれぞれの warmup / main1 / main2 / stretch、`-en` 版)は説明の末尾に「消費カロリー目安: 約A〜Bkcal」「Approx. calories: A-B kcal」と書いていたが、2026-12-21 に構造化 2 項目へ移し、文は説明から取り除いた。古いシリーズの値は当時の作者が書いた幅をそのまま使っている。
 - 新しいエントリの値の出し方: `kcal/分 = MET × 3.5 × 体重(kg) / 200`。min は体重 50 kg、max は体重 70 kg で計算し、20 以上の値は 5 の倍数に丸める。運動と休憩の秒数は、繰り返しを展開した segment から数える(準備・クールダウン・セット間休憩は休憩側)。
   - MET: hiit 10(タバタは 12)/ 筋トレのサーキット 8 / 有酸素のインターバルウォーキング 4.3(休憩側のゆっくり歩きは 3.0)/ インターバル走 9.8(休憩側のジョグは 6.0)/ ストレッチ 2.3(チェアヨガは 2.0)。

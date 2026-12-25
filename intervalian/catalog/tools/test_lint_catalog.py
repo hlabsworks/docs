@@ -1249,14 +1249,26 @@ class KcalEstimateTest(LintCase):
 
         self.red_green(mutate, "kcal-mismatch", "None")
 
-    def test_routine_with_a_pairless_menu_must_have_no_pair(self):
-        # batch-3 routines embed rest-only gap menus without a pair
+    def test_routine_with_a_pairless_gap_menu_sums_the_others(self):
+        # batch-3 routines embed rest-only gap menus without a pair; those count as 0
         routine = self.index_entry("routine-morning-full")
+        parts = [self.index_entry(part) for part in ("morning-mobility-6", "hiit-20min", "neck-shoulder-stretch")]
+        self.assertEqual(routine["estimatedKcalMin"], sum(p["estimatedKcalMin"] for p in parts))
+        self.assertEqual(routine["estimatedKcalMax"], sum(p["estimatedKcalMax"] for p in parts))
+
+        def drop(e):
+            e.pop("estimatedKcalMin")
+            e.pop("estimatedKcalMax")
+
+        self.red_green(lambda: self.edit_index_entry("routine-morning-full", drop), "kcal-mismatch", "routine-morning-full")
+
+    def test_routine_whose_menus_all_lack_a_pair_has_none(self):
+        routine = self.index_entry("routine-study-full")
         self.assertNotIn("estimatedKcalMin", routine)
         self.red_green(
-            lambda: self.edit_index_entry("routine-morning-full", lambda e: e.update(estimatedKcalMin=1, estimatedKcalMax=2)),
+            lambda: self.edit_index_entry("routine-study-full", lambda e: e.update(estimatedKcalMin=1, estimatedKcalMax=2)),
             "kcal-mismatch",
-            "routine-morning-full",
+            "routine-study-full",
         )
 
     def test_translation_with_a_different_pair_fails(self):
@@ -1307,6 +1319,10 @@ class KcalEstimateTest(LintCase):
             "by_id": {"m": menu},
             "routine": {"items": [{"menuId": "m", "setsOverride": 2}, {"menuId": "m", "setsOverride": None}]},
         }
+        self.assertEqual(lint_catalog.expected_routine_kcal(doc), (60, 90))
+        gap = {"sets": 1, "estimatedKcal": None}
+        doc["by_id"]["gap"] = gap
+        doc["routine"]["items"].append({"menuId": "gap", "setsOverride": None})
         self.assertEqual(lint_catalog.expected_routine_kcal(doc), (60, 90))
         menu["estimatedKcal"] = None
         self.assertIsNone(lint_catalog.expected_routine_kcal(doc))

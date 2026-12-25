@@ -5857,6 +5857,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 2100,
+      "estimatedKcalMin": 149,
+      "estimatedKcalMax": 203,
       "menuCount": 3,
       "menuEntryIds": [
         "morning-mobility-6",
@@ -5922,6 +5924,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 2100,
+      "estimatedKcalMin": 149,
+      "estimatedKcalMax": 203,
       "menuCount": 3,
       "menuEntryIds": [
         "morning-mobility-6-en",
@@ -6115,6 +6119,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 3240,
+      "estimatedKcalMin": 294,
+      "estimatedKcalMax": 414,
       "menuCount": 3,
       "menuEntryIds": [
         "running-drills-15",
@@ -6180,6 +6186,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 3240,
+      "estimatedKcalMin": 294,
+      "estimatedKcalMax": 414,
       "menuCount": 3,
       "menuEntryIds": [
         "running-drills-15-en",
@@ -6247,6 +6255,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 800,
+      "estimatedKcalMin": 17,
+      "estimatedKcalMax": 25,
       "menuCount": 2,
       "menuEntryIds": [
         "sleep-stretch-10",
@@ -6311,6 +6321,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 800,
+      "estimatedKcalMin": 17,
+      "estimatedKcalMax": 25,
       "menuCount": 2,
       "menuEntryIds": [
         "sleep-stretch-10-en",
@@ -6377,6 +6389,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 3300,
+      "estimatedKcalMin": 140,
+      "estimatedKcalMax": 200,
       "menuCount": 3,
       "menuEntryIds": [
         "tidy-up-15",
@@ -6442,6 +6456,8 @@
       "author": "hlabsworks",
       "publishedAt": "2026-12-18",
       "estimatedSeconds": 3300,
+      "estimatedKcalMin": 140,
+      "estimatedKcalMax": 200,
       "menuCount": 3,
       "menuEntryIds": [
         "tidy-up-15-en",

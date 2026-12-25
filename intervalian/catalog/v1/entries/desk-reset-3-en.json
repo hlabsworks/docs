@@ -141,7 +141,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Clasp your hands behind you, open your chest, look up",
-        "illustrationId": "chest-stretch-doorway",
+        "illustrationId": null,
         "names": {
           "ja": "胸を開く",
           "en": "Chest opener",

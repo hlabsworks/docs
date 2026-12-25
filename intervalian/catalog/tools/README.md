@@ -45,6 +45,7 @@ ERROR(ビルド失敗):
 WARN(ビルドは失敗しない):
 
 - 日本語エントリの work segment の `description` が 40 文字超(実行画面で 2 行に収まらず切れる)(`ja-description-length`)
+- menu / segment の `name` と `names`(全ロケール。routine 文書に埋め込んだ menu も含む)に矢印(U+2190〜U+21FF の → ← ⇒ など)がある(`arrow-in-name`。アプリは名前を読み上げ、日本語の音声は「→」を「やじるし」と読む。routine 自体の名前、index の title、説明文は対象外)
 - title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`。題名に数字が複数あれば最後のものを見る。「3分×6ラウンド」のように × が続く数字はラウンド長なので見ない。単位は 分 / 分钟 / 分鐘 / min / นาที / မိနစ် を読む)
 - `estimatedKcalMin` / `estimatedKcalMax` を持つエントリの `category` が `hiit` / `strength` / `cardio` / `stretch` 以外(`kcal-category`)
 - エントリの `description` / `descriptions`(index と文書の両方)に `kcal` や `消費カロリー` が残っている(`kcal-in-text`。数値は専用の 2 項目だけに置く)
@@ -58,7 +59,7 @@ WARN(ビルドは失敗しない):
 
 - 任意の整数 2 項目 `estimatedKcalMin` / `estimatedKcalMax` を、index エントリと、entry 文書の `menu`(routine なら `menus[]` の各要素)に付ける。index では `estimatedSeconds` の直後、menu では `description` の直後(説明がなければ `name` の直後)に置く。
 - アプリが受け付けるのは、2 つとも整数で `0 < min <= max <= 100000` のときだけ。外れたペアは無視される(lint は `kcal-range` の ERROR にする)。アプリは説明文から kcal を読み取らない。
-- routine のペアは、その routine に入る menu のペアの和(各 item の menu のペアを `setsOverride / sets` で按分)。ペアを持たない menu(休憩だけの合間 menu など)は 0 として数え、ペアを持つ menu が 1 つもない routine にだけ付けない(アプリの `RoutineKcalCalculator` と同じ規則。2026-12-22 のオーナー決定で、それまでの「全 menu にペアがあるときだけ」から改めた)。付けるのは運動のエントリ(hiit / strength / cardio / stretch / sports と、category なしの fatburn 系)だけで、勉強・生活・音楽・健康の menu には付けない(`kcal-category` の WARN。routine の category は中の menu から導いたペアに影響しないので検査しない)。
+- routine のペアは、その routine に入る menu のペアの和(各 item の menu のペアを `setsOverride / sets` で按分)。ペアを持たない menu(休憩だけの合間 menu など)は 0 として数え、ペアを持つ menu が 1 つもない routine にだけ付けない(アプリの `RoutineKcalCalculator` と同じ規則。それまでの「全 menu にペアがあるときだけ」から改めた)。付けるのは運動のエントリ(hiit / strength / cardio / stretch / sports と、category なしの fatburn 系)だけで、勉強・生活・音楽・健康の menu には付けない(`kcal-category` の WARN。routine の category は中の menu から導いたペアに影響しないので検査しない)。
 - 説明文に kcal を書かない(`kcal-in-text`)。古いシリーズ(bike-training-30min、mon〜sun の週間メニュー、belly-fat-burn とそれぞれの warmup / main1 / main2 / stretch、`-en` 版)は説明の末尾に「消費カロリー目安: 約A〜Bkcal」「Approx. calories: A-B kcal」と書いていたが、2026-12-21 に構造化 2 項目へ移し、文は説明から取り除いた。古いシリーズの値は当時の作者が書いた幅をそのまま使っている。
 - 新しいエントリの値の出し方: `kcal/分 = MET × 3.5 × 体重(kg) / 200`。min は体重 50 kg、max は体重 70 kg で計算し、20 以上の値は 5 の倍数に丸める。運動と休憩の秒数は、繰り返しを展開した segment から数える(準備・クールダウン・セット間休憩は休憩側)。
   - MET: hiit 10(タバタは 12)/ 筋トレのサーキット 8 / 有酸素のインターバルウォーキング 4.3(休憩側のゆっくり歩きは 3.0)/ インターバル走 9.8(休憩側のジョグは 6.0)/ ストレッチ 2.3(チェアヨガは 2.0)。
@@ -101,8 +102,8 @@ GitHub Pages は Actions 経由でデプロイされる(`.github/workflows/pages
 
 | | バイト数 |
 |---|---|
-| リポジトリのファイル(字下げ・改行あり) | 437,110 |
-| 公開されるファイル(字下げ・改行なし) | 335,150(1 エントリ平均 1,764) |
+| リポジトリのファイル(字下げ・改行あり) | 437,606 |
+| 公開されるファイル(字下げ・改行なし) | 335,518(1 エントリ平均 1,766) |
 
 - **字下げと改行は公開の直前にだけ除く。** `deploy` ジョブが、自分で取り出したコピーに `minify_index.py` を実行する。リポジトリのファイルまで 1 行にすると、差分が読めなくなり、index.json を変える PR どうしが必ず衝突する。
 - **上限は公開済みのアプリで決まる。** 1.0.33 以前のアプリは 512 KiB を超える index.json を拒否し、カタログを 1 件も表示できない。アプリの上限(`HttpCatalogGateway.maxIndexBytes`)を 1 MiB に上げても、効くのはその変更を含む版だけなので、lint の `MAX_INDEX_BYTES` は 512 KiB のままにする。上げるのは、1.0.33 以前のアプリでカタログが開けなくなってもよいと決めてから。

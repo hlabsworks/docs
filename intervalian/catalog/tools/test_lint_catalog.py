@@ -885,6 +885,107 @@ class WarningTest(LintCase):
         self.edit_index_entry(SINGLE, lambda e: e.update(minSchemaVersion=newer))
         self.warn_only(r"WARN index\.json: \[min-schema-version\].*sat-pm-recovery")
 
+    def lint_without_errors(self):
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        return out
+
+    def arrow_lines(self, out, entry_id=None):
+        prefix = "WARN " if entry_id is None else f"WARN entries/{entry_id}.json: "
+        return [l for l in out.splitlines() if l.startswith(prefix) and "[arrow-in-name]" in l]
+
+    def test_arrow_in_a_rest_step_name_warns_until_it_is_removed(self):
+        # A step name must match between a menu entry and its copy inside a routine.
+        self.edit_entry(STANDALONE, lambda d: d["menu"]["segments"][1].update(name="次→腕回し"))
+        self.edit_entry(ROUTINE, lambda d: d["menus"][0]["segments"][1].update(name="次→腕回し"))
+        out = self.lint_without_errors()
+        for entry_id in (STANDALONE, ROUTINE):
+            self.assertEqual(len(self.arrow_lines(out, entry_id)), 1, out)
+        self.restore()
+        out = self.lint_without_errors()
+        self.assertEqual(self.arrow_lines(out, STANDALONE) + self.arrow_lines(out, ROUTINE), [], out)
+
+    def test_arrow_in_one_locale_of_a_step_name_names_that_locale(self):
+        for locale, arrow in (("ja", "→"), ("de", "←"), ("zh-Hant", "⇒")):
+            with self.subTest(locale=locale, arrow=arrow):
+                self.edit_entry(
+                    SINGLE, lambda d, k=locale, a=arrow: d["menu"]["segments"][0]["names"].update({k: f"A{a}B"})
+                )
+                out = self.lint_without_errors()
+                lines = self.arrow_lines(out, SINGLE)
+                self.assertEqual(len(lines), 1, out)
+                self.assertIn(f"arrow in {locale};", lines[0])
+                self.restore()
+
+    def test_arrows_are_reported_on_one_line_per_menu_and_per_step(self):
+        def mutate(d):
+            menu = d["menu"]
+            menu["name"] = "朝→夜"
+            menu["names"]["de"] = "Morgen → Abend"
+            menu["segments"][0]["name"] = "上り→下り"
+            menu["segments"][0]["names"]["en"] = "Up → Down"
+
+        self.edit_entry(SINGLE, mutate)
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, SINGLE)
+        self.assertEqual(len(lines), 2, out)
+        self.assertIn("menu cat-satpm-m1: arrow in name, de;", lines[0])
+        self.assertIn("segment cat-satpm-m1-s1: arrow in name, en;", lines[1])
+
+    def test_arrow_in_the_name_of_a_menu_embedded_in_a_routine_warns(self):
+        # Only the inline copy changes: a menu's name may differ from its standalone entry.
+        self.edit_entry(ROUTINE, lambda d: d["menus"][0].update(name="前半→後半"))
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, ROUTINE)
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("menu cat-tue-m0: arrow in name;", lines[0])
+        self.assertEqual(self.arrow_lines(out, STANDALONE), [], out)
+
+    def test_arrow_in_the_last_step_of_an_english_twin_warns(self):
+        # No other rule compares the names of a menu and its -en twin.
+        self.edit_entry("balance-8-en", lambda d: d["menu"]["segments"][-1]["names"].update(ja="A→B"))
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, "balance-8-en")
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("arrow in ja;", lines[0])
+
+    def test_arrows_outside_spoken_names_do_not_warn(self):
+        def mutate_menu(d):
+            menu = d["menu"]
+            menu["description"] = "A→B"
+            menu["descriptions"]["ja"] = "A→B"
+            menu["segments"][0]["description"] = "A→B"
+
+        def mutate_routine(d):
+            d["routine"]["name"] = "A→B"
+            d["routine"]["names"]["ja"] = "A→B"
+
+        def mutate_index(e):
+            e["title"].update(ja="A→B", en="A→B")
+            e["description"].update(ja="A→B", en="A→B")
+
+        before = self.arrow_lines(self.lint_without_errors())
+        self.edit_entry(SINGLE, mutate_menu)
+        self.edit_entry(ROUTINE, mutate_routine)
+        self.edit_index_entry(SINGLE, mutate_index)
+        self.assertEqual(self.arrow_lines(self.lint_without_errors()), before)
+        # A spoken name in the same file does add a line, so the silence above is not vacuous.
+        self.edit_entry(SINGLE, lambda d: d["menu"].update(name="A→B"))
+        self.assertEqual(len(self.arrow_lines(self.lint_without_errors())), len(before) + 1)
+
+    def test_arrow_check_is_limited_to_the_arrows_block(self):
+        def mutate(d):
+            segment = d["menu"]["segments"][0]
+            segment["name"] = "a \u2190 b"  # first code point of the block
+            # de: the last one; fr and es: the neighbours just outside it
+            segment["names"].update(de="a \u21ff b", fr="a \u218b b", es="a \u2200 b")
+
+        self.edit_entry(SINGLE, mutate)
+        out = self.lint_without_errors()
+        lines = self.arrow_lines(out, SINGLE)
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("arrow in name, de;", lines[0])
+
 
 class Batch3RoutineTest(LintCase):
     """Catalog batch 3 (2026-12-18): routines may embed break menus that are not

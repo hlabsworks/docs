@@ -1980,7 +1980,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "Clasp hands behind you, lift the chest, pull shoulders back",
-          "illustrationId": "chest-stretch-doorway",
+          "illustrationId": null,
           "names": {
             "ja": "胸を開く",
             "en": "Open the chest",

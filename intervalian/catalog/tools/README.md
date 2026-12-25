@@ -39,7 +39,7 @@ ERROR(ビルド失敗):
 - 全言語化(2026-12-19): index エントリの `languages`(宣言するロケールの配列。既知のロケールだけ、重複なし、各ロケールの `title` が必須。翻訳版と元エントリで同じ配列)(`languages`, `translation-metadata`)。entry 文書の menu / segment / routine の `names`、menu の `descriptions`(注意書きを含まない本文)と `caution` は `{ロケール: 文}` の形で、空文字・未知のロケール・100 文字超の名前は不可(`locale-map`)。`caution` を付けるなら `descriptions` も必須(新しいアプリは `descriptions` + `caution` を組み立てて表示するので、注意書き入りの `description` に足すと二重になる)(`caution-without-descriptions`)。index が `languages` を宣言しているエントリでは、routine・全 menu・全 segment の `names` と、`caution` を持つ menu の `caution` が宣言した全ロケールを持つこと(`names-locale`)。segment の `ttsLang` は `en` / `en-GB` のような言語タグ(`tts-lang`)。文字列の `name` / `description` は旧アプリ向けにそのまま残す(`minSchemaVersion` は上げない)
 - 2026-12-25 時点で全 190 エントリが `languages` 18 ロケールと 18 ロケールの `title`、全 menu / segment / routine が 18 ロケールの `names`、全 menu が `descriptions`(ja / en のみ。説明文の 18 言語化は未実施)を持つ。
 - `estimatedSeconds`: アプリの所要時間計算(準備 + sets × segment 合計 + (sets-1) × セット間休憩 + クールダウン、routine は各 item の `setsOverride ?? sets` で合算)と一致。routine は構成 menu エントリの合計とも一致(`estimated-seconds`)
-- `estimatedKcalMin` / `estimatedKcalMax`(任意。index エントリと menu オブジェクトの両方): 片方だけ、整数でない、`min <= 0`、`min > max`、`max > 100000` のどれかなら ERROR(`kcal-range`。アプリの `CatalogEntry.fromJson` / `BackupDocumentParser.parseMenu` / `KcalEstimate.tryFrom` は条件を満たさないペアを黙って無視するので、書いたつもりで表示されない事故を防ぐ)。menu エントリの index のペアは文書の menu のペアと一致、routine エントリの index のペアは各 item の menu のペアの合計(`setsOverride` があれば `setsOverride / sets` 倍し、四捨五入・下限 1。アプリの `KcalEstimate.scaled` と同じ)と一致し、どれか 1 つでも menu にペアがなければ routine にも付けない(`kcal-mismatch`)。翻訳版は元エントリと同じペア(`translation-metadata`)
+- `estimatedKcalMin` / `estimatedKcalMax`(任意。index エントリと menu オブジェクトの両方): 片方だけ、整数でない、`min <= 0`、`min > max`、`max > 100000` のどれかなら ERROR(`kcal-range`。アプリの `CatalogEntry.fromJson` / `BackupDocumentParser.parseMenu` / `KcalEstimate.tryFrom` は条件を満たさないペアを黙って無視するので、書いたつもりで表示されない事故を防ぐ)。menu エントリの index のペアは文書の menu のペアと一致、routine エントリの index のペアは各 item の menu のペアの合計(`setsOverride` があれば `setsOverride / sets` 倍し、四捨五入・下限 1。アプリの `KcalEstimate.scaled` と同じ)と一致し、ペアを持たない menu は 0 として数え、ペアを持つ menu が 1 つもなければ routine にも付けない(`kcal-mismatch`)。翻訳版は元エントリと同じペア(`translation-metadata`)
 - routine 内の menu が単体エントリと同内容(name・id・日時以外。`names` / `descriptions` / `caution` / `ttsLang` も比較する)(`inline-menu-mismatch`, `routine-menu-mismatch`)。item を順に `menuEntryIds` と突き合わせる。第 3 弾(2026-12-18)からは、単体エントリではない menu(メニュー間の休憩や最後の長休憩。休憩 1 セグメントだけの小メニュー)を routine 文書に埋め込んでよく、同じ埋め込み menu を複数の item から参照してもよい。そうした menu は `menuEntryIds` に載せず、lint は `inline-only-menu` の WARN を出すだけ。ただし、埋め込み専用 menu に work セグメントがあれば ERROR(`inline-only-menu`。運動の中身を持つ menu は単体エントリにする)。埋め込み menu がどれかの単体エントリと同内容なら `menuEntryIds` に載せるべきなので ERROR(`routine-menu-mismatch`)。`estimatedSeconds` の突き合わせ(`estimated-seconds`)には埋め込み専用 menu の時間も含める
 
 WARN(ビルドは失敗しない):
@@ -98,12 +98,12 @@ GitHub Pages は Actions 経由でデプロイされる(`.github/workflows/pages
 
 ## index.json のサイズ
 
-2026-12-25 の実測(190 エントリ):
+2026-12-26 の実測(190 エントリ):
 
 | | バイト数 |
 |---|---|
-| リポジトリのファイル(字下げ・改行あり) | 437,606 |
-| 公開されるファイル(字下げ・改行なし) | 335,518(1 エントリ平均 1,766) |
+| リポジトリのファイル(字下げ・改行あり) | 437,470 |
+| 公開されるファイル(字下げ・改行なし) | 335,382(1 エントリ平均 1,765) |
 
 - **字下げと改行は公開の直前にだけ除く。** `deploy` ジョブが、自分で取り出したコピーに `minify_index.py` を実行する。リポジトリのファイルまで 1 行にすると、差分が読めなくなり、index.json を変える PR どうしが必ず衝突する。
 - **上限は公開済みのアプリで決まる。** 1.0.33 以前のアプリは 512 KiB を超える index.json を拒否し、カタログを 1 件も表示できない。アプリの上限(`HttpCatalogGateway.maxIndexBytes`)を 1 MiB に上げても、効くのはその変更を含む版だけなので、lint の `MAX_INDEX_BYTES` は 512 KiB のままにする。上げるのは、1.0.33 以前のアプリでカタログが開けなくなってもよいと決めてから。

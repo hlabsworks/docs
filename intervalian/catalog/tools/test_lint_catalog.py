@@ -20,6 +20,7 @@ sys.dont_write_bytecode = True
 TOOLS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS_DIR))
 import lint_catalog  # noqa: E402
+import minify_index  # noqa: E402
 
 LINT = TOOLS_DIR / "lint_catalog.py"
 REAL_ROOT = TOOLS_DIR.parent / "v1"
@@ -163,6 +164,19 @@ class IndexFileTest(LintCase):
             "NaN",
         )
 
+    def test_index_that_cannot_be_published_is_reported(self):
+        # Valid JSON as stored, but minify_index.py cannot write it back out.
+        raw = (self.root / "index.json").read_text(encoding="utf-8")
+        for value in ('"\\ud83d"', "1e999"):
+            with self.subTest(value=value):
+                self.red_green(
+                    lambda: (self.root / "index.json").write_text(
+                        raw.replace('"catalogVersion"', f'"note": {value}, "catalogVersion"', 1), encoding="utf-8"
+                    ),
+                    "json",
+                    "cannot be published",
+                )
+
     def test_index_top_level_not_object(self):
         self.red_green(lambda: self.save_index([]), "index-field", "top-level")
 
@@ -305,6 +319,14 @@ class IndexEntryFieldTest(LintCase):
         self.red_entry(STANDALONE, lambda e: e["title"].update(ja=""), "locale-text", "title.ja")
 
     def test_english_entry_does_not_need_ja(self):
+        # Every entry now ships an 18-locale title, so drop ja from the English
+        # entry's title and from both twins' `languages` to check the rule itself.
+        def drop_ja(e):
+            e["title"].pop("ja", None)
+            e["languages"].remove("ja")
+
+        self.edit_index_entry(TRANSLATION, drop_ja)
+        self.edit_index_entry(TRANSLATION.removesuffix("-en"), lambda e: e["languages"].remove("ja"))
         self.assertNotIn("ja", self.index_entry(TRANSLATION)["title"])
         rc, out = self.lint()
         self.assertEqual(rc, 0, out)
@@ -444,12 +466,20 @@ class IndexCrossReferenceTest(LintCase):
         self.red_green(mutate, "size-limit", "index.json")
 
     def test_index_over_75_percent_only_warns(self):
-        # Pad to ~80% of the limit from whatever size the real index has now.
-        padding = int(512 * 1024 * 0.8) - (self.root / "index.json").stat().st_size
-        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * padding))
+        published = len(minify_index.minified(self.index()))
+        # Halfway between the WARN threshold (or today's size, once past it) and the limit.
+        target = (max(published, int(512 * 1024 * 0.75)) + 512 * 1024) // 2
+        self.edit_index_entry(STANDALONE, lambda e: e["description"].update(en="x" * (target - published)))
         rc, out = self.lint()
         self.assertEqual(rc, 0, out)
         self.assertRegex(out, r"WARN index\.json: \[size-limit\]")
+
+    def test_indentation_does_not_count_towards_the_index_limit(self):
+        path = self.root / "index.json"
+        path.write_text(json.dumps(self.index(), ensure_ascii=False, indent=64), encoding="utf-8")
+        self.assertGreater(path.stat().st_size, 512 * 1024)
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
 
     def test_entry_over_size_limit(self):
         def mutate():
@@ -1280,6 +1310,58 @@ class KcalEstimateTest(LintCase):
         self.assertEqual(lint_catalog.expected_routine_kcal(doc), (60, 90))
         menu["estimatedKcal"] = None
         self.assertIsNone(lint_catalog.expected_routine_kcal(doc))
+
+
+class MinifyIndexTest(LintCase):
+    def run_minify(self, *args):
+        return subprocess.run(
+            [sys.executable, "-B", str(TOOLS_DIR / "minify_index.py"), *args],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+
+    def test_no_whitespace_is_left_outside_strings(self):
+        text = minify_index.minified(self.index()).decode("utf-8")
+        self.assertNotRegex(re.sub(r'"(?:[^"\\]|\\.)*"', '""', text), r"\s")
+
+    def test_content_is_unchanged_and_text_stays_utf8(self):
+        data = self.index()
+        text = minify_index.minified(data).decode("utf-8")
+        self.assertEqual(json.loads(text), data)
+        self.assertNotIn("\\u", text)
+
+    def test_cli_rewrites_only_the_index_and_it_still_lints_clean(self):
+        entries = {p.name: p.read_bytes() for p in (self.root / "entries").iterdir()}
+        expected = minify_index.minified(self.index())
+        proc = self.run_minify(str(self.root))
+        self.assertEqual((proc.returncode, proc.stderr), (0, ""), proc.stdout)
+        self.assertIn(f"-> {len(expected)} bytes", proc.stdout)
+        self.assertEqual((self.root / "index.json").read_bytes(), expected)
+        self.assertEqual({p.name: p.read_bytes() for p in (self.root / "entries").iterdir()}, entries)
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+
+    def test_deploy_job_minifies_before_uploading(self):
+        workflow = (TOOLS_DIR.parents[2] / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        deploy = workflow[workflow.index("\n  deploy:\n") :]
+        self.assertRegex(
+            deploy,
+            r"(?ms)^ +run: python3 -B intervalian/catalog/tools/minify_index\.py intervalian/catalog/v1$"
+            r".*^ +- uses: actions/upload-pages-artifact@",
+        )
+
+    def test_cli_without_a_directory_is_refused(self):
+        proc = self.run_minify()
+        self.assertEqual(proc.returncode, 2, proc.stdout)
+        self.assertIn("usage:", proc.stderr)
+
+    def test_cli_leaves_an_unparseable_index_untouched(self):
+        path = self.root / "index.json"
+        path.write_text('{"entries": [', encoding="utf-8")
+        proc = self.run_minify(str(self.root))
+        self.assertNotEqual(proc.returncode, 0)
+        self.assertEqual(path.read_text(encoding="utf-8"), '{"entries": [')
 
 
 class PoseIdsFileTest(LintCase):

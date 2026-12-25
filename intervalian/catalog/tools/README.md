@@ -45,7 +45,7 @@ ERROR(ビルド失敗):
 WARN(ビルドは失敗しない):
 
 - 日本語エントリの work segment の `description` が 40 文字超(実行画面で 2 行に収まらず切れる)(`ja-description-length`)
-- menu / segment の `name` と `names`(全ロケール。routine 文書に埋め込んだ menu も含む)に矢印(U+2190〜U+21FF の → ← ⇒ など)がある(`arrow-in-name`。アプリは名前を読み上げ、日本語の音声は「→」を「やじるし」と読む。routine 自体の名前、index の title、説明文は対象外)
+- menu / segment の `name` と `names`(全ロケール)、segment の `description`(work と rest の両方)に矢印(U+2190〜U+21FF の → ← ⇒ など)がある(`arrow-in-name`。routine 文書に埋め込んだ menu も含む。アプリは名前を読み上げ、設定でオンにするとステップの説明文も読み上げる。日本語の音声は「→」を「やじるし」と読む。routine 自体の名前、menu の説明文と注意書き、index の title と説明文は読み上げないので対象外)
 - title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`。題名に数字が複数あれば最後のものを見る。「3分×6ラウンド」のように × が続く数字はラウンド長なので見ない。単位は 分 / 分钟 / 分鐘 / min / นาที / မိနစ် を読む)
 - `estimatedKcalMin` / `estimatedKcalMax` を持つエントリの `category` が `hiit` / `strength` / `cardio` / `stretch` 以外(`kcal-category`)
 - エントリの `description` / `descriptions`(index と文書の両方)に `kcal` や `消費カロリー` が残っている(`kcal-in-text`。数値は専用の 2 項目だけに置く)
@@ -102,8 +102,8 @@ GitHub Pages は Actions 経由でデプロイされる(`.github/workflows/pages
 
 | | バイト数 |
 |---|---|
-| リポジトリのファイル(字下げ・改行あり) | 437,470 |
-| 公開されるファイル(字下げ・改行なし) | 335,382(1 エントリ平均 1,765) |
+| リポジトリのファイル(字下げ・改行あり) | 437,520 |
+| 公開されるファイル(字下げ・改行なし) | 335,432(1 エントリ平均 1,765) |
 
 - **字下げと改行は公開の直前にだけ除く。** `deploy` ジョブが、自分で取り出したコピーに `minify_index.py` を実行する。リポジトリのファイルまで 1 行にすると、差分が読めなくなり、index.json を変える PR どうしが必ず衝突する。
 - **上限は公開済みのアプリで決まる。** 1.0.33 以前のアプリは 512 KiB を超える index.json を拒否し、カタログを 1 件も表示できない。アプリの上限(`HttpCatalogGateway.maxIndexBytes`)を 1 MiB に上げても、効くのはその変更を含む版だけなので、lint の `MAX_INDEX_BYTES` は 512 KiB のままにする。上げるのは、1.0.33 以前のアプリでカタログが開けなくなってもよいと決めてから。

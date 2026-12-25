@@ -65,8 +65,9 @@ MAX_ILLUSTRATION_ID_LENGTH = 40
 # (~44 full-width characters); stay under that.
 JA_WORK_DESCRIPTION_MAX = 40
 
-# The app reads menu and step names aloud, and a Japanese voice says an arrow
-# (Unicode Arrows block) as the word "やじるし".
+# The app reads menu and step names aloud, and step descriptions too when that
+# setting is on. A Japanese voice says an arrow (Unicode Arrows block) as the
+# word "やじるし".
 _ARROW = re.compile(r"[\u2190-\u21ff]")
 
 # Tags used by the entries published so far; a new tag is only a WARN.
@@ -703,24 +704,26 @@ def menu_total_seconds(menu: dict, sets=None) -> int:
     )
 
 
-def check_spoken_name(item: dict, where: str, label: str, report: Report) -> None:
-    """One WARN for a menu or segment, listing each name field with an arrow."""
-    spoken = {"name": item["name"], **(item["names"] or {})}
+def check_spoken_text(item: dict, where: str, label: str, report: Report, description: str | None = None) -> None:
+    """One WARN for a menu or segment, listing each spoken field with an arrow.
+    Pass `description` for a segment only: the app never reads a menu's aloud."""
+    spoken = {"name": item["name"], **(item["names"] or {}), "description": description or ""}
     places = [key for key, text in spoken.items() if _ARROW.search(text)]
     if places:
         report.warn(
             label,
             "arrow-in-name",
-            f"{where}: arrow in {', '.join(places)}; names are read aloud and a Japanese voice reads → as \"やじるし\"",
+            f"{where}: arrow in {', '.join(places)}; names and step descriptions can be read aloud "
+            "and a Japanese voice reads → as \"やじるし\"",
         )
 
 
 def check_segment_content(menu: dict, entry: dict, label: str, known_poses, report: Report) -> None:
     where = f"menu {menu['id']}"
-    check_spoken_name(menu, where, label, report)
+    check_spoken_text(menu, where, label, report)
     for segment in menu["segments"]:
         seg_where = f"{where}, segment {segment['id']}"
-        check_spoken_name(segment, seg_where, label, report)
+        check_spoken_text(segment, seg_where, label, report, segment["description"])
         illustration = segment["illustrationId"]
         if segment["type"] == SEGMENT_WORK:
             if illustration is None:

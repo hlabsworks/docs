@@ -200,7 +200,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "壁などに手を添え、片脚を前後に振って股関節の可動域を広げる。左右交互に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "レッグスイング（前後に振る・左右交互）",
           "en": "Leg swings (front to back, alternating sides)",

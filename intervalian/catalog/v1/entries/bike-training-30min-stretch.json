@@ -53,7 +53,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "安全な直線で立ちこぎ姿勢になり、右かかとを深く下げてふくらはぎを伸ばす",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "カーフリリース(右)",
           "en": "Calf release (right)",
@@ -83,7 +83,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "左かかとも同様に深く下げて伸ばす",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "カーフリリース(左)",
           "en": "Calf release (left)",

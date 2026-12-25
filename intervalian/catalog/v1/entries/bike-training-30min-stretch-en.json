@@ -53,7 +53,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "On a safe straight, stand on the pedals and drop the right heel to stretch the calf",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "カーフリリース(右)",
           "en": "Calf release (right)",
@@ -83,7 +83,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "Repeat with the left heel dropped deep",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "カーフリリース(左)",
           "en": "Calf release (left)",

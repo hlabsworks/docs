@@ -65,6 +65,10 @@ MAX_ILLUSTRATION_ID_LENGTH = 40
 # (~44 full-width characters); stay under that.
 JA_WORK_DESCRIPTION_MAX = 40
 
+# The app reads menu and step names aloud, and a Japanese voice says an arrow
+# (Unicode Arrows block) as the word "やじるし".
+_ARROW = re.compile(r"[\u2190-\u21ff]")
+
 # Tags used by the entries published so far; a new tag is only a WARN.
 TAG_VOCABULARY = frozenset(
     {"cardio", "hiit", "strength", "mobility", "cycling", "study", "life", "sports", "music", "health"}
@@ -699,10 +703,24 @@ def menu_total_seconds(menu: dict, sets=None) -> int:
     )
 
 
+def check_spoken_name(item: dict, where: str, label: str, report: Report) -> None:
+    """One WARN for a menu or segment, listing each name field with an arrow."""
+    spoken = {"name": item["name"], **(item["names"] or {})}
+    places = [key for key, text in spoken.items() if _ARROW.search(text)]
+    if places:
+        report.warn(
+            label,
+            "arrow-in-name",
+            f"{where}: arrow in {', '.join(places)}; names are read aloud and a Japanese voice reads → as \"やじるし\"",
+        )
+
+
 def check_segment_content(menu: dict, entry: dict, label: str, known_poses, report: Report) -> None:
     where = f"menu {menu['id']}"
+    check_spoken_name(menu, where, label, report)
     for segment in menu["segments"]:
         seg_where = f"{where}, segment {segment['id']}"
+        check_spoken_name(segment, seg_where, label, report)
         illustration = segment["illustrationId"]
         if segment["type"] == SEGMENT_WORK:
             if illustration is None:
@@ -1145,8 +1163,8 @@ def check_entry_metadata(entry: dict, by_id: dict, report: Report) -> None:
 def expected_routine_kcal(doc: dict):
     """The routine's pair: the sum over its items of each menu's pair (scaled
     by setsOverride / sets). A menu without a pair (rest-only gap menus) counts
-    as 0, matching the app's RoutineKcalCalculator (owner decision 2026-12-22);
-    None only when no item contributes a pair."""
+    as 0, matching the app's RoutineKcalCalculator; None only when no item
+    contributes a pair."""
     low = high = 0
     counted = False
     for item in doc["routine"]["items"]:

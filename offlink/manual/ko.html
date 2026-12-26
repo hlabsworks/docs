@@ -28,6 +28,16 @@
       body{padding:12px}
       .screenshot img{max-width:100%}
     }
+    /* 長い語で表が画面より広がらないようにする */
+    @media(max-width:800px){
+      body{overflow-wrap:break-word}
+      th,td{min-width:5.5em;overflow-wrap:anywhere;line-break:strict;-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4;hyphenate-limit-chars:10 4 4}
+      h1,h2{-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:8;-webkit-hyphenate-limit-after:8;hyphenate-limit-chars:16 8 8}
+    }
+    @media(max-width:600px){
+      table{font-size:.85em}
+      th,td{padding:6px 8px}
+    }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZXQEJ7BZ81"></script>

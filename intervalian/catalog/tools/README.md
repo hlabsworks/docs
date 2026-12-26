@@ -106,7 +106,7 @@ GitHub Pages は Actions 経由でデプロイされる(`.github/workflows/pages
 2. lint が通ったときだけ `deploy` ジョブが動く。index.json から字下げと改行を除き(`minify_index.py`。次の節)、リポジトリ全体(`.git` / `.github` / ドットファイルを除く)を公開する。
 3. **lint が失敗すると、カタログ以外(offlink / ecoloop / intervalist のマニュアル等)を含めて、その push は一切公開されない。** 直前の公開版がそのまま残るので、lint を直して再度 push するまで更新は反映されない(意図した動作)。
 4. 実行状況は GitHub の Actions タブ(workflow 名 `pages`)で確認する。失敗したジョブのログに `ERROR <ファイル>: [ルール名] ...` が出る。
-5. pull request ではカタログ関連のファイルを変更したときだけ lint が走り、デプロイはされない。
+5. pull request では、カタログ関連のファイルか HTML を変更したときだけ lint とテストが走り、デプロイはされない。表のある HTML に狭い画面向けの指定が無いと `test_page_tables.py` が失敗する。
 6. 手動で再デプロイしたいときは Actions タブから `pages` を `Run workflow` で実行する(main で実行すること)。
 
 ## index.json のサイズ

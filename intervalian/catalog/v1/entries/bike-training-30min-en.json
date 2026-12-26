@@ -595,7 +595,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "While stopped or somewhere safe, release one hand at a time and roll the shoulders to loosen the neck and traps",
-          "illustrationId": "neck-side-stretch",
+          "illustrationId": "cycling-riding",
           "names": {
             "ja": "肩・首リセット",
             "en": "Shoulder & neck reset",
@@ -625,7 +625,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "Alternate rounding and gently arching the back to release the posture held during riding",
-          "illustrationId": "cat-cow-quadruped",
+          "illustrationId": "cycling-riding",
           "names": {
             "ja": "背中・骨盤リセット",
             "en": "Back & pelvis reset",

@@ -504,7 +504,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-          "illustrationId": "calf-stretch-wall",
+          "illustrationId": null,
           "names": {
             "ja": "モビリティストレッチ",
             "en": "Mobility stretch",
@@ -740,7 +740,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-          "illustrationId": "calf-stretch-wall",
+          "illustrationId": null,
           "names": {
             "ja": "モビリティストレッチ",
             "en": "Mobility stretch",
@@ -1419,7 +1419,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を抱え、足裏を持って股関節を開く",
-          "illustrationId": "glute-stretch-figure4",
+          "illustrationId": null,
           "names": {
             "ja": "ハッピーベイビーポーズ（仰向けで股関節を開いてリラックス）",
             "en": "Happy baby pose (on your back, open the hips and relax)",
@@ -1537,7 +1537,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで足裏を合わせ、膝を開いて深呼吸する",
-          "illustrationId": "glute-stretch-figure4",
+          "illustrationId": null,
           "names": {
             "ja": "リクライニングバタフライ（仰向けで股関節を開き呼吸を深める）",
             "en": "Reclined butterfly (on your back, open the hips, breathe deeply)",

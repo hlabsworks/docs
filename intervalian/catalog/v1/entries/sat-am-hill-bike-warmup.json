@@ -82,7 +82,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "かかとを大きく上げ下げし、ふくらはぎとアキレス腱を温める",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "ダイナミックカーフレイズ（かかと上げ下げ）",
           "en": "Dynamic calf raises (heels up and down)",

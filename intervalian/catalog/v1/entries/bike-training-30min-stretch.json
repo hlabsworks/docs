@@ -197,8 +197,8 @@
       }
     ],
     "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
-    "estimatedKcalMin": 20,
-    "estimatedKcalMax": 30,
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 25,
     "names": {
       "ja": "自転車クールダウン: 乗車のまま6分",
       "en": "Bike Cooldown: On-the-Bike 6 min",

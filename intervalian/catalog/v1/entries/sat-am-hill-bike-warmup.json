@@ -342,8 +342,8 @@
       }
     ],
     "description": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
-    "estimatedKcalMin": 30,
-    "estimatedKcalMax": 42,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "土曜午前ウォームアップ: 下肢のダイナミックモビリティ",
       "en": "Sat AM Warm-up: Dynamic Leg Mobility",

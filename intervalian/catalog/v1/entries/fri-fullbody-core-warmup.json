@@ -342,8 +342,8 @@
       }
     ],
     "description": "全身を大きく動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "金曜ウォームアップ: 全身ダイナミックモビリティ",
       "en": "Fri Warm-up: Full-Body Dynamic Mobility",

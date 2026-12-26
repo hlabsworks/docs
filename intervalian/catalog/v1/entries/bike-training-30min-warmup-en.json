@@ -196,8 +196,8 @@
       }
     ],
     "description": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1.",
-    "estimatedKcalMin": 25,
-    "estimatedKcalMax": 35,
+    "estimatedKcalMin": 30,
+    "estimatedKcalMax": 40,
     "names": {
       "ja": "自転車ウォームアップ: 乗車のまま6分",
       "en": "Bike Warm-up: On-the-Bike 6 min",

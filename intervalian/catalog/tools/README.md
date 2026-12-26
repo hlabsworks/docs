@@ -48,7 +48,7 @@ WARN(ビルドは失敗しない):
 - 日本語エントリの work segment の `description` が 40 文字超(実行画面で 2 行に収まらず切れる)(`ja-description-length`)
 - menu / segment の `name` と `names`(全ロケール)、segment の `description`(work と rest の両方)に矢印(U+2190〜U+21FF の → ← ⇒ など)がある(`arrow-in-name`。routine 文書に埋め込んだ menu も含む。アプリは名前を読み上げ、設定でオンにするとステップの説明文も読み上げる。日本語の音声は「→」を「やじるし」と読む。routine 自体の名前、menu の説明文と注意書き、index の title と説明文は読み上げないので対象外)
 - title の「N分 / N min」が `estimatedSeconds` の四捨五入(0.5 は切り上げ)と一致しない(`title-minutes`。題名に数字が複数あれば最後のものを見る。「3分×6ラウンド」のように × が続く数字はラウンド長なので見ない。単位は 分 / 分钟 / 分鐘 / min / นาที / မိနစ် を読む)
-- `estimatedKcalMin` / `estimatedKcalMax` を持つエントリの `category` が `hiit` / `strength` / `cardio` / `stretch` 以外(`kcal-category`)
+- `estimatedKcalMin` / `estimatedKcalMax` を持つエントリの `category` が `hiit` / `strength` / `cardio` / `stretch` / `sports` 以外(`kcal-category`)
 - エントリの `description` / `descriptions`(index と文書の両方)に `kcal` や `消費カロリー` が残っている(`kcal-in-text`。数値は専用の 2 項目だけに置く)
 - 文書に `exerciseType` が無く、アプリが index からも運動の種類を決められない(`exercise-type-undecided`。文書に `exerciseType` を書けば消える。決め方は下の「運動の種類」)。lint では WARN だが、実カタログに 1 件でも残っているとテスト(`test_every_entry_has_an_exercise_type`)が失敗し、公開も止まる
 - 既存エントリにないタグ(`tag-vocabulary`。語彙は `cardio` `hiit` `strength` `mobility` `cycling` `study` `life` `sports` `music` `health`。`life` は片付け・目の休憩・呼吸など運動でも学習でもないメニュー用に 2026-12-17 に、`sports` `music` `health` は第 3 弾のカテゴリに合わせて 2026-12-18 に追加)
@@ -61,13 +61,16 @@ WARN(ビルドは失敗しない):
 
 - 任意の整数 2 項目 `estimatedKcalMin` / `estimatedKcalMax` を、index エントリと、entry 文書の `menu`(routine なら `menus[]` の各要素)に付ける。index では `estimatedSeconds` の直後、menu では `description` の直後(説明がなければ `name` の直後)に置く。
 - アプリが受け付けるのは、2 つとも整数で `0 < min <= max <= 100000` のときだけ。外れたペアは無視される(lint は `kcal-range` の ERROR にする)。アプリは説明文から kcal を読み取らない。
-- routine のペアは、その routine に入る menu のペアの和(各 item の menu のペアを `setsOverride / sets` で按分)。ペアを持たない menu(休憩だけの合間 menu など)は 0 として数え、ペアを持つ menu が 1 つもない routine にだけ付けない(アプリの `RoutineKcalCalculator` と同じ規則。それまでの「全 menu にペアがあるときだけ」から改めた)。付けるのは運動のエントリ(hiit / strength / cardio / stretch / sports と、category なしの fatburn 系)だけで、勉強・生活・音楽・健康の menu には付けない(`kcal-category` の WARN。routine の category は中の menu から導いたペアに影響しないので検査しない)。
-- 説明文に kcal を書かない(`kcal-in-text`)。古いシリーズ(bike-training-30min、mon〜sun の週間メニュー、belly-fat-burn とそれぞれの warmup / main1 / main2 / stretch、`-en` 版)は説明の末尾に「消費カロリー目安: 約A〜Bkcal」「Approx. calories: A-B kcal」と書いていたが、2026-12-21 に構造化 2 項目へ移し、文は説明から取り除いた。古いシリーズの値は当時の作者が書いた幅をそのまま使っている。
-- 新しいエントリの値の出し方: `kcal/分 = MET × 3.5 × 体重(kg) / 200`。min は体重 50 kg、max は体重 70 kg で計算し、20 以上の値は 5 の倍数に丸める。運動と休憩の秒数は、繰り返しを展開した segment から数える(準備・クールダウン・セット間休憩は休憩側)。
+- routine のペアは、その routine に入る menu のペアの和(各 item の menu のペアを `setsOverride / sets` で按分)。ペアを持たない menu(休憩だけの合間 menu など)は 0 として数え、ペアを持つ menu が 1 つもない routine にだけ付けない(アプリの `RoutineKcalCalculator` と同じ規則。それまでの「全 menu にペアがあるときだけ」から改めた)。付けるのは運動のエントリ(hiit / strength / cardio / stretch / sports と、category なしの fatburn 系・古いシリーズ)だけで、勉強・生活・音楽・健康の menu には付けない(`kcal-category` の WARN。routine の category は中の menu から導いたペアに影響しないので検査しない)。
+- 説明文に kcal を書かない(`kcal-in-text`)。古いシリーズ(bike-training-30min、mon〜sun の週間メニュー、belly-fat-burn とそれぞれの warmup / main1 / main2 / stretch、`-en` 版)は説明の末尾に「消費カロリー目安: 約A〜Bkcal」「Approx. calories: A-B kcal」と書いていたが、2026-12-21 に構造化 2 項目へ移し、文は説明から取り除いた。古いシリーズの値は、2026-12-26 に下の計算で出し直した(それまでは作者が書いた幅で、ほとんどが計算より高かった)。
+- 値の出し方(全メニュー共通): `kcal/分 = MET × 3.5 × 体重(kg) / 200`。min は体重 50 kg、max は体重 70 kg で計算し、20 以上の値は 5 の倍数に丸める。運動と休憩の秒数は、繰り返しを展開した segment から数える(準備・クールダウン・セット間休憩は休憩側)。
   - MET: hiit 10(タバタは 12)/ 筋トレのサーキット 8 / 有酸素のインターバルウォーキング 4.3(休憩側のゆっくり歩きは 3.0)/ インターバル走 9.8(休憩側のジョグは 6.0)/ ストレッチ 2.3(チェアヨガは 2.0)。
-  - 2026-12-21 追加分: 自転車 Z2 6.8(イージースピンは 3.5)/ 低衝撃サーキット・全身宅トレ・部位別筋トレ 8 / シャドーボクシング 7.8 / ランニングドリル 8(ウォームアップ・クールダウンのジョグは 6.0、ドリル間の歩きは 3.0)/ ゴルフ素振り 3.0。segment 名がウォームアップ・クールダウン・準備・イージースピン・ゆっくり歩きのものは低強度側として数える。
+  - 2026-12-21 追加分: 自転車 Z2 6.8(イージースピンは 3.5)/ 低衝撃サーキット・全身宅トレ・部位別筋トレ 8 / シャドーボクシング 7.8 / ランニングドリル 8(ウォームアップのジョグは 6.0、ドリル間の歩きとクールダウンは 3.0)/ ゴルフ素振り 3.0。segment 名がウォームアップ・クールダウン・準備・イージースピン・ゆっくり歩きのものは低強度側として数える。ただし、それより前からある hiit-20min・newyear-reset-hiit-15・interval-run-30 のウォームアップは、運動側の MET で数えている。
   - 2026-12-25 追加分(検索される名前に合わせた 10 メニュー): ジャンプなしの HIIT 8(低衝撃サーキットと同じ)/ 初心者 HIIT 7.0 / タバタ式バーピー 12(タバタと同じ)/ EMOM の腕立て・懸垂 8(筋トレのサーキットと同じ)/ ボクシング 7.8 / 全身ストレッチ 2.3 / プランク 2.8。7.0 と 2.8 は 2024 Adult Compendium of Physical Activities の 02210(高強度インターバル、中程度の努力)と 02024(プランクなどの軽い自重運動)。出典: https://pacompendium.com/conditioning-exercise/ (2026-12-25 取得)。
-  - 休憩側の MET: hiit・筋トレは 1.5、ストレッチは 1.3(インターバルウォーキング・インターバル走は上のゆっくり歩き・ジョグ)。
+  - 2026-12-26 に出し直した古いシリーズ: 全身 HIIT 10 / 筋トレ・全身サーキット・腹筋や体幹の種目 8 / プランクだけの日曜午後メイン② 2.8 / 動的ウォームアップ・モビリティ・ストレッチ 2.3 / 自転車の高強度(高強度ペダリング・坂道ダッシュ・高負荷シッティング)10、上半身・体幹強化 8、乗車のままのウォームアップ 6.8(ゆるゆるペダリングは 3.5)、乗車のままのクールダウンとリカバリーライド 3.5(乗ったまま伸ばす・ほぐす区間は 2.3)。
+  - 休憩側の MET: hiit・筋トレ・ボクシング・ゴルフ素振りは 1.5、ストレッチは 1.3。動き続けるものは、休憩側もゆっくりした動きで数える(インターバルウォーキング・インターバル走は上のゆっくり歩き・ジョグ、自転車はイージースピンの 3.5)。
+  - 強さの根拠: Adult Compendium of Physical Activities の近い運動に合わせた、おおよその値。ストレッチ 2.3(02101)・プランク 2.8(02024)・自転車のゆっくり 3.5(01018)と巡航 6.8(01020)は 2011 年版と 2024 年版で同じ。筋トレ・サーキットの 8 は 2011 年版の 02020・02040(2024 年版では 7.5)。HIIT の 10 は、2024 年版の 02210(7.0、中程度の努力)と 02214(11.0、激しい努力)の間。出典: https://pacompendium.com/wp-content/uploads/2025/02/4_2024_adult-compendium-tracking-guide-1-2024.pdf (版ごとの比較表、2026-12-26 取得)。
+- メニューごとの MET は `test_kcal_formula.py` の表が正。値を持つメニューを足したら、表に id を足す。表に無いメニューや、計算と違う値があるとテストが失敗する(値が違うときは、計算どおりの幅も表示される)。
 
 ## 運動の種類(2026-12-26)
 
@@ -115,8 +118,8 @@ GitHub Pages は Actions 経由でデプロイされる(`.github/workflows/pages
 
 | | バイト数 |
 |---|---|
-| リポジトリのファイル(字下げ・改行あり) | 438,224 |
-| 公開されるファイル(字下げ・改行なし) | 336,136(1 エントリ平均 1,769) |
+| リポジトリのファイル(字下げ・改行あり) | 438,212 |
+| 公開されるファイル(字下げ・改行なし) | 336,124(1 エントリ平均 1,769) |
 
 - **字下げと改行は公開の直前にだけ除く。** `deploy` ジョブが、自分で取り出したコピーに `minify_index.py` を実行する。リポジトリのファイルまで 1 行にすると、差分が読めなくなり、index.json を変える PR どうしが必ず衝突する。
 - **上限は公開済みのアプリで決まる。** 1.0.33 以前のアプリは 512 KiB を超える index.json を拒否し、カタログを 1 件も表示できない。アプリの上限(`HttpCatalogGateway.maxIndexBytes`)を 1 MiB に上げても、効くのはその変更を含む版だけなので、lint の `MAX_INDEX_BYTES` は 512 KiB のままにする。上げるのは、1.0.33 以前のアプリでカタログが開けなくなってもよいと決めてから。

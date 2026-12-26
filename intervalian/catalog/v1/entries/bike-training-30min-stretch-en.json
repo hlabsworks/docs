@@ -197,8 +197,8 @@
       }
     ],
     "description": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2.",
-    "estimatedKcalMin": 20,
-    "estimatedKcalMax": 30,
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 25,
     "names": {
       "ja": "自転車クールダウン: 乗車のまま6分",
       "en": "Bike Cooldown: On-the-Bike 6 min",

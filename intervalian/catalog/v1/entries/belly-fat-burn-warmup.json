@@ -342,8 +342,8 @@
       }
     ],
     "description": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "お腹まわりウォームアップ: 全身ダイナミックモビリティ",
       "en": "Belly-Area Warm-up: Full-Body Dynamic Mobility",

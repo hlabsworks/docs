@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 5,
     "createdAt": "2026-07-20T15:00:00Z",
     "updatedAt": "2026-08-06T13:00:00Z",
+    "exerciseType": 3,
     "segments": [
       {
         "id": "cat-satpm-m1-s1",

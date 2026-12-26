@@ -12,6 +12,8 @@ mirrors the app's own parsers so a bad entry is caught before it is pushed:
   lib/services/catalog/http_catalog_gateway.dart entryPath rules, byte limits
   lib/domain/logic/*_duration_calculator.dart   estimatedSeconds formula
   KcalEstimate.tryFrom / KcalEstimate.scaled    estimatedKcalMin / estimatedKcalMax
+  lib/domain/value_objects/exercise_type.dart   exerciseType values
+  lib/domain/logic/catalog_exercise_type_mapper.dart the type when a document has no exerciseType
 
 Usage (stdlib only, Python 3.9+):
   python3 intervalian/catalog/tools/lint_catalog.py [--root intervalian/catalog/v1]
@@ -87,6 +89,21 @@ _KCAL_IN_TEXT = re.compile(r"kcal|消費カロリー", re.IGNORECASE)
 
 CATEGORY_VALUES = frozenset({"hiit", "strength", "cardio", "stretch", "study", "life", "sports", "music", "health"})
 LEVEL_VALUES = frozenset({"beginner", "intermediate", "advanced"})
+
+# Optional exerciseType of a menu / routine in an entry document. Mirrors the app's
+# ExerciseType enum (lib/domain/value_objects/exercise_type.dart): 0 not exercise,
+# 1 HIIT / circuit, 2 strength, 3 cycling, 4 running, 5 walking, 6 stretching /
+# flexibility, 7 boxing, 8 other. The app silently treats a value that is none of
+# these as undecided.
+EXERCISE_TYPE_VALUES = range(9)
+# The type the app takes from the index when the document has no exerciseType
+# (CatalogExerciseTypeMapper, lib/domain/logic/catalog_exercise_type_mapper.dart).
+# A category without a row (cardio, sports, health) leaves it undecided. Tags count
+# only when there is no category; the first row that matches wins.
+EXERCISE_TYPE_BY_CATEGORY = {"hiit": 1, "strength": 2, "stretch": 6, "study": 0, "life": 0, "music": 0}
+EXERCISE_TYPE_BY_TAG = (("study", 0), ("cycling", 3), ("hiit", 1), ("strength", 2))
+# Next to other tags, mobility does not say what most of the time is.
+EXERCISE_TYPE_MOBILITY_ONLY = 6
 
 # Locales a localised entry (index `languages`, menu/segment `names`, menu
 # `caution`) may carry. Script-tagged codes use BCP-47 hyphens; the app maps its
@@ -221,6 +238,22 @@ def parse_kcal_pair(raw: dict, fail):
     else:
         return (low, high)
     return None
+
+
+def parse_exercise_type(raw: dict, fail):
+    """The optional exerciseType. Returns it, or None when absent or invalid
+    ([exercise-type] via fail)."""
+    if "exerciseType" not in raw:
+        return None
+    value = raw["exerciseType"]
+    if not is_int(value) or value not in EXERCISE_TYPE_VALUES:
+        fail(
+            "exercise-type",
+            f"exerciseType must be an int from 0 to 8, got {value!r}; "
+            "the app silently treats a value that is none of 0-8 as undecided",
+        )
+        return None
+    return value
 
 
 def scale_kcal(value: int, sets_override: int, sets: int) -> int:
@@ -575,6 +608,7 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
     if description is not None and not isinstance(description, str):
         fail("menu-field", "description must be a string or null")
     kcal = parse_kcal_pair(raw, fail)
+    exercise_type = parse_exercise_type(raw, fail)
     names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
     descriptions = parse_locale_map(raw.get("descriptions"), "descriptions", fail)
     caution = parse_locale_map(raw.get("caution"), "caution", fail)
@@ -620,6 +654,7 @@ def parse_menu(raw, label: str, report: Report, rule_prefix: str = "menu"):
         name=raw["name"],
         description=trimmed_or_none(description),
         estimatedKcal=kcal,
+        exerciseType=exercise_type,
         names=names or None,
         descriptions=descriptions or None,
         caution=caution or None,
@@ -774,6 +809,7 @@ def parse_routine(raw, label: str, report: Report):
             fail("routine-field", f"{key} is missing or not a string")
         elif not is_dart_datetime(value):
             fail("routine-field", f"{key} is not an ISO-8601 date-time: {value!r}")
+    exercise_type = parse_exercise_type(raw, fail)
     names = parse_locale_map(raw.get("names"), "names", fail, NAME_MAX_LENGTH)
     raw_items = raw.get("items")
     items = []
@@ -814,6 +850,7 @@ def parse_routine(raw, label: str, report: Report):
         return None
     return {
         "id": raw["id"],
+        "exerciseType": exercise_type,
         "names": names or None,
         "items": sorted(items, key=lambda item: item["orderIndex"]),
     }
@@ -938,7 +975,7 @@ def check_locale_coverage(entry: dict, menus, routine, label: str, report: Repor
 
 
 def describe_diff(inline: dict, standalone: dict):
-    for key in MENU_SETTING_KEYS + ("description", "estimatedKcal", "names", "descriptions", "caution"):
+    for key in MENU_SETTING_KEYS + ("description", "estimatedKcal", "exerciseType", "names", "descriptions", "caution"):
         if inline[key] != standalone[key]:
             return f"{key} differs (inline {inline[key]!r} vs standalone {standalone[key]!r})"
     if len(inline["segments"]) != len(standalone["segments"]):
@@ -1001,7 +1038,8 @@ def check_routine_items(entry: dict, referenced_entries: list, doc: dict, docs: 
     still to walk are exactly as many as the entries still to match, each
     remaining item must correspond to its entry, so a drifted copy is
     reported with the precise difference instead of being taken for an
-    inline-only menu.
+    inline-only menu. So is a copy that differs in nothing but exerciseType,
+    whatever the counts.
     """
     label = "index.json"
     where = f"entry {entry['id']}"
@@ -1028,7 +1066,10 @@ def check_routine_items(entry: dict, referenced_entries: list, doc: dict, docs: 
             continue  # a break menu already classified above, referenced again
         remaining_items = len(items) - position
         remaining_targets = len(referenced_entries) - pointer
-        if standalone is not None and remaining_items == remaining_targets:
+        only_type_differs = standalone is not None and (
+            describe_diff(dict(inline, exerciseType=None), dict(standalone["menus"][0], exerciseType=None)) is None
+        )
+        if standalone is not None and (remaining_items == remaining_targets or only_type_differs):
             report.error(
                 entry["entryPath"],
                 "inline-menu-mismatch",
@@ -1228,6 +1269,64 @@ def check_kcal(entry: dict, docs: dict, report: Report) -> None:
         )
 
 
+def own_exercise_type(entry: dict):
+    """The type an entry's own category or tags give, or None (undecided)."""
+    if entry["category"] is not None:
+        return EXERCISE_TYPE_BY_CATEGORY.get(entry["category"])
+    for tag, value in EXERCISE_TYPE_BY_TAG:
+        if tag in entry["tags"]:
+            return value
+    return EXERCISE_TYPE_MOBILITY_ONLY if set(entry["tags"]) == {"mobility"} else None
+
+
+def derived_exercise_type(entry: dict, by_id: dict):
+    """CatalogExerciseTypeMapper.forEntry: the type the index alone gives, or
+    None (undecided). A routine takes the type its menus spend the most time on
+    when the index has all of them. Undecided is a group like any other there,
+    menus that take no time are ignored and a tie goes to the group listed
+    first; when that leaves it undecided, the routine's own fields decide."""
+    menus = [by_id[ref] for ref in entry["menuEntryIds"] if ref in by_id]
+    if entry["type"] == "routine" and len(menus) == len(entry["menuEntryIds"]):
+        seconds: dict = {}
+        for menu in menus:
+            if menu["estimatedSeconds"] > 0:
+                group = own_exercise_type(menu)
+                seconds[group] = seconds.get(group, 0) + menu["estimatedSeconds"]
+        longest = max(seconds, key=seconds.get, default=None)  # the first of equals
+        if longest is not None:
+            return longest
+    return own_exercise_type(entry)
+
+
+def stated_exercise_type(doc: dict):
+    """The exerciseType a document gives its own routine or menu, or None."""
+    return (doc["routine"] or doc["menus"][0])["exerciseType"]
+
+
+def check_exercise_type(entry: dict, by_id: dict, docs: dict, report: Report) -> None:
+    doc = docs.get(entry["id"])
+    if doc is None:
+        return
+    label = entry["entryPath"]
+    stated = stated_exercise_type(doc)
+    source = entry["translationOf"]
+    source_doc = docs.get(source)
+    if source_doc is not None and stated != stated_exercise_type(source_doc):
+        report.error(
+            label,
+            "translation-metadata",
+            f"exerciseType {stated!r} differs from its source {source!r} ({stated_exercise_type(source_doc)!r})",
+        )
+    if stated is None and derived_exercise_type(entry, by_id) is None:
+        report.warn(
+            label,
+            "exercise-type-undecided",
+            f"the app cannot decide what kind of exercise this {entry['type']} is from the index "
+            f"(category {entry['category']!r}, tags {entry['tags']}); "
+            f"add exerciseType to its \"{entry['type']}\" object",
+        )
+
+
 def lint(root: Path, pose_ids_path: Path):
     """Returns (report, number of index entries)."""
     report = Report()
@@ -1271,6 +1370,7 @@ def lint(root: Path, pose_ids_path: Path):
     for entry in by_id.values():
         check_entry_metadata(entry, by_id, report)
         check_kcal(entry, docs, report)
+        check_exercise_type(entry, by_id, docs, report)
         if entry["type"] == "routine":
             check_routine_links(entry, by_id, docs, report)
     check_global_ids(docs, by_id, report)

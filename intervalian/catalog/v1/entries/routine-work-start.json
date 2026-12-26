@@ -61,6 +61,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-12-18T00:00:00Z",
       "updatedAt": "2026-12-18T00:00:00Z",
+      "exerciseType": 6,
       "segments": [
         {
           "id": "cat-routine-work-start-m1-s1",

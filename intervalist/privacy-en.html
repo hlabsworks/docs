@@ -16,6 +16,16 @@
     .lang-switch a { color: #1a73e8; }
     .updated { color: #666; font-size: 0.9em; }
     .footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid #ddd; text-align: center; color: #999; font-size: 0.85em; }
+    /* 長い語で表が画面より広がらないようにする */
+    @media (max-width: 800px) {
+      body { overflow-wrap: break-word; }
+      th, td { min-width: 5.5em; overflow-wrap: anywhere; line-break: strict; -webkit-hyphens: auto; hyphens: auto; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; hyphenate-limit-chars: 10 4 4; }
+      h1, h2 { -webkit-hyphens: auto; hyphens: auto; -webkit-hyphenate-limit-before: 8; -webkit-hyphenate-limit-after: 8; hyphenate-limit-chars: 16 8 8; }
+    }
+    @media (max-width: 600px) {
+      table { font-size: .85em; }
+      th, td { padding: 6px 8px; }
+    }
   </style>
 </head>
 <body>

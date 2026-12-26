@@ -24,7 +24,7 @@
         "th": "HIIT รีเซ็ตปีใหม่ 15 นาที",
         "vi": "HIIT khởi động năm mới 15 phút",
         "my": "နှစ်သစ် ပြန်စ HIIT 15 မိနစ်",
-        "sw": "HIIT ya Mwaka Mpya 15"
+        "sw": "HIIT ya Mwaka Mpya Dakika 15"
       },
       "description": {
         "ja": "その場ジョグ、スクワット、腕立て伏せ、マウンテンクライマー、ランジ、プランクの6種目を2周する15分HIIT。年末年始で運動から離れていた人向けです。体調に合わせて調整してください。",
@@ -86,7 +86,7 @@
         "th": "HIIT รีเซ็ตปีใหม่ 15 นาที",
         "vi": "HIIT khởi động năm mới 15 phút",
         "my": "နှစ်သစ် ပြန်စ HIIT 15 မိနစ်",
-        "sw": "HIIT ya Mwaka Mpya 15"
+        "sw": "HIIT ya Mwaka Mpya Dakika 15"
       },
       "description": {
         "en": "A 15-minute HIIT that runs through jogging in place, squats, push-ups, mountain climbers, lunges, and plank twice. For people who have been away from exercise over the holidays. Adjust the intensity to how you feel."
@@ -510,7 +510,7 @@
         "th": "HIIT เผาผลาญไขมัน 20 นาที",
         "vi": "HIIT đốt mỡ 20 phút",
         "my": "HIIT အဆီလောင်ကျွမ်း 20 မိနစ်",
-        "sw": "HIIT Kuchoma Mafuta 20"
+        "sw": "HIIT ya Kuchoma Mafuta Dakika 20"
       },
       "description": {
         "ja": "ウォームアップ1分のあと、6種目(各40秒+休憩20秒)を3周してクールダウン1分。宅トレ中級者向けの20分HIITです。体調に合わせて調整してください。",
@@ -572,7 +572,7 @@
         "th": "HIIT เผาผลาญไขมัน 20 นาที",
         "vi": "HIIT đốt mỡ 20 phút",
         "my": "HIIT အဆီလောင်ကျွမ်း 20 မိနစ်",
-        "sw": "HIIT Kuchoma Mafuta 20"
+        "sw": "HIIT ya Kuchoma Mafuta Dakika 20"
       },
       "description": {
         "en": "A 1-minute warm-up, then 6 exercises (40 seconds each with 20 seconds rest) three times through, and a 1-minute cool-down. A 20-minute HIIT for intermediate home workouts. Adjust the intensity to how you feel."
@@ -758,7 +758,7 @@
         "th": "HIIT สำหรับผู้เริ่มต้น 4 นาที",
         "vi": "HIIT cho người mới 4 phút",
         "my": "အစပြုသူများအတွက် HIIT 4 မိနစ်",
-        "sw": "HIIT ya Wanaoanza Dakika 4"
+        "sw": "HIIT kwa Wanaoanza Dakika 4"
       },
       "description": {
         "ja": "HIITをはじめて試す人向けの4分メニュー。立ったままできる、ジャンプのない4種目を20秒+休憩10秒で2周します。道具はいりません。体調に合わせて調整してください。",
@@ -820,7 +820,7 @@
         "th": "HIIT สำหรับผู้เริ่มต้น 4 นาที",
         "vi": "HIIT cho người mới 4 phút",
         "my": "အစပြုသူများအတွက် HIIT 4 မိနစ်",
-        "sw": "HIIT ya Wanaoanza Dakika 4"
+        "sw": "HIIT kwa Wanaoanza Dakika 4"
       },
       "description": {
         "en": "A 4-minute menu for people trying HIIT for the first time. Four standing moves with no jumping, 20 seconds each with 10 seconds rest, twice through. No equipment needed. Adjust the intensity to how you feel."
@@ -882,7 +882,7 @@
         "th": "เซอร์กิตสำหรับผู้เริ่มต้น 10 นาที",
         "vi": "Vòng tập cho người mới 10 phút",
         "my": "အစပြုသူများအတွက် စက်ဝိုင်း 10 မိနစ်",
-        "sw": "Mzunguko wa Wanaoanza Dakika 10"
+        "sw": "Mzunguko kwa Wanaoanza Dakika 10"
       },
       "description": {
         "ja": "その場足踏みから首回しまで、30秒動いて30秒休む。8種目に最初の2種目をもう1周して10分。運動を始めたばかりの人向けです。痛みが出たら中止してください。体調に合わせて調整してください。",
@@ -943,7 +943,7 @@
         "th": "เซอร์กิตสำหรับผู้เริ่มต้น 10 นาที",
         "vi": "Vòng tập cho người mới 10 phút",
         "my": "အစပြုသူများအတွက် စက်ဝိုင်း 10 မိနစ်",
-        "sw": "Mzunguko wa Wanaoanza Dakika 10"
+        "sw": "Mzunguko kwa Wanaoanza Dakika 10"
       },
       "description": {
         "en": "Eight easy moves, 30 seconds each with 30 seconds rest, plus the first two again for 10 minutes. For people just starting to exercise. Stop if you feel pain. Adjust the intensity to how you feel."
@@ -1972,7 +1972,7 @@
         "th": "ยืดก่อนนอน 10 นาที",
         "vi": "Giãn cơ trước khi ngủ 10 phút",
         "my": "အိပ်ခါနီး ဆွဲဆန့် 10 မိနစ်",
-        "sw": "Kunyoosha Kabla ya Kulala 10"
+        "sw": "Kujinyoosha kwa Dakika 10 Kabla ya Kulala"
       },
       "description": {
         "ja": "首回しから足首回しまで8種目を50秒ずつ行い、最後に深呼吸2分。就寝前にゆっくり体を動かしたい人向けの10分メニューです。体調に合わせて調整してください。",
@@ -2033,7 +2033,7 @@
         "th": "ยืดก่อนนอน 10 นาที",
         "vi": "Giãn cơ trước khi ngủ 10 phút",
         "my": "အိပ်ခါနီး ဆွဲဆန့် 10 မိနစ်",
-        "sw": "Kunyoosha Kabla ya Kulala 10"
+        "sw": "Kujinyoosha kwa Dakika 10 Kabla ya Kulala"
       },
       "description": {
         "en": "Eight slow moves from neck rolls to ankle circles, 50 seconds each, ending with 2 minutes of deep breathing. A 10-minute menu for people who like to move gently before bed. Adjust the intensity to how you feel."
@@ -2216,7 +2216,7 @@
         "th": "EMOM 10 นาที",
         "vi": "EMOM 10 phút",
         "my": "EMOM 10 မိနစ်",
-        "sw": "EMOM 10"
+        "sw": "EMOM Dakika 10"
       },
       "description": {
         "ja": "毎分のはじめに種目をこなし、残りは休むEMOM形式を、30秒の動作と30秒の休憩で近似した10分。スクワット10回など5種目を2周します。体調に合わせて調整してください。",
@@ -2278,7 +2278,7 @@
         "th": "EMOM 10 นาที",
         "vi": "EMOM 10 phút",
         "my": "EMOM 10 မိနစ်",
-        "sw": "EMOM 10"
+        "sw": "EMOM Dakika 10"
       },
       "description": {
         "en": "An EMOM-style 10 minutes, approximated as 30 seconds of work and 30 seconds of rest: five moves such as 10 squats, twice through. Adjust the intensity to how you feel."
@@ -2710,7 +2710,7 @@
         "th": "เซอร์กิตส่วนบน 12 นาที",
         "vi": "Vòng tập thân trên 12 phút",
         "my": "အပေါ်ပိုင်း စက်ဝိုင်း 12 မိနစ်",
-        "sw": "Mzunguko wa Mwili wa Juu 12"
+        "sw": "Mzunguko wa Mwili wa Juu Dakika 12"
       },
       "description": {
         "ja": "腕立て伏せ、椅子ディップス、パイクプッシュアップ、スーパーマン、肩タップ、プランクの6種目を40秒+休憩20秒で2周する12分。腕・胸・背中に取り組みたい人向けです。体調に合わせて調整してください。",
@@ -2771,7 +2771,7 @@
         "th": "เซอร์กิตส่วนบน 12 นาที",
         "vi": "Vòng tập thân trên 12 phút",
         "my": "အပေါ်ပိုင်း စက်ဝိုင်း 12 မိနစ်",
-        "sw": "Mzunguko wa Mwili wa Juu 12"
+        "sw": "Mzunguko wa Mwili wa Juu Dakika 12"
       },
       "description": {
         "en": "Six upper-body moves (push-ups, chair dips, pike push-ups, superman, shoulder taps, and plank), 40 seconds each with 20 seconds rest, twice through for 12 minutes. Adjust the intensity to how you feel."
@@ -2832,7 +2832,7 @@
         "th": "โยคะบนเก้าอี้ 5 นาที",
         "vi": "Yoga trên ghế 5 phút",
         "my": "ကုလားထိုင် ယောဂ 5 မိနစ်",
-        "sw": "Yoga ya Kiti 5"
+        "sw": "Yoga ya Kiti Dakika 5"
       },
       "description": {
         "ja": "座って背伸び、首回し、肩回し、体側伸ばし、座って前屈、深呼吸の6種目を40秒ずつ。仕事の合間に気分を切り替えたい人向けの5分メニューです。体調に合わせて調整してください。",
@@ -2893,7 +2893,7 @@
         "th": "โยคะบนเก้าอี้ 5 นาที",
         "vi": "Yoga trên ghế 5 phút",
         "my": "ကုလားထိုင် ယောဂ 5 မိနစ်",
-        "sw": "Yoga ya Kiti 5"
+        "sw": "Yoga ya Kiti Dakika 5"
       },
       "description": {
         "en": "Six seated moves for 40 seconds each, from reaching up to forward folds and deep breaths. A 5-minute menu for a reset between work tasks. Adjust the intensity to how you feel."
@@ -3072,7 +3072,7 @@
         "th": "หายใจและสมาธิ 5 นาที",
         "vi": "Hít thở & thiền 5 phút",
         "my": "အသက်ရှူနှင့် တရားထိုင် 5 မိနစ်",
-        "sw": "Kupumua na Kutafakari 5"
+        "sw": "Kupumua na Kutafakari Dakika 5"
       },
       "description": {
         "ja": "吸う4秒と吐く6秒を30回繰り返す5分の呼吸メニュー。集中する前や就寝前に落ち着きたい人向けです。体調に合わせて調整してください。",
@@ -3131,7 +3131,7 @@
         "th": "หายใจและสมาธิ 5 นาที",
         "vi": "Hít thở & thiền 5 phút",
         "my": "အသက်ရှူနှင့် တရားထိုင် 5 မိနစ်",
-        "sw": "Kupumua na Kutafakari 5"
+        "sw": "Kupumua na Kutafakari Dakika 5"
       },
       "description": {
         "en": "A 5-minute breathing menu: 30 rounds of a 4-second inhale and a 6-second exhale. For people who want to settle down before focusing or before bed. Adjust it to how you feel."
@@ -3190,7 +3190,7 @@
         "th": "จับเวลาเก็บของ 15 นาที",
         "vi": "Hẹn giờ dọn dẹp 15 phút",
         "my": "ရှင်းလင်း အချိန်မှတ် 15 မိနစ်",
-        "sw": "Kipima Muda cha Kusafisha 15"
+        "sw": "Kipima Muda cha Kusafisha Dakika 15"
       },
       "description": {
         "ja": "15分の片付けと3分の休憩(合計18分)。家事や片付けを区切って進めたい人向けです。体調に合わせて調整してください。",
@@ -3249,7 +3249,7 @@
         "th": "จับเวลาเก็บของ 15 นาที",
         "vi": "Hẹn giờ dọn dẹp 15 phút",
         "my": "ရှင်းလင်း အချိန်မှတ် 15 မိနစ်",
-        "sw": "Kipima Muda cha Kusafisha 15"
+        "sw": "Kipima Muda cha Kusafisha Dakika 15"
       },
       "description": {
         "en": "15 minutes of tidying and a 3-minute break (18 minutes in total). For people who want to tackle housework and clutter in timed blocks. Adjust it to how you feel."
@@ -4170,7 +4170,7 @@
         "th": "ออกกำลังกายทั้งตัวที่บ้าน 30 นาที",
         "vi": "Toàn thân tại nhà 30 phút",
         "my": "အိမ်တွင် တစ်ကိုယ်လုံး 30 မိနစ်",
-        "sw": "Mwili Mzima Nyumbani 30"
+        "sw": "Mwili Mzima Nyumbani (Dakika 30)"
       },
       "description": {
         "ja": "ウォームアップのあと、スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ、プランクの6種目(各45秒+休憩15秒)を4周してクールダウンする30分。器具なしで全身を動かしたい人向けです。体調に合わせて調整してください。",
@@ -4233,7 +4233,7 @@
         "th": "ออกกำลังกายทั้งตัวที่บ้าน 30 นาที",
         "vi": "Toàn thân tại nhà 30 phút",
         "my": "အိမ်တွင် တစ်ကိုယ်လုံး 30 မိနစ်",
-        "sw": "Mwili Mzima Nyumbani 30"
+        "sw": "Mwili Mzima Nyumbani (Dakika 30)"
       },
       "description": {
         "en": "A 30-minute home workout: warm-up, 4 rounds of squats, knee push-ups, glute bridges, step touch, lunges and plank (45 seconds each with 15 seconds rest), then a cool-down. For full-body home workouts with no equipment. Adjust the intensity to how you feel."
@@ -5010,7 +5010,7 @@
         "th": "คู่มือแปรงฟัน 2 นาที",
         "vi": "Hướng dẫn đánh răng 2 phút",
         "my": "သွားတိုက် လမ်းညွှန် 2 မိနစ်",
-        "sw": "Mwongozo wa Kupiga Mswaki 2"
+        "sw": "Mwongozo wa Kupiga Mswaki Dakika 2"
       },
       "description": {
         "ja": "右上から左下まで4か所を30秒ずつ音声で案内する2分の歯磨きガイド。磨き残しなく2分磨きたい人向けです。",
@@ -5069,7 +5069,7 @@
         "th": "คู่มือแปรงฟัน 2 นาที",
         "vi": "Hướng dẫn đánh răng 2 phút",
         "my": "သွားတိုက် လမ်းညွှန် 2 မိနစ်",
-        "sw": "Mwongozo wa Kupiga Mswaki 2"
+        "sw": "Mwongozo wa Kupiga Mswaki Dakika 2"
       },
       "description": {
         "en": "A 2-minute toothbrushing guide that announces four areas, 30 seconds each, from upper right to lower left. For people who want to brush a full two minutes without missing a spot."
@@ -5128,7 +5128,7 @@
         "th": "หายใจแบบกล่อง 4 นาที",
         "vi": "Hít thở hộp 4 phút",
         "my": "သေတ္တာ အသက်ရှူ 4 မိနစ်",
-        "sw": "Kupumua kwa Sanduku 4"
+        "sw": "Kupumua kwa Sanduku Dakika 4"
       },
       "description": {
         "ja": "吸う・止める・吐く・止めるを4秒ずつ15回繰り返す4分の呼吸メニュー。集中前や緊張したときに呼吸を整えたい人向けです。息を止めるのが苦しい場合は、無理をせず通常の呼吸に戻してください。",
@@ -5187,7 +5187,7 @@
         "th": "หายใจแบบกล่อง 4 นาที",
         "vi": "Hít thở hộp 4 phút",
         "my": "သေတ္တာ အသက်ရှူ 4 မိနစ်",
-        "sw": "Kupumua kwa Sanduku 4"
+        "sw": "Kupumua kwa Sanduku Dakika 4"
       },
       "description": {
         "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. If holding your breath feels uncomfortable, return to normal breathing."
@@ -5722,7 +5722,7 @@
         "th": "รีเซ็ตท่าทาง 3 นาที",
         "vi": "Đặt lại tư thế 3 phút",
         "my": "ကိုယ်ဟန် ပြန်ညှိ 3 မိနစ်",
-        "sw": "Kuweka Upya Mkao 3"
+        "sw": "Kuweka Upya Mkao Dakika 3"
       },
       "description": {
         "ja": "首、肩、胸、腰を30秒ずつ動かし、深呼吸で締める3分。デスクワークの合間に姿勢を整えたい人向けです。体調に合わせて調整してください。",
@@ -5782,7 +5782,7 @@
         "th": "รีเซ็ตท่าทาง 3 นาที",
         "vi": "Đặt lại tư thế 3 phút",
         "my": "ကိုယ်ဟန် ပြန်ညှိ 3 မိနစ်",
-        "sw": "Kuweka Upya Mkao 3"
+        "sw": "Kuweka Upya Mkao Dakika 3"
       },
       "description": {
         "en": "Three minutes of neck circles, shoulder rolls, a chest opener and torso twists, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."

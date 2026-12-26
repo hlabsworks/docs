@@ -342,8 +342,8 @@
       }
     ],
     "description": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "木曜ウォームアップ: 胸・肩の動的モビリティ",
       "en": "Thu Warm-up: Chest & Shoulder Dynamic Mobility",

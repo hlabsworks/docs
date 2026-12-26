@@ -342,8 +342,8 @@
       }
     ],
     "description": "肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "月曜ウォームアップ: 動的モビリティ",
       "en": "Mon Warm-up: Dynamic Mobility",

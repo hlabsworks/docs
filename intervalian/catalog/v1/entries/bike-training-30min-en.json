@@ -249,8 +249,8 @@
         }
       ],
       "description": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1.",
-      "estimatedKcalMin": 25,
-      "estimatedKcalMax": 35,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 40,
       "names": {
         "ja": "自転車ウォームアップ: 乗車のまま6分",
         "en": "Bike Warm-up: On-the-Bike 6 min",
@@ -352,8 +352,8 @@
         }
       ],
       "description": "Prep (1 min): spin in a light gear, settle breathing, check the road ahead. 8 reps of 40s hard + 20s easy. Cooldown (1 min): shift light and loosen the legs before Main 2.",
-      "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "names": {
         "ja": "自転車メイン①: 高強度ペダリング",
         "en": "Bike Main 1: High-Intensity Pedaling",
@@ -455,8 +455,8 @@
         }
       ],
       "description": "Prep (1 min): shift light and check bar pressure and core engagement. 7 reps of 40s work + 20s easy. Cooldown (1 min): relax the upper body and roll into the final cooldown.",
-      "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 65,
       "names": {
         "ja": "自転車メイン②: 上半身・体幹強化",
         "en": "Bike Main 2: Upper Body & Core",
@@ -679,8 +679,8 @@
         }
       ],
       "description": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2.",
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 30,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 25,
       "names": {
         "ja": "自転車クールダウン: 乗車のまま6分",
         "en": "Bike Cooldown: On-the-Bike 6 min",

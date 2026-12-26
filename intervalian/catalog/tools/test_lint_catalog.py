@@ -785,13 +785,13 @@ class MenuAndSegmentTest(LintCase):
         # RoutineDurationCalculator would show exactly that total.
         for entry_id in (INTERVAL_ROUTINE, TRANSLATION):
             self.edit_index_entry(entry_id, lambda e: e.update(estimatedSeconds=e["estimatedSeconds"] - 240))
-        # the kcal pair of that item halves too (KcalEstimate.scaled: 100-140 x 4/8 = 50-70)
+        # the kcal pair of that item halves too (KcalEstimate.scaled: 60-85 x 4/8 = 30-43)
         rc, out = self.lint()
         self.assertRed(out, rc, "kcal-mismatch", INTERVAL_ROUTINE)
         for entry_id in (INTERVAL_ROUTINE, TRANSLATION):
             self.edit_index_entry(
                 entry_id,
-                lambda e: e.update(estimatedKcalMin=e["estimatedKcalMin"] - 50, estimatedKcalMax=e["estimatedKcalMax"] - 70),
+                lambda e: e.update(estimatedKcalMin=e["estimatedKcalMin"] - 30, estimatedKcalMax=e["estimatedKcalMax"] - 42),
             )
         rc, out = self.lint()
         self.assertEqual((rc, self.error_lines(out)), (0, []), out)

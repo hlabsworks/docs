@@ -277,8 +277,8 @@
         }
       ],
       "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
-      "estimatedKcalMin": 8,
-      "estimatedKcalMax": 16,
+      "estimatedKcalMin": 7,
+      "estimatedKcalMax": 10,
       "names": {
         "ja": "日曜午後ウォームアップ: 関節ほぐし",
         "en": "Sun PM Warm-up: Gentle Joint Loosener",
@@ -764,8 +764,8 @@
         }
       ],
       "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 40,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午後メイン①: モビリティストレッチ",
         "en": "Sun PM Main 1: Mobility Stretch",
@@ -1192,8 +1192,8 @@
         }
       ],
       "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
-      "estimatedKcalMin": 36,
-      "estimatedKcalMax": 54,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午後メイン②: コアスタビリティ",
         "en": "Sun PM Main 2: Core Stability",
@@ -1679,8 +1679,8 @@
         }
       ],
       "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午後クールダウン: 仕上げのディープリラックス",
         "en": "Sun PM Cooldown: Deep Relaxation Finisher",

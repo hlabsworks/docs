@@ -460,8 +460,8 @@
       }
     ],
     "description": "全身HIITと体幹保持種目(ホロウボディホールド・ロシアンツイスト)で疲労した脚・胸・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-    "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "金曜クールダウン: 全身・体幹ケアストレッチ",
       "en": "Fri Cooldown: Full-Body & Core Recovery Stretch",

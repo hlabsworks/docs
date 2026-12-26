@@ -460,8 +460,8 @@
       }
     ],
     "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
-    "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "日曜午後クールダウン: 仕上げのディープリラックス",
       "en": "Sun PM Cooldown: Deep Relaxation Finisher",

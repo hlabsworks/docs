@@ -677,6 +677,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-12-18T00:00:00Z",
       "updatedAt": "2026-12-18T00:00:00Z",
+      "exerciseType": 0,
       "segments": [
         {
           "id": "cat-routine-bedtime-m2-s1",

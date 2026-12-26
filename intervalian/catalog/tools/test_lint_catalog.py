@@ -129,6 +129,10 @@ class RealCatalogTest(LintCase):
         _, out = self.run_lint("--root", str(REAL_ROOT))
         self.assertNotIn("orphan-entry", out)
 
+    def test_every_entry_has_an_exercise_type(self):
+        _, out = self.run_lint("--root", str(REAL_ROOT))
+        self.assertNotIn("exercise-type-undecided", out)
+
 
 class IndexFileTest(LintCase):
     def test_missing_index(self):
@@ -1466,6 +1470,237 @@ class KcalEstimateTest(LintCase):
         self.assertEqual(lint_catalog.expected_routine_kcal(doc), (60, 90))
         menu["estimatedKcal"] = None
         self.assertIsNone(lint_catalog.expected_routine_kcal(doc))
+
+
+class ExerciseTypeTest(LintCase):
+    """exerciseType of a menu / routine (app: CatalogExerciseTypeMapper)."""
+
+    MENU = "interval-walking-30"  # category cardio, has an -en twin
+    OTHER_MENU = "kegel-5"  # category health, likewise
+    RUN_ROUTINE = "routine-run-full"  # category sports; most of its time is cardio / sports menus
+    BEDTIME = "routine-bedtime"  # category health; sleep-stretch-10, then the shorter breathing-478
+
+    def setUp(self):
+        super().setUp()
+
+        # The real documents may or may not carry the key. Every test starts without it
+        # and sets the values it is about.
+        def without_key(pairs):
+            return {key: value for key, value in pairs if key != "exerciseType"}
+
+        for path in (self.root / "entries").rglob("*.json"):
+            text = path.read_text(encoding="utf-8")
+            if '"exerciseType"' in text:
+                data = json.loads(text, object_pairs_hook=without_key)
+                path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+        # The tests set values in single documents, so no other entry of the copy may have
+        # to repeat them: no routine that embeds the two menus, no translation of the
+        # weekly routines or their menus.
+        alone = {menu + suffix for menu in (self.MENU, self.OTHER_MENU) for suffix in ("", "-en")}
+        weekly = (ROUTINE, "mon-chest-shoulders")
+
+        def keep(e):
+            return not alone & set(e.get("menuEntryIds") or []) and not (e.get("translationOf") or "").startswith(weekly)
+
+        self.edit_index(lambda d: d.update(entries=[e for e in d["entries"] if keep(e)]))
+        shutil.rmtree(self.pristine)
+        shutil.copytree(self.root, self.pristine)
+
+    def set_type(self, value, *targets):
+        """A target is an entry id, or (routine id, position) for a menu embedded in it."""
+        for target in targets:
+            entry_id, position = target if isinstance(target, tuple) else (target, None)
+
+            def apply(d, p=position):
+                item = d["menus"][p] if p is not None else d.get("menu") or d["routine"]
+                item["exerciseType"] = value
+
+            self.edit_entry(entry_id, apply)
+
+    def lint_without_errors(self):
+        rc, out = self.lint()
+        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+        return out
+
+    def undecided(self, out):
+        return re.findall(r"^WARN entries/(\S+)\.json: \[exercise-type-undecided\]", out, re.MULTILINE)
+
+    def test_only_ints_from_0_to_8_pass_in_a_menu_a_routine_and_an_embedded_menu(self):
+        # One lint run covers every bad value: each goes into documents of its own.
+        entries = self.index()["entries"]
+        menus = [e["id"] for e in entries if e["type"] == "menu"]
+        routines = [e["id"] for e in entries if e["type"] == "routine"]
+        expected = []
+        for value, menu, routine in zip((True, "5", 5.0, None, 9, -1), menus, routines):
+            self.set_type(value, menu, routine, (routine, 0))
+            expected += [(e, kind, repr(value)) for e, kind in ((menu, "menu"), (routine, "routine"), (routine, "menu"))]
+        self.assertEqual(len(expected), 18)
+        rc, out = self.lint()
+        self.assertEqual(rc, 1, out)
+        found = re.findall(
+            r"^ERROR entries/(\S+)\.json: \[exercise-type\] (menu|routine) \S+: "
+            r"exerciseType must be an int from 0 to 8, got (.+?);",
+            out,
+            re.MULTILINE,
+        )
+        self.assertCountEqual(found, expected, out)
+        self.restore()
+        for value, routine in ((0, ROUTINE), (8, "mon-chest-shoulders")):
+            self.set_type(value, routine, (routine, 0), f"{routine}-warmup")
+        self.lint_without_errors()
+
+    def test_embedded_menu_must_carry_the_value_of_its_standalone_entry(self):
+        # The four menus of ROUTINE in order; None = no key.
+        parts = (("warmup", 6, 1), ("main1", 1, None), ("main2", None, 0), ("stretch", 6, 6))
+        for position, (part, inline, standalone) in enumerate(parts):
+            if inline is not None:
+                self.set_type(inline, (ROUTINE, position))
+            if standalone is not None:
+                self.set_type(standalone, f"{ROUTINE}-{part}")
+        rc, out = self.lint()
+        for part, inline, standalone in parts[:3]:
+            self.assertRed(
+                out,
+                rc,
+                "inline-menu-mismatch",
+                f"{ROUTINE}-{part}: exerciseType differs (inline {inline} vs standalone {standalone})",
+            )
+        self.assertEqual(len(self.error_lines(out)), 3, out)
+        self.restore()
+        self.lint_without_errors()
+
+    def test_value_missing_in_a_routine_with_break_menus_is_named(self):
+        # The break menus leave more items than entries to match, which alone would take
+        # the copy for an inline-only menu.
+        doc = json.loads(self.entry_path(self.RUN_ROUTINE).read_text(encoding="utf-8"))
+        self.assertGreater(len(doc["routine"]["items"]), len(self.index_entry(self.RUN_ROUTINE)["menuEntryIds"]))
+        self.set_type(4, "running-drills-15")
+        _, out = self.lint()
+        lines = [line for line in self.error_lines(out) if f"entries/{self.RUN_ROUTINE}.json:" in line]
+        self.assertEqual(len(lines), 1, out)
+        self.assertIn("[inline-menu-mismatch]", lines[0])
+        self.assertIn("running-drills-15: exerciseType differs (inline None vs standalone 4)", lines[0])
+
+    def test_translation_must_carry_the_value_of_its_source(self):
+        # (source entry, its value, the value of its -en twin); None = no key.
+        pairs = ((self.MENU, None, 5), (self.OTHER_MENU, 0, None), (self.RUN_ROUTINE, 4, 8))
+        for source, value, twin_value in pairs:
+            if value is not None:
+                self.set_type(value, source)
+            if twin_value is not None:
+                self.set_type(twin_value, source + "-en")
+        rc, out = self.lint()
+        for source, value, twin_value in pairs:
+            self.assertRed(
+                out,
+                rc,
+                "translation-metadata",
+                f"exerciseType {twin_value} differs from its source {source!r} ({value})",
+            )
+        self.assertEqual(len(self.error_lines(out)), 3, out)
+        for source, _, _ in pairs:
+            self.set_type(7, source, source + "-en")
+        self.lint_without_errors()
+
+    def test_translation_check_skips_a_document_that_was_rejected(self):
+        self.set_type(9, self.MENU, self.OTHER_MENU + "-en")
+        self.set_type(5, self.MENU + "-en", self.OTHER_MENU)
+        rc, out = self.lint()
+        self.assertEqual(rc, 1, out)
+        self.assertEqual([line.split("[")[1].split("]")[0] for line in self.error_lines(out)], ["exercise-type"] * 2, out)
+
+    def test_undecided_entry_warns_until_its_document_says(self):
+        values = {self.MENU: 5, self.OTHER_MENU: 0, self.RUN_ROUTINE: 4}
+        out = self.lint_without_errors()
+        for entry_id in values:
+            for twin in (entry_id, entry_id + "-en"):
+                self.assertEqual(self.undecided(out).count(twin), 1, out)
+        self.assertRegex(out, rf"WARN entries/{self.MENU}\.json: .*'cardio'.* add exerciseType to its \"menu\"")
+        self.assertRegex(out, rf"WARN entries/{self.RUN_ROUTINE}\.json: .*'sports'.* add exerciseType to its \"routine\"")
+        for entry_id, value in values.items():
+            self.set_type(value, entry_id, entry_id + "-en")
+        out = self.lint_without_errors()
+        for entry_id in values:
+            for twin in (entry_id, entry_id + "-en"):
+                self.assertNotIn(twin, self.undecided(out))
+
+    def test_entry_the_app_can_decide_needs_no_value(self):
+        undecided = self.undecided(self.lint_without_errors())
+        self.assertNotIn("tabata-basic", undecided)  # category hiit
+        self.assertNotIn("fatburn-bike-z2", undecided)  # no category, tag cycling
+        # The routine's own category would leave it undecided; its longest menu decides.
+        self.assertEqual(self.index_entry(self.BEDTIME)["category"], "health")
+        self.assertIn("breathing-478", undecided)
+        self.assertNotIn(self.BEDTIME, undecided)
+
+    def test_routine_whose_longest_group_is_undecided_uses_its_own_fields(self):
+        self.assertIn(self.RUN_ROUTINE, self.undecided(self.lint_without_errors()))
+        for fields in ({"category": "hiit"}, {"tags": ["strength"]}):
+            with self.subTest(fields=fields):
+
+                def apply(e, f=fields):
+                    e.pop("category")
+                    e.update(f)
+
+                for entry_id in (self.RUN_ROUTINE, self.RUN_ROUTINE + "-en"):
+                    self.edit_index_entry(entry_id, apply)
+                self.assertNotIn(self.RUN_ROUTINE, self.undecided(self.lint_without_errors()))
+                self.restore()
+
+    def test_tie_goes_to_the_group_listed_first(self):
+        # Only the index changes, so other rules fail too; this reads the undecided lines alone.
+        seconds = self.index_entry("sleep-stretch-10")["estimatedSeconds"]
+        self.edit_index_entry("breathing-478", lambda e: e.update(estimatedSeconds=seconds))
+        _, out = self.lint()
+        self.assertNotIn(self.BEDTIME, self.undecided(out))
+        self.edit_index_entry(self.BEDTIME, lambda e: e["menuEntryIds"].reverse())
+        _, out = self.lint()
+        self.assertIn(self.BEDTIME, self.undecided(out))
+
+    @staticmethod
+    def fake_entry(category=None, tags=(), seconds=60, menus=()):
+        return {
+            "type": "routine" if menus else "menu",
+            "category": category,
+            "tags": list(tags),
+            "estimatedSeconds": seconds,
+            "menuEntryIds": list(menus),
+        }
+
+    def test_type_from_category_and_tags_follows_the_app(self):
+        by_category = dict(hiit=1, strength=2, stretch=6, study=0, life=0, music=0, cardio=None, sports=None, health=None)
+        self.assertEqual(set(by_category), lint_catalog.CATEGORY_VALUES)
+        for category, expected in by_category.items():
+            # A category decides alone: the tag would say cycling.
+            entry = self.fake_entry(category, ["cycling"])
+            self.assertEqual(lint_catalog.derived_exercise_type(entry, {}), expected, category)
+        for tags, expected in (
+            (["strength", "hiit", "cycling", "study"], 0),
+            (["strength", "hiit", "cycling"], 3),
+            (["strength", "hiit"], 1),
+            (["mobility", "strength"], 2),
+            (["mobility"], 6),
+            (["mobility", "cardio"], None),
+            (["life"], None),
+            ([], None),
+        ):
+            self.assertEqual(lint_catalog.derived_exercise_type(self.fake_entry(tags=tags), {}), expected, tags)
+
+    def test_type_from_the_menus_of_a_routine_follows_the_app(self):
+        by_id = {
+            "stretch": self.fake_entry("stretch", seconds=40),
+            "study": self.fake_entry("study", seconds=60),
+            "empty": self.fake_entry("stretch", seconds=0),
+        }
+        for menus, expected in (
+            (["stretch", "study"], 0),
+            (["stretch", "study", "stretch"], 6),  # 80 s in two parts beat 60 s
+            (["empty"], 1),  # takes no time, so the routine's own category decides
+            (["stretch", "gone"], 1),  # not all in the index: likewise
+        ):
+            routine = self.fake_entry("hiit", menus=menus)
+            self.assertEqual(lint_catalog.derived_exercise_type(routine, by_id), expected, menus)
 
 
 class MinifyIndexTest(LintCase):

@@ -41,3 +41,4 @@ legs-up-wall
 cycling-riding
 wrist-forearm-stretch
 thoracic-rotation-quadruped
+knees-to-chest-supine

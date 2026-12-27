@@ -56,7 +56,7 @@
         "description": "Breathing harder; aim for fat-burning zone 2",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -115,7 +115,7 @@
         "description": "Breathing harder; aim for fat-burning zone 2",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -174,7 +174,7 @@
         "description": "Breathing harder; aim for fat-burning zone 2",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -233,7 +233,7 @@
         "description": "Breathing harder; aim for fat-burning zone 2",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -292,7 +292,7 @@
         "description": "Breathing harder; aim for fat-burning zone 2",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -351,7 +351,7 @@
         "description": "Breathing harder; aim for fat-burning zone 2",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -396,7 +396,7 @@
       "sw": "Kutembea kwa Vipindi Kuchoma Mafuta"
     },
     "descriptions": {
-      "ja": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。",
+      "ja": "準備1分→ウォームアップ3分→(はや歩き3分+ゆっくり2分)を繰り返し、最後ははや歩きで終了→クールダウン3分。はや歩きは話せるが歌えないくらいの強さが目安です。",
       "en": "One minute to prepare, a 3-minute easy warm-up, then 3 minutes brisk and 2 minutes easy, repeated, ending on a brisk block, and a 3-minute cooldown. Brisk means you can talk but not sing."
     }
   }

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intervalian のワークアウトを Google Fit・Google Health・Samsung Health で見る方法（ヘルスコネクト連携）</title>
+  <meta name="description" content="Intervalian で終えた HIIT・筋トレ・ウォーキングなどのワークアウトを、ヘルスコネクトを通して Google Fit・Google Health・Samsung Health で見るための設定を、画面の写真つきで説明します。ワークアウトが出ないときの確かめ方も載せています。">
+  <link rel="canonical" href="https://hlabsworks.com/docs/intervalian/health-connect.html">
+  <link rel="alternate" hreflang="ja" href="https://hlabsworks.com/docs/intervalian/health-connect.html">
+  <link rel="alternate" hreflang="en" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="stylesheet" href="health-guide.css">
+  <noscript><style>.switch { display: none; }</style></noscript>
+  <script src="health-guide.js" defer></script>
+</head>
+<body>
+  <div class="switch">
+    <label>機種<select name="device" autocomplete="off"><option value="health-connect.html" selected>Android</option><option value="apple-health.html">iPhone</option></select></label>
+    <label>言語（Language）<select name="language" autocomplete="off"><option value="health-connect-en.html?lang=en" lang="en">English</option><option value="health-connect.html" lang="ja" selected>日本語</option></select></label>
+  </div>
+  <noscript><p class="lang-switch"><a href="apple-health.html">iPhone</a> <a href="health-connect-en.html?lang=en" hreflang="en" lang="en">English</a></p></noscript>
+
+  <h1><span>Intervalian の</span><span>ワークアウトを、</span><span>Google Fit・</span><span>Google Health・</span><span>Samsung Health で見る</span></h1>
+
+  <p>Intervalian の「ヘルスケア連携」をオンにすると、終えたワークアウトが Android の「ヘルスコネクト」に記録されます。記録したワークアウトは、Google Fit・Google Health・Samsung Health で、歩数や体重といっしょに振り返れます。設定は、次の 2 つだけです。</p>
+  <ol>
+    <li><a href="#intervalian">Intervalian で、ヘルスケア連携をオンにする</a></li>
+    <li>見たいアプリで、ヘルスコネクトの読み取りを許可する</li>
+  </ol>
+  <ul class="jump" role="list">
+    <li><a href="#google-fit">Google Fit</a></li>
+    <li><a href="#google-health">Google Health（旧 Fitbit）</a></li>
+    <li><a href="#samsung-health">Samsung Health</a></li>
+    <li><a href="#trouble">ワークアウトが出ないとき</a></li>
+  </ul>
+  <p class="small">画像の横の矢印は、押す所や見る所です。Intervalian 1.1.0 以上と、Android 9 以上のスマートフォンで使えます。無料版でも使えます。iPhone では、<a href="apple-health.html">「ヘルスケア」アプリで見る方法</a>をご覧ください。</p>
+
+  <h2 id="intervalian"><span>1. Intervalian で、</span><span>ヘルスケア連携を</span><span>オンにする</span></h2>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Intervalian の右上の歯車から「設定」を開き、「ヘルスケア連携」の<strong>「ヘルスコネクト」</strong>をタップします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/iv-settings.webp" alt="Intervalian の設定。「ヘルスケア連携」の下に「ヘルスコネクト」の行がある" width="540" height="380" loading="lazy"><i class="l" style="top:82.6%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>「終えたワークアウトを記録」</strong>をオンにします。次の許可の画面が出ます。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/iv-switch.webp" alt="ヘルスコネクトの画面。「終えたワークアウトを記録」と「消費カロリーの目安も記録」がオンになっている" width="540" height="320" loading="lazy"><i class="l" style="top:40.6%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>「すべて許可」</strong>をオンにして「許可する」（端末によっては「許可」）を押します。</p>
+        <p>はじめてヘルスコネクトを使うときは、先に「ヘルスコネクトを使ってみる」の画面が出ます。「使ってみる」を押して進んでください。</p>
+        <p>消費カロリーも残したいときは、Intervalian の画面に戻って「消費カロリーの目安も記録」をオンにします。もう一度出る許可の画面で、同じように許可します。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/iv-perm.webp" alt="Intervalian にデータへのアクセスを許可するかを聞く画面。「すべて許可」のスイッチがある" width="540" height="767" loading="lazy"><i class="l" style="top:88.9%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>ワークアウト（メニューやルーティン）を最後まで終えます。<strong>「ヘルスコネクトに記録しました」</strong>と出れば、準備はできています。</p>
+        <p>自分で作ったメニューなど、種類が決まっていないメニューでは、「ヘルスコネクトに記録しますか?」と出ます。種類を選んで「記録する」を押すと、次からは自動で記録します。選ばずに閉じた回は、記録されません。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/iv-done.webp" alt="完了の画面に「ヘルスコネクトに記録しました」と出ている" width="540" height="450" loading="lazy"><i class="l" style="top:67.8%" aria-hidden="true"></i></div>
+    </li>
+  </ol>
+  <p class="note">Android 13 以前のスマートフォンでは、「ヘルスコネクト」のアプリが必要です。入っていないときは、Intervalian の画面に出る「Google Play を開く」から入れられます。</p>
+
+  <h2 id="apps"><span>2. 見たいアプリで、</span><span>読み取りを</span><span>許可する</span></h2>
+  <p>使っているアプリの所だけを読んでください。許可のボタンは、端末によって「許可する」と出ます。</p>
+
+  <h3 id="google-fit">Google Fit で見る</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Google Fit を開きます。ホームに「Fit とヘルスコネクトを同期する」が出ていれば「始める」を、次の画面で<strong>「設定」</strong>を押します。</p>
+        <p>出ていないときは、右下の「プロフィール」→ 右上の歯車 →<strong>「Fit とヘルスコネクトを同期する」</strong>をオンにします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/fit-start.webp" alt="「Fit とヘルスコネクトを同期する」の画面。右下に「設定」のボタンがある" width="540" height="1045" loading="lazy"><i class="r" style="top:94.0%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>許可の画面で、<strong>「すべて許可」</strong>をオンにして「許可」を押します。</p>
+        <p>ワークアウトだけにしたいときは、「読み取りを許可する」の「エクササイズ」と「総消費カロリー」をオンにします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/fit-allow.webp" alt="「Fit にヘルスコネクトへのアクセスを許可しますか？」の画面。「すべて許可」のスイッチがある" width="540" height="545" loading="lazy"><i class="l" style="top:93.8%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>「完了」を押すと、つながります。ワークアウトは<strong>「日誌」</strong>に、メニューの名前つきで出ます。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/fit-result.webp" alt="Google Fit に出た Intervalian の「タバタ式ベーシック」。日時と Intervalian のアイコンが出ている" width="540" height="270" loading="lazy"></div>
+    </li>
+  </ol>
+  <p class="small">Google は、2027 年に、個人向けの健康アプリを Google Health にまとめていくと案内しています（<a href="https://developer.android.com/health-and-fitness/health-connect/ui/promote" rel="noopener">Google の案内（英語）</a>）。これから使い始めるなら、Google Health が向いています。</p>
+
+  <h3 id="google-health">Google Health（旧 Fitbit）で見る</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Google Health を開き、<strong>左上のアイコン</strong>をタップします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/gh-open.webp" alt="Google Health の左上にある、接続のアイコン" width="400" height="150" loading="lazy"><i class="l" style="top:29.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>「パートナー アプリ」</strong>をタップします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/gh-partner.webp" alt="「接続」の画面。「アプリとサービス」の下に「パートナー アプリ」がある" width="540" height="700" loading="lazy"><i class="l" style="top:75.5%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>「お気に入りの健康アプリの同期」</strong>をタップし、「設定」→「同意する」と進みます。同期するデータを選ぶ画面が出たら、フィットネスのデータを選んで「続行」を押します。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/gh-sync.webp" alt="「パートナー アプリ」の画面。いちばん上に「お気に入りの健康アプリの同期」がある" width="540" height="288" loading="lazy"><i class="l" style="top:76.0%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>許可の画面で、<strong>「すべて許可」</strong>をオンにして「許可」を押します。</p>
+        <p>ワークアウトだけにしたいときは、「読み取りを許可する」の「エクササイズ」をオンにします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/gh-allow.webp" alt="「Health にヘルスコネクトへのアクセスを許可しますか？」の画面。「すべて許可」のスイッチがある" width="540" height="565" loading="lazy"><i class="l" style="top:91.2%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>もう 1 枚、許可の画面が出ます。<strong>「過去のデータへのアクセス」</strong>をオンにして「許可」を押します。</p>
+        <p>ここで「許可しない」を選ぶと、接続の設定が完了しませんでした。「バックグラウンドでのデータアクセス」は、オフのままでもワークアウトが出ます。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/gh-more.webp" alt="「Health に次のアクセスも許可しますか？」の画面。「過去のデータへのアクセス」がオンになっている" width="540" height="1045" loading="lazy"><i class="l" style="top:27.4%" aria-hidden="true"></i><i class="r" style="top:96.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>「完了」を押すと、つながります。ワークアウトは、「今日」の画面の「データ」→「フィットネスとアクティビティ」→<strong>「エクササイズした日」</strong>に出ます。</p>
+        <p>出るのは、ワークアウトの種類・時刻・長さです。メニューの名前と消費カロリーは出ませんでした。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/gh-result.webp" alt="Google Health の「エクササイズ」の画面。今日の欄に HIIT が 2 件出ている" width="540" height="860" loading="lazy"></div>
+    </li>
+  </ol>
+
+  <h3 id="samsung-health">Samsung Health で見る</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Samsung Health を開き、右上の「︙」から<strong>「設定」</strong>を開きます。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/sh-menu.webp" alt="Samsung Health の右上のメニューを開いた所。いちばん下に「設定」がある" width="540" height="330" loading="lazy"><i class="r" style="top:85.6%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>「プライバシー」の<strong>「健康およびウェルネスデータの処理への同意」</strong>を見ます。オフなら、内容を読み、同意できるときはオンにします。オフのあいだは、ワークアウトが入りませんでした。</p>
+        <p>次に、同じ画面の<strong>「ヘルスコネクト」</strong>をタップします。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/sh-settings.webp" alt="Samsung Health の設定。「ヘルスコネクト」の行と、「健康およびウェルネスデータの処理への同意」のスイッチがある" width="540" height="440" loading="lazy"><i class="l" style="top:17.0%" aria-hidden="true"></i><i class="l" style="top:91.4%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>ヘルスコネクトが開いたら、「アプリの権限」→「Samsung Health」とタップし、<strong>「すべて許可」</strong>をオンにします。</p>
+        <p>ワークアウトだけにしたいときは、「読み取りの許可」の次の 7 つをオンにします。1 つでもオフだと、ワークアウトは入りません。</p>
+        <p>エクササイズ / 総消費カロリー / 距離 / 速度 / 心拍数 / 体力 / 最大酸素摂取量</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/sh-allow.webp" alt="ヘルスコネクトの「アプリのアクセス権」の画面。Samsung Health の「すべて許可」のスイッチがある" width="540" height="450" loading="lazy"><i class="l" style="top:51.1%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Intervalian でワークアウトを 1 回終えてから、Samsung Health をいったん終了して開き直します。1 分ほど待ってから、ホームの上にある「走る人」のアイコン（活動）をタップすると、<strong>「今週のトレーニング」</strong>にワークアウトが出ます。</p>
+        <p>HIIT は「他のトレーニング」という名前で出て、詳しい画面の下に「Intervalianからのデータです。」と付きます。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/sh-result.webp" alt="Samsung Health のワークアウトの画面。他のトレーニング、4 分 10 秒、30 kcal、「Intervalianからのデータです。」と出ている" width="540" height="780" loading="lazy"></div>
+    </li>
+  </ol>
+  <div class="note">
+    <ul>
+      <li>入るのは、許可したあとに終えたワークアウトです。前に終えたワークアウトは入りませんでした。</li>
+      <li>「Samsungクラウドと同期」は、オフのままでも使えます。</li>
+    </ul>
+  </div>
+
+  <h2 id="trouble">ワークアウトが出ないとき</h2>
+  <p>上から順に確かめてください。</p>
+  <ol class="steps" role="list">
+    <li class="wide">
+      <div class="text">
+        <p><strong>Intervalian が記録しているか</strong></p>
+        <p>ワークアウトを終えた画面に「ヘルスコネクトに記録しました」と出ているかを見ます。「ヘルスコネクトに記録できていません」と出たときは、「設定を確認」から、書き込みを許可してください。</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>ヘルスコネクトに記録があるか</strong></p>
+        <p>スマートフォンの「設定」を開き、検索で「ヘルスコネクト」と入れて開きます。「データとアクセス」→「エクササイズ」とタップし、「エントリ」に Intervalian のワークアウトが並んでいれば、記録はできています。</p>
+        <p>「エントリ」が見当たらないとき（Android 13 など）は、「データとアクセス」→「アクティビティ」→「エクササイズ」→「すべてのエントリを表示」の順に進みます。</p>
+        <p class="small">この画面のメニューは、英語の名前で保存した例です。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ja/hc-entries.webp" alt="ヘルスコネクトの「エクササイズ」の画面。「エントリ」に Intervalian の高強度インターバル トレーニングが出ている" width="540" height="530" loading="lazy"></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>見たいアプリが許可されているか</strong></p>
+        <p>同じ「エクササイズ」の画面で「アクセス」をタップし、「エクササイズの読み取り許可」に、見たいアプリの名前があるかを見ます（「アクセス」が見当たらないときは、「エクササイズ」の画面にそのまま並んでいます）。無いときは、<a href="#apps">「2. 見たいアプリで、読み取りを許可する」</a>に戻ってください。</p>
+      </div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>見たいアプリを開き直す</strong></p>
+        <p>新しいワークアウトは、アプリを開いたときに読み込まれます。いったん終了して開き直し、1 分ほど待ってください。</p>
+      </div>
+    </li>
+  </ol>
+  <dl>
+    <dt>記録しないもの</dt>
+    <dd>1 分に満たないワークアウト、途中でやめたりアクションを飛ばしたりして 3 分に満たなかったワークアウト、勉強・ポモドーロ・呼吸法などワークアウトではないメニュー、オンにする前の履歴は、記録しません。</dd>
+    <dt>消費カロリーが付かない</dt>
+    <dd>「消費カロリーの目安も記録」がオンで、目安のあるカタログのメニューを最後まで終えたときだけ付きます。Google Health には、オンにしていても出ませんでした。</dd>
+    <dt>ここに無いアプリで見たい</dt>
+    <dd>ヘルスコネクトから「エクササイズ」を読み取るアプリなら、ワークアウトが出ることがあります。読み取るデータはアプリごとに違うので、そのアプリの説明をご確認ください。</dd>
+    <dt>同じワークアウトが 2 つ出る</dt>
+    <dd>スマートウォッチや別のアプリでも同じワークアウトを記録していると、2 つ並ぶことがあります。どちらかの記録をオフにしてください。</dd>
+  </dl>
+
+  <h2 id="stop">やめるとき・消すとき</h2>
+  <ul>
+    <li><strong>ヘルスケア連携をやめる</strong>: Intervalian の「終えたワークアウトを記録」をオフにします。それ以降は記録しません。</li>
+    <li><strong>ほかのアプリに見せるのをやめる</strong>: ヘルスコネクトの「アプリの権限」で、そのアプリの許可をオフにします。</li>
+    <li><strong>記録を消す</strong>: ヘルスコネクトで消します。Intervalian の履歴を消しても、ヘルスコネクトの記録は残ります。ほかのアプリに入った分は、そのアプリで消してください。</li>
+  </ul>
+  <p>Intervalian は、ヘルスコネクトにあるほかの健康データを読み取りません。くわしくは<a href="privacy.html">プライバシーポリシー</a>の 2.4 をご覧ください。</p>
+
+  <h2>Intervalian について</h2>
+  <p>Intervalian は、次の動きと残り時間を声で教えるインターバルタイマーです。HIIT・タバタ・筋トレ・ウォーキングのメニューを、カタログから選ぶか、秒単位で自分で作れます。</p>
+  <p class="badges"><a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_health_connect" rel="noopener">Google Play で見る</a></p>
+  <p>わからない所があれば、<a href="mailto:info@hlabsworks.com">info@hlabsworks.com</a> までお知らせください。</p>
+
+  <p class="small">画面は、2026 年 12 月 29 日に、Galaxy Note20 Ultra（Android 13）と、パソコンの上で動かした Android 16 で写したものです。各アプリの更新で、名前や場所が変わることがあります。各社の説明: <a href="https://support.google.com/fit/answer/12830119?hl=ja" rel="noopener">Google Fit</a> / <a href="https://support.google.com/googlehealth/answer/14506680?hl=ja" rel="noopener">Google Health</a> / <a href="https://developer.samsung.com/health/health-connect-faq.html" rel="noopener">Samsung Health（英語）</a>。Android は Google LLC の商標です。Google Fit、Google Health、Fitbit、Samsung Health は、それぞれの会社の商標です。Intervalian は、これらの会社が提供するものではありません。</p>
+
+  <div class="footer">
+    <p><a href="index.html">Intervalian</a> — © 2026 H Labs Works</p>
+  </div>
+</body>
+</html>

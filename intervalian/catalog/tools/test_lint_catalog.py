@@ -210,10 +210,8 @@ class IndexEntryFieldTest(LintCase):
     def red_entry(self, entry_id, fn, rule, contains=""):
         self.red_green(lambda: self.edit_index_entry(entry_id, fn), rule, contains)
 
-    def test_level_is_optional(self):
-        self.assertNotIn("level", self.index_entry(SINGLE))
-        rc, out = self.lint()
-        self.assertEqual((rc, self.error_lines(out)), (0, []), out)
+    def test_level_is_required(self):
+        self.red_entry(SINGLE, lambda e: e.pop("level", None), "index-level", "missing")
 
     def test_valid_category_and_level_pass(self):
         self.edit_index_entry(SINGLE, lambda e: e.update(category="life", level="advanced"))

@@ -210,8 +210,8 @@ class IndexEntryFieldTest(LintCase):
     def red_entry(self, entry_id, fn, rule, contains=""):
         self.red_green(lambda: self.edit_index_entry(entry_id, fn), rule, contains)
 
-    def test_category_and_level_are_optional_on_existing_entries(self):
-        self.assertNotIn("category", self.index_entry(SINGLE))
+    def test_level_is_optional(self):
+        self.assertNotIn("level", self.index_entry(SINGLE))
         rc, out = self.lint()
         self.assertEqual((rc, self.error_lines(out)), (0, []), out)
 
@@ -251,6 +251,9 @@ class IndexEntryFieldTest(LintCase):
             "translation-metadata",
             "level",
         )
+
+    def test_category_is_required(self):
+        self.red_entry(SINGLE, lambda e: e.pop("category", None), "index-category", "missing")
 
     def test_unknown_category(self):
         self.red_entry(SINGLE, lambda e: e.update(category="yoga"), "index-category", "yoga")
@@ -1628,11 +1631,16 @@ class ExerciseTypeTest(LintCase):
     def test_entry_the_app_can_decide_needs_no_value(self):
         undecided = self.undecided(self.lint_without_errors())
         self.assertNotIn("tabata-basic", undecided)  # category hiit
-        self.assertNotIn("fatburn-bike-z2", undecided)  # no category, tag cycling
         # The routine's own category would leave it undecided; its longest menu decides.
         self.assertEqual(self.index_entry(self.BEDTIME)["category"], "health")
         self.assertIn("breathing-478", undecided)
         self.assertNotIn(self.BEDTIME, undecided)
+
+    def test_tags_decide_only_without_a_category(self):
+        self.assertIn("fatburn-bike-z2", self.undecided(self.lint_without_errors()))  # category cardio
+        for entry_id in ("fatburn-bike-z2", "fatburn-bike-z2-en"):
+            self.edit_index_entry(entry_id, lambda e: e.pop("category"))
+        self.assertNotIn("fatburn-bike-z2", self.undecided(self.lint()[1]))  # tag cycling
 
     def test_routine_whose_longest_group_is_undecided_uses_its_own_fields(self):
         self.assertIn(self.RUN_ROUTINE, self.undecided(self.lint_without_errors()))
@@ -1645,7 +1653,7 @@ class ExerciseTypeTest(LintCase):
 
                 for entry_id in (self.RUN_ROUTINE, self.RUN_ROUTINE + "-en"):
                     self.edit_index_entry(entry_id, apply)
-                self.assertNotIn(self.RUN_ROUTINE, self.undecided(self.lint_without_errors()))
+                self.assertNotIn(self.RUN_ROUTINE, self.undecided(self.lint()[1]))
                 self.restore()
 
     def test_tie_goes_to_the_group_listed_first(self):

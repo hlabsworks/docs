@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-29T00:00:00Z",
+  "updatedAt": "2026-12-30T00:00:00Z",
   "entries": [
     {
       "id": "newyear-reset-hiit-15",
@@ -6649,6 +6649,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 7200,
@@ -6711,6 +6712,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 7200,
@@ -6775,6 +6777,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 6960,
@@ -6831,6 +6834,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 6960,
@@ -6889,6 +6893,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 3000,
@@ -6945,6 +6950,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 3000,
@@ -7003,6 +7009,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7059,6 +7066,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7117,6 +7125,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1200,
@@ -7173,6 +7182,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1200,
@@ -7231,6 +7241,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -7287,6 +7298,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -7345,6 +7357,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 5400,
@@ -7401,6 +7414,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 5400,
@@ -7459,6 +7473,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2700,
@@ -7515,6 +7530,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2700,
@@ -7573,6 +7589,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7629,6 +7646,7 @@
       "tags": [
         "study"
       ],
+      "category": "study",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7688,6 +7706,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
@@ -7747,6 +7766,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
@@ -7807,6 +7827,7 @@
       "tags": [
         "cardio"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
@@ -7865,6 +7886,7 @@
       "tags": [
         "cardio"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
@@ -7927,6 +7949,7 @@
         "cardio",
         "strength"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
@@ -7987,6 +8010,7 @@
         "cardio",
         "strength"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
@@ -8048,6 +8072,7 @@
         "cycling",
         "cardio"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -8107,6 +8132,7 @@
         "cycling",
         "cardio"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -8170,6 +8196,7 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1860,
@@ -8238,6 +8265,7 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 1860,
@@ -8309,6 +8337,7 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
@@ -8371,6 +8400,7 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
@@ -8434,6 +8464,7 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 600,
@@ -8495,6 +8526,7 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 600,
@@ -8558,6 +8590,7 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 540,
@@ -8619,6 +8652,7 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 540,
@@ -8683,6 +8717,7 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
@@ -8745,6 +8780,7 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
@@ -8805,6 +8841,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
@@ -8872,6 +8909,7 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -8931,6 +8969,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -8990,6 +9029,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -9050,6 +9090,7 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -9110,6 +9151,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
@@ -9178,6 +9220,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -9238,6 +9281,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -9298,6 +9342,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -9359,6 +9404,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -9418,6 +9464,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
@@ -9485,6 +9532,7 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -9544,6 +9592,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -9603,6 +9652,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -9663,6 +9713,7 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -9722,6 +9773,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
@@ -9789,6 +9841,7 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -9848,6 +9901,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -9907,6 +9961,7 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -9967,6 +10022,7 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -10027,6 +10083,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
@@ -10095,6 +10152,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -10155,6 +10213,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -10215,6 +10274,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -10276,6 +10336,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -10336,6 +10397,7 @@
         "cycling",
         "hiit"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2050,
@@ -10404,6 +10466,7 @@
         "hiit",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -10464,6 +10527,7 @@
         "cycling",
         "hiit"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 600,
@@ -10524,6 +10588,7 @@
         "cycling",
         "hiit"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 540,
@@ -10585,6 +10650,7 @@
         "hiit",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -10645,6 +10711,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "cardio",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1800,
@@ -10705,6 +10772,7 @@
         "strength",
         "cardio"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
@@ -10773,6 +10841,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
@@ -10833,6 +10902,7 @@
         "strength",
         "cardio"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -10893,6 +10963,7 @@
         "strength",
         "cardio"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -10954,6 +11025,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "strength",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -11013,6 +11085,7 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1880,
@@ -11079,6 +11152,7 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 270,
@@ -11138,6 +11212,7 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
@@ -11197,6 +11272,7 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
@@ -11256,6 +11332,7 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
@@ -11316,6 +11393,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 1880,
@@ -11384,6 +11462,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 390,
@@ -11444,6 +11523,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 580,
@@ -11504,6 +11584,7 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 510,
@@ -11565,6 +11646,7 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 400,

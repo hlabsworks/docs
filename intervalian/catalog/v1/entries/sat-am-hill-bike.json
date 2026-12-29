@@ -5,6 +5,7 @@
     "name": "土曜午前: 坂道バイクトレーニング",
     "createdAt": "2026-07-20T15:00:00Z",
     "updatedAt": "2026-08-08T13:00:00Z",
+    "exerciseType": 3,
     "items": [
       {
         "id": "cat-satam-r1-i1",
@@ -67,6 +68,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-26T00:00:00Z",
       "updatedAt": "2026-08-08T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m0-s1",
@@ -436,6 +438,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T15:00:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m1-s1",
@@ -539,6 +542,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T15:00:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m2-s1",
@@ -642,6 +646,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-26T00:00:00Z",
       "updatedAt": "2026-08-08T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m3-s1",

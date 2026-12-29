@@ -27,7 +27,7 @@ ERROR(ビルド失敗):
 - index.json: UTF-8 の正しい JSON・重複キーなし。`catalogVersion` = 1、`updatedAt` が日時として解釈可能(`index-field`, `catalog-version`, `json`, `utf8`)
 - index の各エントリ: アプリの `CatalogEntry.fromJson` と同じ必須項目と型。title / description は `en` 必須、`language` が `ja` なら `ja` も必須(`index-field`, `locale-text`)
 - id の重複なし(`duplicate-id`)
-- 任意項目 `category`(`hiit` / `strength` / `cardio` / `stretch` / `study` / `life` / `sports` / `music` / `health`。後ろ 3 つは第 3 弾 2026-12-18 で追加、アプリの `CatalogCategory` と同じ)と `level`(`beginner` / `intermediate` / `advanced`): 付いているときだけ、この値のどれかであること(`index-category`, `index-level`)。アプリの `CatalogEntry.fromJson` は未知のキーを無視するので、古いアプリには影響しない。既存エントリには付けていない(2026-12-17 追加分の menu から付与)
+- `category`(`hiit` / `strength` / `cardio` / `stretch` / `study` / `life` / `sports` / `music` / `health`。アプリの `CatalogCategory` と同じ): **必須**(2026-12-30 から)。無いエントリは、アプリが分類で絞り込んでいる間、一覧から消える。routine の中の menu には、ふつう routine と同じ値を付ける(routine 自身が当たると、たたんだまま出る。中の menu だけが当たると、開いた形で出る)。`level`(`beginner` / `intermediate` / `advanced`)は任意。どちらも、この値のどれかであること(`index-category`, `index-level`)。アプリの `CatalogEntry.fromJson` は未知のキーを無視するので、古いアプリには影響しない
 - 翻訳版(`translationOf` あり)と元エントリの `category` / `level` が一致すること(`translation-metadata`)
 - `entryPath`: 相対パス、`..`・スキーム・`//`・`%` 等を含まない、`entries/` 配下の実在ファイル(大文字小文字も一致)(`entry-path`)
 - routine: `menuEntryIds` が実在する menu の id だけを指し、`menuCount` と件数が一致(`menu-entry-ids`, `routine-refs-menus`, `menu-count`)

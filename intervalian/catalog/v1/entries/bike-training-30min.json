@@ -5,6 +5,7 @@
     "name": "自転車トレーニング(31分)",
     "createdAt": "2026-07-20T09:15:00Z",
     "updatedAt": "2026-08-08T13:00:00Z",
+    "exerciseType": 3,
     "items": [
       {
         "id": "cat-bike-r1-i1",
@@ -67,6 +68,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m0-s1",
@@ -290,6 +292,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m1-s1",
@@ -393,6 +396,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m2-s1",
@@ -496,6 +500,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-08T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m3-s1",

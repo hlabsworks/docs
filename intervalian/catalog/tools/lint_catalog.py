@@ -433,8 +433,9 @@ def parse_index_entry(raw, position: int, report: Report):
 
     if raw.get("menuCount") is not None and not is_int(raw.get("menuCount")):
         fail("index-field", "menuCount must be an int or null")
-    if "category" not in raw:
-        fail("index-category", "category is missing: the app hides the entry while a category filter is on")
+    for key, rule in (("category", "index-category"), ("level", "index-level")):
+        if key not in raw:
+            fail(rule, f"{key} is missing: the app hides the entry while a {key} filter is on")
     for key, allowed, rule in (("category", CATEGORY_VALUES, "index-category"), ("level", LEVEL_VALUES, "index-level")):
         if key in raw and not (isinstance(raw[key], str) and raw[key] in allowed):
             fail(rule, f"{key} must be one of {sorted(allowed)} when present, got {raw[key]!r}")

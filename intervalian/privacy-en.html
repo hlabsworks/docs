@@ -32,16 +32,16 @@
   <div class="lang-switch"><a href="privacy.html">日本語</a></div>
 
   <h1>Intervalian Privacy Policy</h1>
-  <p class="updated">Last updated: December 28, 2026</p>
+  <p class="updated">Last updated: December 29, 2026</p>
 
   <p>H Labs Works ("we", "us", or "our") operates the mobile application "Intervalian" ("the App"). This privacy policy describes how we collect, use, and protect your information.</p>
 
   <h2>1. About the App</h2>
-  <p>Intervalian lets you build menus from time blocks ("segments") and run them with a voice-guided timer. All menus, execution history, and settings you create are stored only on your device and are never sent to our servers. Only if you turn on health app sync in Settings, the App records the workouts you finish in the health store on your device (Health Connect on Android, Apple Health on iOS; see 2.4 below). The App works fully offline, except for browsing and downloading from the public menu catalog (see 2.2 below).</p>
+  <p>Intervalian lets you build menus from time blocks ("segments") and run them with a voice-guided timer. All menus, execution history, and settings you create are stored on your device and are never sent to our servers. Only if you turn on health app sync in Settings, the App records the workouts you finish in the health store on your device (Health Connect on Android, Apple Health on iOS; see 2.4 below). The App works fully offline, except for browsing and downloading from the public menu catalog (see 2.2 below).</p>
 
   <h2>2. Information We Collect</h2>
 
-  <h3>2.1 Information stored only on your device</h3>
+  <h3>2.1 Information stored on your device</h3>
   <p>All of the following is stored in an on-device database (SQLite). It is never sent to our servers or to advertising providers (for your device's own backup, see "About your device's automatic backup" in this section).</p>
   <table>
     <tr><th>Information</th><th>Purpose</th><th>Storage</th></tr>
@@ -52,7 +52,7 @@
     <tr><td>Heart rate settings (birth year, maximum heart rate, identifier and name of the registered heart rate monitor)</td><td>Calculating heart rate zones and showing heart rate during a run (see 2.3)</td><td>On device</td></tr>
     <tr><td>Health app sync settings and queue (on/off, time of the last recording, and the type, times, pauses, name and estimated calories of the workouts to record)</td><td>Recording finished workouts in the health store (see 2.4)</td><td>On device</td></tr>
   </table>
-  <p><strong>About backups:</strong> The export/import feature in Settings lets you save or restore your menus, execution history, and app settings to a local file or via your device's share sheet, entirely at your initiative. Execution history includes the time spent in each heart rate zone (see 2.3). Purchase state, heart rate settings, and the health app sync settings and queue are not included in backups. We never receive this data.</p>
+  <p><strong>About backups:</strong> The export/import feature in Settings lets you save or restore your menus, execution history, and app settings to a local file or via your device's share sheet, entirely at your initiative. Execution history includes the time spent in each heart rate zone (see 2.3). Purchase state, heart rate settings, and the health app sync settings and queue are not included in the exported file. We never receive this data.</p>
   <p><strong>About your device's automatic backup:</strong> If your device's own backup is turned on (such as iCloud Backup on iPhone and iPad, or Google's backup on Android), the information in the table above is also included in that backup. This operating system feature brings your data back, for example when you change devices. The backup is kept by its provider, such as Apple or Google; we never receive it and cannot see what is in it. If you do not want this, you can turn off the backup in your device's settings. On iPhone and iPad you can also turn off only this App in the iCloud Backup settings, which deletes this App's data from iCloud. How the backup is handled is described in the provider's privacy policy.</p>
 
   <h3>2.2 Information collected by third-party services</h3>
@@ -94,7 +94,7 @@
     <li>The App can connect to a Bluetooth LE heart rate monitor that you choose (such as a chest strap or sports watch that supports the standard heart rate service) and show your heart rate during a timer run. It also uses the heart rate for voice announcements when your heart rate zone changes.</li>
     <li>Heart rate values themselves are handled in memory only for display and voice announcements. They are not saved, not sent, and not shared with third parties, including advertising providers.</li>
     <li>When heart rate display on the run screen is turned on, your settings allow heart rate zones to be calculated (birth year or maximum heart rate), and you run a menu with a heart rate monitor connected, the App saves the time spent in each heart rate zone (how many seconds you were in each zone) on your device as part of that run's history. It is shown in History and, when you finish the run, on the completion screen. This record is included in the execution history of a backup (export), but it is never sent to our servers and is not shared with third parties, including advertising providers.</li>
-    <li>Your birth year, maximum heart rate (if you enter one), and the identifier and name of the registered heart rate monitor are stored only on your device. They are not included in backups (export) and are never sent to our servers.</li>
+    <li>Your birth year, maximum heart rate (if you enter one), and the identifier and name of the registered heart rate monitor are stored on your device. They are not included in backups (export) and are never sent to our servers.</li>
     <li>How to delete: on the "Heart rate monitor" screen in Settings, "Disconnect and forget" removes the registered monitor. Birth year and maximum heart rate are removed by clearing their input fields. "Delete heart rate settings" removes your birth year, maximum heart rate, and registered monitor from the device all at once. The time spent in each heart rate zone is deleted together with its record when you delete that record (or clear all history) on the History screen.</li>
   </ul>
 
@@ -109,7 +109,7 @@
     <li>How to delete: records that have been written remain even if you delete the history in the App or uninstall the App. To delete them, use Health Connect or the Health app.</li>
   </ul>
 
-  <h2>3. Location, Camera, Microphone, and Bluetooth</h2>
+  <h2>3. Location, Camera, Microphone, Bluetooth, and Health Permissions</h2>
   <ul>
     <li>Camera: the App requests camera permission only when you scan a menu's QR code ("Import menu" → "Scan QR code"). It is not requested when the App starts. The camera image is processed on your device to read the QR code; the App does not save it as a photo or video and does not send it anywhere. On Android, QR codes are read with Google ML Kit (the barcode scanning feature of Google Play services, which runs on the device; see 2.2). You can use everything except QR scanning without allowing the camera (menus can also be imported from a file).</li>
     <li>The App does not request microphone permission.</li>
@@ -145,7 +145,7 @@
     <li>Heart rate settings can be deleted from the "Heart rate monitor" screen in Settings (see 2.3).</li>
     <li>Uninstalling the App deletes all local data. A copy in your device's automatic backup may remain, and may come back when you reinstall the App (Android) or restore your device (see 2.1). Records already written to Health Connect or Apple Health remain (see 2.4).</li>
     <li>Deletion of data collected by Google AdMob follows Google's privacy policy.</li>
-    <li>Data on your device is stored in the area the OS reserves for the App, which other apps cannot read. The App communicates over HTTPS.</li>
+    <li>Data on your device is stored in the area the OS reserves for the App, which other apps cannot read (except for records written by health app sync; see 2.4). The App communicates over HTTPS.</li>
   </ul>
 
   <h2>8. Children's Privacy</h2>

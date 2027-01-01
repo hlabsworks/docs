@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intervalian 운동을 삼성 헬스, Google Health, Google 피트니스에서 보는 방법(헬스 커넥트 연동)</title>
+  <meta name="description" content="Intervalian에서 마친 운동을 헬스 커넥트를 통해 삼성 헬스, Google Health, Google 피트니스에서 보기 위한 설정을 화면과 함께 설명합니다. 운동이 표시되지 않을 때 확인할 점도 안내합니다.">
+  <link rel="canonical" href="https://hlabsworks.com/docs/intervalian/health-connect-ko.html">
+  <link rel="alternate" hreflang="ja" href="https://hlabsworks.com/docs/intervalian/health-connect.html">
+  <link rel="alternate" hreflang="en" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="alternate" hreflang="ko" href="https://hlabsworks.com/docs/intervalian/health-connect-ko.html">
+  <link rel="alternate" hreflang="x-default" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="stylesheet" href="health-guide.css">
+  <noscript><style>.switch { display: none; }</style></noscript>
+  <script src="health-guide.js" defer></script>
+</head>
+<body>
+  <div class="switch">
+    <label>기기<select name="device" autocomplete="off"><option value="health-connect-ko.html" selected>Android</option><option value="apple-health-en.html?lang=en">iPhone</option></select></label>
+    <label>언어 (Language)<select name="language" autocomplete="off"><option value="health-connect-en.html?lang=en" lang="en">English</option><option value="health-connect-ko.html" lang="ko" selected>한국어</option><option value="health-connect.html" lang="ja">日本語</option></select></label>
+  </div>
+  <noscript><p class="lang-switch"><a href="apple-health-en.html?lang=en">iPhone</a> <a href="health-connect-en.html?lang=en" hreflang="en" lang="en">English</a> <a href="health-connect.html" hreflang="ja" lang="ja">日本語</a></p></noscript>
+
+  <h1>Intervalian에서 한 운동을 삼성 헬스, Google Health, Google 피트니스에서 보기</h1>
+
+  <p>Intervalian의 ‘건강 앱 연동’을 켜면 마친 운동이 Android의 ‘헬스 커넥트’에 기록됩니다. 기록된 운동은 삼성 헬스, Google Health, Google 피트니스에서 걸음 수나 체중과 함께 돌아볼 수 있습니다. 설정은 다음 두 가지뿐입니다.</p>
+  <ol>
+    <li><a href="#intervalian">Intervalian에서 건강 앱 연동 켜기</a></li>
+    <li>운동을 볼 앱에서 헬스 커넥트 읽기 허용하기</li>
+  </ol>
+  <ul class="jump" role="list">
+    <li><a href="#samsung-health">삼성 헬스</a></li>
+    <li><a href="#google-health">Google Health(구 Fitbit)</a></li>
+    <li><a href="#google-fit">Google 피트니스</a></li>
+    <li><a href="#trouble">운동이 표시되지 않을 때</a></li>
+  </ul>
+  <p class="small">이미지 옆의 화살표는 누르거나 확인할 곳을 가리킵니다. Intervalian 1.1.0 이상, Android 9 이상에서 사용할 수 있습니다. 무료 버전에서도 사용할 수 있습니다. iPhone에서는 <a href="apple-health-en.html">‘건강’ 앱에서 보는 방법(영어)</a>을 확인하세요.</p>
+
+  <h2 id="intervalian">1. Intervalian에서 건강 앱 연동 켜기</h2>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Intervalian 오른쪽 위의 톱니바퀴를 눌러 ‘설정’을 열고, ‘건강 앱 연동’ 아래의 <strong>‘헬스 커넥트’</strong>를 누릅니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/iv-settings.webp" alt="Intervalian 설정. ‘건강 앱 연동’ 아래에 ‘헬스 커넥트’가 있다" width="540" height="300" loading="lazy"><i class="l" style="top:47.9%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>‘마친 운동 기록’</strong>을 켭니다. 이어서 다음 단계의 권한 화면이 나옵니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/iv-switch.webp" alt="Intervalian의 헬스 커넥트 화면. ‘마친 운동 기록’과 ‘추정 소모 칼로리도 기록’이 켜져 있다" width="540" height="320" loading="lazy"><i class="l" style="top:40.6%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>‘모두 허용’</strong>을 켜고 ‘허용’을 누릅니다.</p>
+        <p>헬스 커넥트를 처음 사용하면 ‘헬스 커넥트 시작하기’ 화면이 먼저 나옵니다. ‘시작하기’를 눌러 계속하세요.</p>
+        <p>칼로리도 남기려면 Intervalian 화면으로 돌아가 ‘추정 소모 칼로리도 기록’을 켭니다. 다시 나오는 권한 화면에서 같은 방법으로 허용합니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/iv-perm.webp" alt="Intervalian의 데이터 액세스를 허용할지 묻는 화면. ‘모두 허용’ 스위치가 있다" width="540" height="729" loading="lazy"><i class="l" style="top:88.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>운동을 하나 끝까지 마칩니다. <strong>‘헬스 커넥트에 기록했습니다’</strong>가 표시되면 1단계는 끝났습니다.</p>
+        <p>직접 만든 운동 메뉴처럼 운동 종류가 정해지지 않은 메뉴에서는 ‘이 운동을 헬스 커넥트에 기록하시겠습니까?’가 표시됩니다. 종류를 선택하고 ‘기록’을 누르면 다음부터 자동으로 기록됩니다. 선택하지 않고 창을 닫으면 그 운동은 기록되지 않습니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/iv-done.webp" alt="완료 화면에 ‘헬스 커넥트에 기록했습니다’가 표시되어 있다" width="540" height="405" loading="lazy"><i class="l" style="top:87.7%" aria-hidden="true"></i></div>
+    </li>
+  </ol>
+  <p class="note">Android 13 이하에서는 ‘헬스 커넥트’ 앱이 필요합니다. 설치되어 있지 않다면 Intervalian의 ‘헬스 커넥트’ 화면에서 ‘Google Play 열기’를 눌러 설치할 수 있습니다.</p>
+
+  <h2 id="apps">2. 운동을 볼 앱에서 읽기 허용하기</h2>
+  <p>사용하는 앱의 설명만 읽으면 됩니다.</p>
+
+  <h3 id="samsung-health">삼성 헬스(Samsung Health)</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>삼성 헬스를 열고 오른쪽 위의 ‘⋮’를 누른 다음 <strong>‘설정’</strong>을 엽니다.</p>
+      </div>
+      <div class="shot narrow"><img src="images/health-connect/ko/sh-menu.webp" alt="삼성 헬스 오른쪽 위의 메뉴. 맨 아래에 ‘설정’이 있다" width="456" height="604" loading="lazy"><i class="l" style="top:91.6%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>‘개인정보’ 아래의 <strong>‘건강 및 웰니스 관련 민감정보 처리에 대한 동의’</strong>를 확인합니다. 꺼져 있으면 내용을 읽고, 동의하는 경우에 켭니다. 꺼져 있는 동안에는 운동이 들어오지 않았습니다.</p>
+        <p>그다음 같은 화면에서 <strong>‘헬스 커넥트’</strong>를 누릅니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/sh-settings.webp" alt="삼성 헬스 설정. ‘헬스 커넥트’ 항목과 ‘건강 및 웰니스 관련 민감정보 처리에 대한 동의’ 스위치가 있다" width="540" height="450" loading="lazy"><i class="l" style="top:15.0%" aria-hidden="true"></i><i class="l" style="top:87.4%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>헬스 커넥트가 열리면 ‘앱 권한’ → ‘삼성 헬스’를 누르고 <strong>‘모두 허용’</strong>을 켭니다.</p>
+        <p>운동만 가져오려면 ‘모두 허용’ 대신 읽기 권한에서 다음 7가지를 켭니다. 하나라도 꺼져 있으면 운동이 들어오지 않습니다.</p>
+        <p>운동 / 총 칼로리 소모량 / 거리 / 속도 / 심박수 / 체력 / 최대 산소 소비량</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/sh-allow.webp" alt="헬스 커넥트의 ‘앱 액세스’ 화면. 삼성 헬스의 ‘모두 허용’ 스위치가 있다" width="540" height="450" loading="lazy"><i class="l" style="top:50.0%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Intervalian에서 운동을 한 번 마친 뒤, 삼성 헬스를 완전히 종료했다가 다시 엽니다. 1분쯤 기다린 다음 홈 위쪽의 달리는 사람 아이콘(활동)을 누르면 <strong>‘이번 주 운동 기록’</strong>에 운동이 표시됩니다.</p>
+        <p>HIIT는 ‘기타 운동’으로 표시되고, 상세 화면 아래에 ‘Intervalian에서 가져온 데이터입니다.’라고 나옵니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/sh-result.webp" alt="삼성 헬스의 운동 화면. 기타 운동, 04:10, 30 kcal, ‘Intervalian에서 가져온 데이터입니다.’가 표시되어 있다" width="540" height="780" loading="lazy"></div>
+    </li>
+  </ol>
+  <div class="note">
+    <ul>
+      <li>권한을 허용한 뒤에 마친 운동만 들어옵니다. 그 전에 마친 운동은 들어오지 않았습니다.</li>
+      <li>삼성 클라우드 동기화는 꺼져 있어도 됩니다.</li>
+    </ul>
+  </div>
+
+  <h3 id="google-health">Google Health(구 Fitbit)</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Google Health를 열고 <strong>왼쪽 위의 아이콘</strong>을 누릅니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/gh-open.webp" alt="Google Health 왼쪽 위에 있는 연결 아이콘" width="400" height="150" loading="lazy"><i class="l" style="top:29.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>‘파트너 앱’</strong>을 누릅니다.</p>
+        <p><strong>‘즐겨 사용하는 건강 앱 동기화’</strong>를 누른 다음 ‘설정’ → ‘수락’을 누릅니다. 동기화할 데이터를 고르는 화면이 나오면 피트니스 데이터를 고르고 ‘계속’을 누릅니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/gh-partner.webp" alt="‘연결’ 화면. ‘앱 및 서비스’ 아래에 ‘파트너 앱’이 있다" width="540" height="700" loading="lazy"><i class="l" style="top:74.6%" aria-hidden="true"></i></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>권한 화면에서 <strong>‘모두 허용’</strong>을 켜고 ‘허용’을 누릅니다. 이어서 나오는 화면에서는 <strong>‘이전 데이터에 액세스’</strong>를 켜고 ‘허용’을 누릅니다.</p>
+        <p>운동만 가져오려면 첫 번째 화면에서 ‘모두 허용’ 대신 읽기 권한의 ‘운동’을 켭니다.</p>
+        <p>두 번째 화면에서 ‘허용 안함’을 눌렀을 때는 연결 설정이 완료되지 않았습니다. ‘백그라운드에서 데이터에 액세스’는 꺼 두어도 운동이 표시됩니다.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>‘완료’를 누르면 연결됩니다. ‘오늘’ 화면에서 ‘데이터’ → ‘피트니스 및 활동’ → <strong>‘운동 일수’</strong>를 누르면 운동이 표시됩니다.</p>
+        <p>운동의 종류와 시작 시각, 운동한 시간이 표시됩니다. 운동 메뉴 이름과 칼로리는 표시되지 않았습니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/gh-result.webp" alt="Google Health의 ‘운동’ 화면. 오늘 항목에 HIIT가 2건 표시되어 있다" width="540" height="860" loading="lazy"></div>
+    </li>
+  </ol>
+
+  <h3 id="google-fit">Google 피트니스(Google Fit)</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Google 피트니스를 열고 오른쪽 아래의 ‘프로필’ → 오른쪽 위의 톱니바퀴를 누른 다음 <strong>‘헬스 커넥트와 동기화’</strong>를 켭니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/fit-set.webp" alt="Google 피트니스 설정. ‘헬스 커넥트’ 아래에 ‘헬스 커넥트와 동기화’ 스위치가 있다" width="540" height="380" loading="lazy"><i class="l" style="top:46.1%" aria-hidden="true"></i></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>권한 화면에서 <strong>‘모두 허용’</strong>을 켜고 ‘허용’을 누릅니다.</p>
+        <p>운동만 가져오려면 ‘모두 허용’ 대신 읽기 권한에서 ‘운동’과 ‘총 칼로리 소모량’을 켭니다.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>운동은 <strong>‘일지’</strong>에 운동 메뉴 이름으로 표시됩니다.</p>
+        <p class="small">이 화면은 운동 메뉴 이름을 일본어로 저장한 예입니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/fit-result.webp" alt="Google 피트니스에 표시된 Intervalian의 타바타 운동. 날짜와 시간, Intervalian 아이콘이 표시되어 있다" width="540" height="270" loading="lazy"></div>
+    </li>
+  </ol>
+  <p class="small">Google은 2027년에 개인용 건강 앱을 Google Health로 통합할 예정이라고 안내하고 있습니다(<a href="https://developer.android.com/health-and-fitness/health-connect/ui/promote" rel="noopener">Google의 안내, 영어</a>). 지금 시작한다면 Google Health를 사용하는 것이 좋습니다.</p>
+
+  <h2 id="trouble">운동이 표시되지 않을 때</h2>
+  <p>위에서부터 차례로 확인하세요.</p>
+  <ol class="steps" role="list">
+    <li class="wide">
+      <div class="text">
+        <p><strong>Intervalian이 기록했는지</strong></p>
+        <p>운동을 마친 화면에 ‘헬스 커넥트에 기록했습니다’가 표시되는지 확인합니다. ‘헬스 커넥트에 기록하지 못했습니다’가 표시되면 ‘설정 확인’을 눌러 데이터 추가를 허용하세요.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>헬스 커넥트에 기록이 있는지</strong></p>
+        <p>휴대전화의 ‘설정’ 앱에서 ‘헬스 커넥트’를 검색해 엽니다. ‘데이터 및 액세스’ → ‘운동’을 누르고, ‘항목’에 Intervalian의 운동이 있으면 정상적으로 기록되고 있는 것입니다.</p>
+        <p>‘항목’이 보이지 않으면(Android 13 등) ‘데이터 및 액세스’ → ‘활동’ → ‘운동’ → ‘모든 항목 보기’ 순서로 누릅니다.</p>
+        <p class="small">이 화면은 운동 메뉴 이름을 영어로 저장한 예입니다.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/ko/hc-entries.webp" alt="헬스 커넥트의 ‘운동’ 화면. ‘항목’에 Intervalian의 고강도 인터벌 트레이닝이 표시되어 있다" width="540" height="530" loading="lazy"></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>운동을 볼 앱에 읽기 권한이 있는지</strong></p>
+        <p>같은 ‘운동’ 화면에서 ‘액세스’를 누르고, ‘운동 읽기 가능’에 그 앱이 있는지 확인합니다(‘액세스’가 보이지 않으면 ‘운동’ 화면에 바로 목록이 표시됩니다). 없으면 <a href="#apps">‘2. 운동을 볼 앱에서 읽기 허용하기’</a>로 돌아가세요.</p>
+      </div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>운동을 볼 앱 다시 열기</strong></p>
+        <p>새 운동은 앱을 열 때 불러옵니다. 앱을 완전히 종료했다가 다시 열고 1분쯤 기다리세요.</p>
+      </div>
+    </li>
+  </ol>
+  <dl>
+    <dt>기록하지 않는 운동</dt>
+    <dd>1분 미만의 운동, 도중에 끝내거나 동작을 건너뛰어 3분이 되지 않은 운동, 학습·포모도로·호흡법처럼 운동이 아닌 메뉴, 연동을 켜기 전의 이력은 기록하지 않습니다.</dd>
+    <dt>칼로리가 표시되지 않을 때</dt>
+    <dd>‘추정 소모 칼로리도 기록’이 켜져 있고, 추정 소모 칼로리가 있는 카탈로그의 운동 메뉴를 끝까지 마쳤을 때만 기록됩니다. Google Health에서는 켜져 있어도 표시되지 않았습니다.</dd>
+    <dt>여기에 없는 앱에서 보고 싶을 때</dt>
+    <dd>헬스 커넥트에서 ‘운동’을 읽는 앱이라면 운동이 표시될 수 있습니다. 읽는 데이터는 앱마다 다르므로 그 앱의 안내를 확인하세요.</dd>
+    <dt>같은 운동이 두 건 표시될 때</dt>
+    <dd>스마트워치나 다른 앱에서도 같은 운동을 기록하면 두 건이 모두 표시될 수 있습니다. 둘 중 한쪽의 기록을 끄세요.</dd>
+  </dl>
+
+  <h2 id="stop">연동을 끄거나 기록을 삭제할 때</h2>
+  <ul>
+    <li><strong>건강 앱 연동 끄기</strong>: Intervalian의 ‘마친 운동 기록’을 끕니다. 그 뒤로는 기록하지 않습니다.</li>
+    <li><strong>다른 앱에 표시하지 않기</strong>: 헬스 커넥트의 ‘앱 권한’에서 그 앱의 권한을 끕니다.</li>
+    <li><strong>기록 삭제</strong>: 헬스 커넥트에서 삭제합니다. Intervalian에서 이력을 삭제해도 헬스 커넥트의 기록은 남습니다. 다른 앱에 들어간 기록은 그 앱에서 삭제하세요.</li>
+  </ul>
+  <p>Intervalian은 헬스 커넥트에 있는 다른 건강 데이터를 읽지 않습니다. 자세한 내용은 <a href="privacy-en.html">개인정보 처리방침(영어)</a> 2.4항을 확인하세요.</p>
+
+  <h2>Intervalian 소개</h2>
+  <p>Intervalian은 다음 동작과 남은 시간을 음성으로 알려 주는 인터벌 타이머입니다. HIIT, 타바타, 근력 운동, 걷기 메뉴를 카탈로그에서 고르거나 초 단위로 직접 만들 수 있습니다.</p>
+  <p class="badges"><a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_health_connect" rel="noopener">Google Play에서 보기</a></p>
+  <p>궁금한 점은 <a href="mailto:info@hlabsworks.com">info@hlabsworks.com</a>으로 문의해 주세요.</p>
+
+  <p class="small">스크린샷은 2026년 12월 29일에 Galaxy Note20 Ultra(Android 13)와 컴퓨터에서 실행한 Android 16에서 촬영했습니다. 앱이 업데이트되면 이름이나 위치가 달라질 수 있습니다. 각 회사의 안내: <a href="https://developer.samsung.com/health/health-connect-faq.html" rel="noopener">삼성 헬스(영어)</a> / <a href="https://support.google.com/googlehealth/answer/14506680?hl=ko" rel="noopener">Google Health</a> / <a href="https://support.google.com/fit/answer/12830119?hl=ko" rel="noopener">Google 피트니스</a>. Android는 Google LLC의 상표입니다. 삼성 헬스, Google Health, Fitbit, Google 피트니스는 각 회사의 상표입니다. Intervalian은 이 회사들이 제공하는 앱이 아닙니다.</p>
+
+  <div class="footer">
+    <p><a href="index-en.html">Intervalian</a> — © 2026 H Labs Works</p>
+  </div>
+</body>
+</html>

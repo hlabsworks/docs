@@ -8,7 +8,17 @@
   <link rel="canonical" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
   <link rel="alternate" hreflang="ja" href="https://hlabsworks.com/docs/intervalian/health-connect.html">
   <link rel="alternate" hreflang="en" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="alternate" hreflang="ko" href="https://hlabsworks.com/docs/intervalian/health-connect-ko.html">
   <link rel="alternate" hreflang="x-default" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <script>
+    // The app opens this page for every language except Japanese, so send people on to their own language here.
+    (function () {
+      var pages = { ko: 'health-connect-ko.html' };
+      var lang = (navigator.language || '').toLowerCase();
+      var page = pages[lang] || pages[lang.split('-')[0]];
+      if (page && !/[?&]lang=en\b/.test(location.search)) location.replace(page + location.hash);
+    })();
+  </script>
   <link rel="stylesheet" href="health-guide.css">
   <noscript><style>.switch { display: none; }</style></noscript>
   <script src="health-guide.js" defer></script>
@@ -16,9 +26,9 @@
 <body>
   <div class="switch">
     <label>Device<select name="device" autocomplete="off"><option value="health-connect-en.html?lang=en" selected>Android</option><option value="apple-health-en.html?lang=en">iPhone</option></select></label>
-    <label>Language<select name="language" autocomplete="off"><option value="health-connect-en.html?lang=en" lang="en" selected>English</option><option value="health-connect.html" lang="ja">日本語</option></select></label>
+    <label>Language<select name="language" autocomplete="off"><option value="health-connect-en.html?lang=en" lang="en" selected>English</option><option value="health-connect-ko.html" lang="ko">한국어</option><option value="health-connect.html" lang="ja">日本語</option></select></label>
   </div>
-  <noscript><p class="lang-switch"><a href="apple-health-en.html?lang=en">iPhone</a> <a href="health-connect.html" hreflang="ja" lang="ja">日本語</a></p></noscript>
+  <noscript><p class="lang-switch"><a href="apple-health-en.html?lang=en">iPhone</a> <a href="health-connect-ko.html" hreflang="ko" lang="ko">한국어</a> <a href="health-connect.html" hreflang="ja" lang="ja">日本語</a></p></noscript>
 
   <h1>See your Intervalian workouts in Google&nbsp;Fit, Google&nbsp;Health or Samsung&nbsp;Health</h1>
 

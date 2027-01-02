@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>如何在 Google 健身（Google Fit）、Google Health 和三星健康（Samsung Health）中查看 Intervalian 的运动记录：通过健康数据共享（Health Connect）同步</title>
+  <meta name="description" content="配合截图，一步步教你通过健康数据共享（Health Connect），把在 Intervalian 中完成的运动同步到 Google 健身、Google Health 或三星健康。看不到运动记录时该检查什么，也一并说明。">
+  <link rel="canonical" href="https://hlabsworks.com/docs/intervalian/health-connect-zh-Hans.html">
+  <link rel="alternate" hreflang="ja" href="https://hlabsworks.com/docs/intervalian/health-connect.html">
+  <link rel="alternate" hreflang="en" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="alternate" hreflang="id" href="https://hlabsworks.com/docs/intervalian/health-connect-id.html">
+  <link rel="alternate" hreflang="de" href="https://hlabsworks.com/docs/intervalian/health-connect-de.html">
+  <link rel="alternate" hreflang="es" href="https://hlabsworks.com/docs/intervalian/health-connect-es.html">
+  <link rel="alternate" hreflang="fr" href="https://hlabsworks.com/docs/intervalian/health-connect-fr.html">
+  <link rel="alternate" hreflang="it" href="https://hlabsworks.com/docs/intervalian/health-connect-it.html">
+  <link rel="alternate" hreflang="sw" href="https://hlabsworks.com/docs/intervalian/health-connect-sw.html">
+  <link rel="alternate" hreflang="pt" href="https://hlabsworks.com/docs/intervalian/health-connect-pt.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://hlabsworks.com/docs/intervalian/health-connect-pt-PT.html">
+  <link rel="alternate" hreflang="vi" href="https://hlabsworks.com/docs/intervalian/health-connect-vi.html">
+  <link rel="alternate" hreflang="ru" href="https://hlabsworks.com/docs/intervalian/health-connect-ru.html">
+  <link rel="alternate" hreflang="ar" href="https://hlabsworks.com/docs/intervalian/health-connect-ar.html">
+  <link rel="alternate" hreflang="hi" href="https://hlabsworks.com/docs/intervalian/health-connect-hi.html">
+  <link rel="alternate" hreflang="th" href="https://hlabsworks.com/docs/intervalian/health-connect-th.html">
+  <link rel="alternate" hreflang="my" href="https://hlabsworks.com/docs/intervalian/health-connect-my.html">
+  <link rel="alternate" hreflang="ko" href="https://hlabsworks.com/docs/intervalian/health-connect-ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hlabsworks.com/docs/intervalian/health-connect-zh-Hans.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hlabsworks.com/docs/intervalian/health-connect-zh-Hant.html">
+  <link rel="alternate" hreflang="x-default" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="stylesheet" href="health-guide.css">
+  <noscript><style>.switch { display: none; }</style></noscript>
+  <script src="health-guide.js" defer></script>
+</head>
+<body>
+  <div class="switch">
+    <label>设备<select name="device" autocomplete="off"><option value="health-connect-zh-Hans.html" selected>Android</option><option value="apple-health-zh-Hans.html">iPhone</option></select></label>
+    <label>语言 (Language)<select name="language" autocomplete="off"><option value="health-connect-en.html?lang=en" lang="en">English</option><option value="health-connect-id.html" lang="id">Bahasa Indonesia</option><option value="health-connect-de.html" lang="de">Deutsch</option><option value="health-connect-es.html" lang="es">Español</option><option value="health-connect-fr.html" lang="fr">Français</option><option value="health-connect-it.html" lang="it">Italiano</option><option value="health-connect-sw.html" lang="sw">Kiswahili</option><option value="health-connect-pt.html" lang="pt-BR">Português (Brasil)</option><option value="health-connect-pt-PT.html" lang="pt-PT">Português (Portugal)</option><option value="health-connect-vi.html" lang="vi">Tiếng Việt</option><option value="health-connect-ru.html" lang="ru">Русский</option><option value="health-connect-ar.html" lang="ar">العربية</option><option value="health-connect-hi.html" lang="hi">हिन्दी</option><option value="health-connect-th.html" lang="th">ไทย</option><option value="health-connect-my.html" lang="my">မြန်မာဘာသာ</option><option value="health-connect-ko.html" lang="ko">한국어</option><option value="health-connect.html" lang="ja">日本語</option><option value="health-connect-zh-Hans.html" lang="zh-Hans" selected>简体中文</option><option value="health-connect-zh-Hant.html" lang="zh-Hant">繁體中文</option></select></label>
+  </div>
+  <noscript><p class="lang-switch"><a href="apple-health-zh-Hans.html">iPhone</a> <a href="health-connect-en.html?lang=en" hreflang="en" lang="en">English</a> <a href="health-connect-id.html" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="health-connect-de.html" hreflang="de" lang="de">Deutsch</a> <a href="health-connect-es.html" hreflang="es" lang="es">Español</a> <a href="health-connect-fr.html" hreflang="fr" lang="fr">Français</a> <a href="health-connect-it.html" hreflang="it" lang="it">Italiano</a> <a href="health-connect-sw.html" hreflang="sw" lang="sw">Kiswahili</a> <a href="health-connect-pt.html" hreflang="pt" lang="pt-BR">Português (Brasil)</a> <a href="health-connect-pt-PT.html" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a> <a href="health-connect-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="health-connect-ru.html" hreflang="ru" lang="ru">Русский</a> <a href="health-connect-ar.html" hreflang="ar" lang="ar">العربية</a> <a href="health-connect-hi.html" hreflang="hi" lang="hi">हिन्दी</a> <a href="health-connect-th.html" hreflang="th" lang="th">ไทย</a> <a href="health-connect-my.html" hreflang="my" lang="my">မြန်မာဘာသာ</a> <a href="health-connect-ko.html" hreflang="ko" lang="ko">한국어</a> <a href="health-connect.html" hreflang="ja" lang="ja">日本語</a> <a href="health-connect-zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p></noscript>
+
+  <h1>在 Google&nbsp;健身（Google&nbsp;Fit）、Google&nbsp;Health 或<span class="nw">三星健康</span>（Samsung&nbsp;Health）中<span class="nw">查看</span> Intervalian 的<span class="nw">运动记录</span></h1>
+
+  <p>在 Intervalian 中开启“健康应用同步”后，完成的运动就会记录到 Android 的健康数据共享（Health Connect）中。这样，你就能在 Google 健身、Google Health 或三星健康中，把这些运动和步数、体重放在一起回顾。只需完成以下两项设置：</p>
+  <ol>
+    <li><a href="#intervalian">在 Intervalian 中开启“健康应用同步”</a></li>
+    <li>允许你想用来查看运动记录的应用读取“健康数据共享”中的数据</li>
+  </ol>
+  <ul class="jump" role="list">
+    <li><a href="#google-fit">Google 健身（Google Fit）</a></li>
+    <li><a href="#google-health">Google Health（原 Fitbit）</a></li>
+    <li><a href="#samsung-health">三星健康（Samsung Health）</a></li>
+    <li><a href="#trouble">看不到运动记录怎么办</a></li>
+  </ul>
+  <p class="small">截图旁的箭头指向需要点按或查看的位置。需要 Intervalian 1.1.0 或更高版本，以及 Android 9 或更高版本。免费版也能使用。如果你用的是 iPhone，请看<a href="apple-health-zh-Hans.html">如何在“健康”App 中查看运动记录</a>。</p>
+
+  <h2 id="intervalian">1. 在 Intervalian 中<span class="nw">开启</span><span class="nw">“健康应用同步”</span></h2>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>在 Intervalian 中点按右上角的齿轮图标，打开“设置”，再点按“健康应用同步”下方的<strong>“健康数据共享”</strong>。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/iv-settings.webp" alt="Intervalian 的设置界面，“健康应用同步”下方有“健康数据共享”" width="540" height="204" loading="lazy"><i class="l" style="top:71.9%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>开启<strong>“记录已结束的运动”</strong>，随后会出现授权界面（见下一步）。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/iv-switch.webp" alt="Intervalian 的“健康数据共享”界面，“记录已结束的运动”和“同时记录估算的消耗热量”均已开启" width="540" height="329" loading="lazy"><i class="l" style="top:37.4%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>开启<strong>“全部允许”</strong>，再点按“允许”。</p>
+        <p>如果是第一次使用“健康数据共享”，会先出现“开始使用‘健康数据共享’”界面，点按“开始使用”即可继续。</p>
+        <p>如果还想记录热量，请回到 Intervalian，开启“同时记录估算的消耗热量”。授权界面再次出现时，用同样的方法允许即可。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/iv-perm.webp" alt="询问是否允许 Intervalian 访问数据的界面，上面有“全部允许”开关" width="540" height="553" loading="lazy"><i class="l" style="top:91.9%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>从头到尾完成一次运动。如果看到<strong>“已记录到‘健康数据共享’中”</strong>，第 1 项设置就完成了。</p>
+        <p>如果所用的菜单还没有设置运动类型（例如自己创建的菜单），会出现“要将这次运动记录到‘健康数据共享’吗？”的提示。选择类型，再点按“记录”，下次起就会自动记录。如果没有选择就直接关闭，这次运动不会被记录。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/iv-done.webp" alt="运动结束时的界面，显示“已记录到‘健康数据共享’中”" width="540" height="420" loading="lazy"><i class="l" style="top:88.4%" aria-hidden="true"></i></div>
+    </li>
+  </ol>
+  <p class="note">在 Android 13 及更早版本上，需要安装“健康数据共享”应用。如果手机上没有，请在 Intervalian 的“健康数据共享”界面上点按“打开 Google Play”进行安装。</p>
+
+  <h2 id="apps">2. <span class="nw">允许</span>健康应用<span class="nw">读取</span><span class="nw">“健康数据共享”</span>中的数据</h2>
+  <p>只需看你所用应用的那一部分。</p>
+
+  <h3 id="google-fit">Google 健身（Google Fit）</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>打开 Google 健身，点按右下角的“个人资料”，再点按右上角的齿轮图标，然后开启<strong>“将 Google 健身与健康数据共享同步”</strong>。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/fit-set.webp" alt="Google 健身的设置界面，“健康数据共享”下方有“将 Google 健身与健康数据共享同步”开关" width="540" height="380" loading="lazy"><i class="l" style="top:46.1%" aria-hidden="true"></i></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>在授权界面上开启<strong>“全部允许”</strong>，再点按“允许”。</p>
+        <p>如果只想共享运动记录，请不要开启“全部允许”，只开启读取权限列表中的“锻炼”和“消耗的卡路里总数”。</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>运动记录会以 Intervalian 菜单的名称显示在<strong>“日志”</strong>中。</p>
+        <p class="small">这张截图中的 Intervalian 菜单是用日文名称保存的。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/fit-result.webp" alt="Google 健身中来自 Intervalian 的一次 Tabata 运动，显示了日期、时间和 Intervalian 图标" width="540" height="270" loading="lazy"></div>
+    </li>
+  </ol>
+  <p class="small">Google 表示，将在 2027 年把旗下的个人健康应用整合到 Google Health（<a href="https://developer.android.com/health-and-fitness/health-connect/ui/promote" rel="noopener">Google 的英文公告</a>）。如果你现在才开始使用这类应用，选择 Google Health 更合适。</p>
+
+  <h3 id="google-health">Google Health（原 Fitbit）</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>打开 Google Health，点按<strong>左上角的图标</strong>。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/gh-open.webp" alt="Google Health 左上角的关联图标" width="400" height="150" loading="lazy"><i class="l" style="top:29.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>点按<strong>“合作伙伴应用”</strong>。</p>
+        <p>点按<strong>“同步喜爱的健康类应用”</strong>，再依次点按“设置” → “接受”。如果被问到要同步哪些内容，请选择健身数据，再点按“继续”。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/gh-partner.webp" alt="“关联”界面，“应用和服务”下方有“合作伙伴应用”" width="540" height="700" loading="lazy"><i class="l" style="top:74.5%" aria-hidden="true"></i></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>在授权界面上开启<strong>“全部允许”</strong>，再点按“允许”。在下一个界面上开启<strong>“访问过往数据”</strong>，再点按“允许”。</p>
+        <p>如果只想共享运动记录，在第一个界面上不要开启“全部允许”，只开启读取权限列表中的“锻炼”。</p>
+        <p>我们测试时，在第二个界面上点按“不允许”后，设置未能完成。“在后台访问数据”可以保持关闭，运动记录仍会显示。</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>点按“完成”，关联就设置好了。在“今天”界面上依次点按“数据” → “健身与活动” → <strong>“锻炼天数”</strong>，即可查看运动记录。</p>
+        <p>你会看到每次运动的类型、开始时间和时长。我们测试时，没有显示 Intervalian 菜单的名称和热量。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/gh-result.webp" alt="Google Health 的“锻炼”界面，列出了两次 HIIT 运动" width="540" height="860" loading="lazy"></div>
+    </li>
+  </ol>
+
+  <h3 id="samsung-health"><span class="nw">三星健康</span>（Samsung Health）</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>打开三星健康，点按右上角的“⋮”，再点按<strong>“设置”</strong>。</p>
+      </div>
+      <div class="shot narrow"><img src="images/health-connect/zh-Hans/sh-menu.webp" alt="三星健康右上角的选项菜单，最下方是“设置”" width="462" height="638" loading="lazy"><i class="l" style="top:88.9%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>确认“隐私”下方的<strong>“同意处理健康和保健数据”</strong>是否已开启。如果没有开启，请先阅读说明，同意的话再开启。我们测试时，这一项关闭期间没有任何运动同步过来。</p>
+        <p>然后在同一界面上点按<strong>“健康连接”</strong>（即“健康数据共享”）。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/sh-settings.webp" alt="三星健康的设置界面，有“健康连接”选项和“同意处理健康和保健数据”开关" width="540" height="484" loading="lazy"><i class="l" style="top:18.2%" aria-hidden="true"></i><i class="l" style="top:88.0%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>在“健康数据共享”中依次点按“应用权限” → “三星健康”，然后开启<strong>“全部允许”</strong>。</p>
+        <p>如果只想共享运动记录，请不要开启“全部允许”，只开启读取权限列表中的以下 7 项。只要有一项没有开启，运动就不会同步过来。</p>
+        <p>距离 / 锻炼 / 心率 / 体能 / 速度 / 消耗的卡路里总数 / 最大摄氧量</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/sh-allow.webp" alt="“健康数据共享”中三星健康的“应用访问权限”界面，上面有“全部允许”开关" width="540" height="450" loading="lazy"><i class="l" style="top:76.2%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>在 Intervalian 中完成一次运动，然后完全关闭三星健康，再重新打开。等待约 1 分钟，点按主页顶部的跑步小人图标，就能在<strong>“本周健身”</strong>下方看到这次运动。</p>
+        <p>HIIT 会显示为“其他健身”，详情中会写明“此数据来自 Intervalian。”</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/sh-result.webp" alt="三星健康中的一次运动：“其他健身”，04:10，30 千卡，“此数据来自 Intervalian。”" width="540" height="780" loading="lazy"></div>
+    </li>
+  </ol>
+  <div class="note">
+    <ul>
+      <li>授权之后完成的运动会同步过来。我们测试时，授权之前的运动没有同步。</li>
+      <li>“与三星云同步”可以保持关闭。</li>
+    </ul>
+  </div>
+
+  <h2 id="trouble">看不到<span class="nw">运动记录</span>怎么办</h2>
+  <p>请按顺序检查以下几项。</p>
+  <ol class="steps" role="list">
+    <li class="wide">
+      <div class="text">
+        <p><strong>Intervalian 记录了吗？</strong></p>
+        <p>查看运动结束时的界面上是否显示“已记录到‘健康数据共享’中”。如果显示的是“未记录到‘健康数据共享’中”，请点按“检查设置”，允许 Intervalian 添加运动。</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>“健康数据共享”中有记录吗？</strong></p>
+        <p>打开手机的“设置”，搜索“健康数据共享”并打开，再依次点按“数据和访问权限” → “锻炼”。如果“数据记录”下方列出了 Intervalian 的运动，就说明记录正常。</p>
+        <p>如果看不到“数据记录”（例如在 Android 13 上），请依次点按“数据和访问权限” → “活动” → “锻炼” → “查看所有条目”。</p>
+        <p class="small">这张截图中的 Intervalian 菜单是用英文名称保存的。</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/zh-Hans/hc-entries.webp" alt="“健康数据共享”的“锻炼”界面，“数据记录”下方列出了来自 Intervalian 的一次高强度间歇训练" width="540" height="530" loading="lazy"></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>健康应用有读取权限吗？</strong></p>
+        <p>在同一个“锻炼”界面上点按“访问权限”，确认你用的健康应用列在“可以读取锻炼”下方。（如果没有“访问权限”，这个列表会直接显示在“锻炼”界面上。）如果列表中没有你用的应用，请回到<a href="#apps">“2. 允许健康应用读取‘健康数据共享’中的数据”</a>。</p>
+      </div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>重新打开健康应用</strong></p>
+        <p>健康应用会在打开时载入新的运动记录。请完全关闭后重新打开，再等约 1 分钟。</p>
+      </div>
+    </li>
+  </ol>
+  <dl>
+    <dt>不会记录的运动</dt>
+    <dd>不足 1 分钟的运动；提前结束或跳过了部分内容，且不足 3 分钟的运动；不属于运动的菜单（学习、番茄钟、呼吸）；开启“健康应用同步”之前的历史记录。</dd>
+    <dt>没有显示热量</dt>
+    <dd>只有开启“同时记录估算的消耗热量”，并从头到尾完成 Intervalian 目录中带有热量估算的菜单，才会记录热量。即使满足这些条件，我们测试时 Google Health 也没有显示热量。</dd>
+    <dt>在其他应用中查看运动记录</dt>
+    <dd>如果其他应用会从“健康数据共享”读取“锻炼”数据，也可能显示你的运动记录。各应用读取的内容不同，请查看相应应用的帮助。</dd>
+    <dt>同一次运动出现两条记录</dt>
+    <dd>如果手表或其他应用也记录了同一次运动，可能会显示两条记录。请关闭其中一方的记录功能。</dd>
+  </dl>
+
+  <h2 id="stop"><span class="nw">停止</span>同步或<span class="nw">删除</span>记录</h2>
+  <ul>
+    <li><strong>停止同步：</strong>在 Intervalian 中关闭“记录已结束的运动”，之后就不会再记录。</li>
+    <li><strong>停止在其他应用中显示运动记录：</strong>在“健康数据共享”中点按“应用权限”，然后关闭该应用的权限。</li>
+    <li><strong>删除记录：</strong>请在“健康数据共享”中删除。删除 Intervalian 中的历史记录，不会删除“健康数据共享”中的记录。已同步到其他应用的记录，请在相应应用中删除。</li>
+  </ul>
+  <p>Intervalian 不会读取“健康数据共享”中的其他健康数据。详情请参阅<a href="privacy-en.html">隐私政策（英文）</a>第 2.4 节。</p>
+
+  <h2>关于 Intervalian</h2>
+  <p>Intervalian 是一款间歇计时器，会用语音告诉你下一个动作和剩余时间。你可以从目录中选择 HIIT、Tabata、力量训练或健走菜单，也可以自己创建精确到秒的菜单。</p>
+  <p class="badges"><a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_health_connect" rel="noopener">在 Google Play 上查看</a></p>
+  <p>如有疑问，请发送邮件至 <a href="mailto:info@hlabsworks.com">info@hlabsworks.com</a>。</p>
+
+  <p class="small">截图时间为 2026 年 12 月 29 日至 2027 年 1 月 2 日，使用的是 Galaxy Note20 Ultra（Android 13）和电脑上的 Android 16 模拟器。应用更新后，名称和位置可能会有变化。各公司的帮助页面：<a href="https://support.google.com/fit/answer/12830119?hl=zh-Hans" rel="noopener">Google 健身</a> / <a href="https://support.google.com/googlehealth/answer/14506680?hl=zh-Hans" rel="noopener">Google Health</a> / <a href="https://developer.samsung.com/health/health-connect-faq.html" rel="noopener">三星健康（英文）</a>。Android 是 Google LLC 的商标。Google 健身、Google Health、Fitbit 和三星健康是其各自所有者的商标。Intervalian 并非由这些公司提供。</p>
+
+  <div class="footer">
+    <p><a href="index-en.html">Intervalian</a> — © 2026 H Labs Works</p>
+  </div>
+</body>
+</html>

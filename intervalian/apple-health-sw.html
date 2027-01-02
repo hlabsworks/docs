@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jinsi ya kuona mazoezi ya Intervalian katika programu ya Apple Health kwenye iPhone</title>
+  <meta name="description" content="Jinsi ya kurekodi mazoezi unayomaliza katika Intervalian (HIIT, nguvu na kutembea) kwenye programu ya Apple Health, hatua kwa hatua pamoja na picha za skrini. Pia utaona la kufanya ikiwa uligusa “Don’t Allow”.">
+  <link rel="canonical" href="https://hlabsworks.com/docs/intervalian/apple-health-sw.html">
+  <link rel="alternate" hreflang="ja" href="https://hlabsworks.com/docs/intervalian/apple-health.html">
+  <link rel="alternate" hreflang="en" href="https://hlabsworks.com/docs/intervalian/apple-health-en.html">
+  <link rel="alternate" hreflang="id" href="https://hlabsworks.com/docs/intervalian/apple-health-id.html">
+  <link rel="alternate" hreflang="de" href="https://hlabsworks.com/docs/intervalian/apple-health-de.html">
+  <link rel="alternate" hreflang="es" href="https://hlabsworks.com/docs/intervalian/apple-health-es.html">
+  <link rel="alternate" hreflang="fr" href="https://hlabsworks.com/docs/intervalian/apple-health-fr.html">
+  <link rel="alternate" hreflang="it" href="https://hlabsworks.com/docs/intervalian/apple-health-it.html">
+  <link rel="alternate" hreflang="sw" href="https://hlabsworks.com/docs/intervalian/apple-health-sw.html">
+  <link rel="alternate" hreflang="pt" href="https://hlabsworks.com/docs/intervalian/apple-health-pt.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://hlabsworks.com/docs/intervalian/apple-health-pt-PT.html">
+  <link rel="alternate" hreflang="vi" href="https://hlabsworks.com/docs/intervalian/apple-health-vi.html">
+  <link rel="alternate" hreflang="ru" href="https://hlabsworks.com/docs/intervalian/apple-health-ru.html">
+  <link rel="alternate" hreflang="ar" href="https://hlabsworks.com/docs/intervalian/apple-health-ar.html">
+  <link rel="alternate" hreflang="hi" href="https://hlabsworks.com/docs/intervalian/apple-health-hi.html">
+  <link rel="alternate" hreflang="th" href="https://hlabsworks.com/docs/intervalian/apple-health-th.html">
+  <link rel="alternate" hreflang="my" href="https://hlabsworks.com/docs/intervalian/apple-health-my.html">
+  <link rel="alternate" hreflang="ko" href="https://hlabsworks.com/docs/intervalian/apple-health-ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hlabsworks.com/docs/intervalian/apple-health-zh-Hans.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hlabsworks.com/docs/intervalian/apple-health-zh-Hant.html">
+  <link rel="alternate" hreflang="x-default" href="https://hlabsworks.com/docs/intervalian/apple-health-en.html">
+  <link rel="stylesheet" href="health-guide.css">
+  <noscript><style>.switch { display: none; }</style></noscript>
+  <script src="health-guide.js" defer></script>
+</head>
+<body>
+  <div class="switch">
+    <label>Kifaa<select name="device" autocomplete="off"><option value="health-connect-sw.html">Android</option><option value="apple-health-sw.html" selected>iPhone</option></select></label>
+    <label>Lugha (Language)<select name="language" autocomplete="off"><option value="apple-health-en.html?lang=en" lang="en">English</option><option value="apple-health-id.html" lang="id">Bahasa Indonesia</option><option value="apple-health-de.html" lang="de">Deutsch</option><option value="apple-health-es.html" lang="es">Español</option><option value="apple-health-fr.html" lang="fr">Français</option><option value="apple-health-it.html" lang="it">Italiano</option><option value="apple-health-sw.html" lang="sw" selected>Kiswahili</option><option value="apple-health-pt.html" lang="pt-BR">Português (Brasil)</option><option value="apple-health-pt-PT.html" lang="pt-PT">Português (Portugal)</option><option value="apple-health-vi.html" lang="vi">Tiếng Việt</option><option value="apple-health-ru.html" lang="ru">Русский</option><option value="apple-health-ar.html" lang="ar">العربية</option><option value="apple-health-hi.html" lang="hi">हिन्दी</option><option value="apple-health-th.html" lang="th">ไทย</option><option value="apple-health-my.html" lang="my">မြန်မာဘာသာ</option><option value="apple-health-ko.html" lang="ko">한국어</option><option value="apple-health.html" lang="ja">日本語</option><option value="apple-health-zh-Hans.html" lang="zh-Hans">简体中文</option><option value="apple-health-zh-Hant.html" lang="zh-Hant">繁體中文</option></select></label>
+  </div>
+  <noscript><p class="lang-switch"><a href="health-connect-sw.html">Android</a> <a href="apple-health-en.html?lang=en" hreflang="en" lang="en">English</a> <a href="apple-health-id.html" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="apple-health-de.html" hreflang="de" lang="de">Deutsch</a> <a href="apple-health-es.html" hreflang="es" lang="es">Español</a> <a href="apple-health-fr.html" hreflang="fr" lang="fr">Français</a> <a href="apple-health-it.html" hreflang="it" lang="it">Italiano</a> <a href="apple-health-pt.html" hreflang="pt" lang="pt-BR">Português (Brasil)</a> <a href="apple-health-pt-PT.html" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a> <a href="apple-health-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="apple-health-ru.html" hreflang="ru" lang="ru">Русский</a> <a href="apple-health-ar.html" hreflang="ar" lang="ar">العربية</a> <a href="apple-health-hi.html" hreflang="hi" lang="hi">हिन्दी</a> <a href="apple-health-th.html" hreflang="th" lang="th">ไทย</a> <a href="apple-health-my.html" hreflang="my" lang="my">မြန်မာဘာသာ</a> <a href="apple-health-ko.html" hreflang="ko" lang="ko">한국어</a> <a href="apple-health.html" hreflang="ja" lang="ja">日本語</a> <a href="apple-health-zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="apple-health-zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p></noscript>
+
+  <h1>Ona mazoezi yako ya Intervalian katika programu ya Apple Health</h1>
+
+  <p>Washa kipengele cha “Usawazishaji wa programu ya afya” katika Intervalian, na mazoezi unayomaliza yatarekodiwa katika programu ya Health kwenye iPhone yako. Kisha unaweza kuangalia mazoezi yako ya wiki nzima pamoja na idadi ya hatua zako na uzito wako. Unahitaji tu kuwasha swichi moja na kuruhusu ufikiaji.</p>
+  <ul class="jump" role="list">
+    <li><a href="#intervalian">Washa usawazishaji wa programu ya afya</a></li>
+    <li><a href="#health">Ona mazoezi yako katika programu ya Health</a></li>
+    <li><a href="#denied">Ikiwa uligusa “Don’t Allow”</a></li>
+    <li><a href="#trouble">Ikiwa zoezi halionekani</a></li>
+  </ul>
+  <p class="small">Mishale iliyo kando ya picha za skrini inaonyesha mahali pa kugusa au kuangalia. Unahitaji Intervalian 1.1.0 au toleo jipya zaidi (kwenye iPad, unahitaji pia iPadOS 17 au toleo jipya zaidi). Kipengele hiki kinapatikana pia kwenye toleo la bila malipo.</p>
+
+  <h2 id="intervalian">1. Washa usawazishaji wa programu ya afya katika Intervalian</h2>
+  <p class="note">Skrini ya ruhusa na programu ya Settings huonekana kwa Kiingereza kwa sababu iOS haipatikani kwa Kiswahili.</p>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Katika Intervalian, gusa aikoni ya gia iliyo juu kulia ili ufungue “Mipangilio”. Chini ya “Usawazishaji wa programu ya afya”, gusa <strong>“Apple Health”</strong>.</p>
+      </div>
+      <div class="shot"><img src="images/apple-health/sw/settings.webp" alt="Mipangilio ya Intervalian. “Apple Health” iko chini ya “Usawazishaji wa programu ya afya”" width="540" height="206" loading="lazy"><i class="l" style="top:58.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Washa <strong>“Rekodi mazoezi yaliyokamilika”</strong>. Skrini ya ruhusa iliyoonyeshwa kwenye hatua inayofuata itafunguka.</p>
+      </div>
+      <div class="shot"><img src="images/apple-health/sw/switch.webp" alt="Skrini ya Apple Health katika Intervalian, ambapo “Rekodi mazoezi yaliyokamilika” na “Jumuisha makadirio ya kalori” zimewashwa" width="540" height="428" loading="lazy"><i class="l" style="top:32.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Washa <strong>“Workouts”</strong>, kisha uguse “Allow”.</p>
+        <p>Ili kurekodi kalori pia, rudi kwenye Intervalian na uwashe “Jumuisha makadirio ya kalori”. Skrini ya ruhusa itakapofunguka tena, washa “Active Energy”, kisha uguse “Allow”.</p>
+      </div>
+      <div class="shot"><img src="images/apple-health/sw/perm.webp" alt="Skrini ya “Health Access”. “Workouts” imewashwa, na kitufe cha “Allow” kiko chini" width="540" height="748" loading="lazy"><i class="l" style="top:79.2%" aria-hidden="true"></i><i class="l" style="top:94.6%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Fanya zoezi moja hadi mwisho. Ukiona <strong>“Imerekodiwa kwenye Apple Health”</strong>, umefanikiwa.</p>
+        <p>Ikiwa menyu bado haina aina ya mazoezi, kwa mfano menyu uliyotengeneza mwenyewe, utaona swali “Je, ungependa kurekodi zoezi hili kwenye Apple Health?”. Chagua aina, kisha uguse “Rekodi”. Kuanzia mara ijayo, zoezi litarekodiwa kiotomatiki. Ukifunga swali bila kuchagua, zoezi hilo halitarekodiwa.</p>
+      </div>
+      <div class="shot"><img src="images/apple-health/sw/done.webp" alt="Skrini ya mwisho wa zoezi ikionyesha “Imerekodiwa kwenye Apple Health”" width="540" height="327" loading="lazy"><i class="l" style="top:86.3%" aria-hidden="true"></i></div>
+    </li>
+  </ol>
+
+  <h2 id="health">2. Ona mazoezi yako katika programu ya Health</h2>
+  <ol class="steps" role="list">
+    <li class="wide">
+      <div class="text">
+        <p>Fungua programu ya Health, gusa “Browse” katika sehemu ya chini kulia, kisha uguse “Activity” → <strong>“Workouts”</strong>.</p>
+        <p>Ikiwa huoni “Browse” (iOS 26), gusa kitufe cha kioo cha kukuza. Ikiwa huoni “Activity” (mwonekano mpya katika iOS 27.3 au matoleo ya baadaye), gusa “Movement”.</p>
+      </div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>Utaona aina na muda wa mazoezi uliyomaliza katika Intervalian. Gusa “W” (wiki) au “M” (mwezi) katika sehemu ya juu ili uone ulifanya mazoezi kwa dakika ngapi katika wiki au mwezi huo.</p>
+      </div>
+    </li>
+  </ol>
+
+  <h2 id="denied">Ikiwa uligusa “Don’t Allow”</h2>
+  <p>iPhone huomba ruhusa ileile mara moja tu. Ikiwa uliikataa, bado unaweza kutoa ruhusa kwa njia hii.</p>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Fungua programu ya Settings kwenye iPhone yako, kisha uende kwenye “Apps” → “Health” → “Data Access &amp; Devices” → <strong>“Intervalian”</strong>.</p>
+        <p>Ikiwa huoni “Apps” katika programu ya Settings (iOS 17 au matoleo ya awali), nenda kwenye “Settings” → “Health” → “Data Access &amp; Devices”.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Washa <strong>“Workouts”</strong>. Ili kurekodi kalori pia, washa “Active Energy”.</p>
+      </div>
+      <div class="shot"><img src="images/apple-health/sw/fix.webp" alt="Skrini ya kuruhusu Intervalian kuongeza data, yenye swichi za “Active Energy” na “Workouts”" width="540" height="566" loading="lazy"><i class="l" style="top:92.2%" aria-hidden="true"></i></div>
+    </li>
+  </ol>
+
+  <h2 id="trouble">Ikiwa zoezi halionekani</h2>
+  <dl>
+    <dt>Angalia kama zoezi lilirekodiwa</dt>
+    <dd>Angalia skrini inayoonekana unapomaliza zoezi. Inapaswa kuonyesha “Imerekodiwa kwenye Apple Health”. Ikiwa inaonyesha “Haikurekodiwa kwenye Apple Health”, kagua ruhusa kama ilivyoelezwa hapo juu kwenye sehemu ya <a href="#denied">“Ikiwa uligusa ‘Don’t Allow’”</a>.</dd>
+    <dt>Mazoezi yasiyorekodiwa</dt>
+    <dd>Mazoezi ya chini ya dakika 1; mazoezi ya chini ya dakika 3 ikiwa uliyamaliza mapema au uliruka baadhi ya sehemu; menyu ambazo si mazoezi (masomo, Pomodoro, kupumua); na historia ya kabla ya kuwasha usawazishaji wa programu ya afya.</dd>
+    <dt>Kalori hazionekani</dt>
+    <dd>Kalori huongezwa tu ikiwa “Jumuisha makadirio ya kalori” imewashwa na umekamilisha hadi mwisho menyu ya katalogi yenye makadirio ya kalori.</dd>
+    <dt>Zoezi lilelile linaonekana mara mbili</dt>
+    <dd>Ikiwa Apple Watch au programu nyingine pia inarekodi zoezi lilelile, rekodi zote mbili zitaonekana. Zima kipengele cha kurekodi kwenye mojawapo.</dd>
+  </dl>
+
+  <h2 id="stop">Kuzima usawazishaji au kufuta rekodi</h2>
+  <ul>
+    <li><strong>Kuzima usawazishaji:</strong> Zima “Rekodi mazoezi yaliyokamilika” katika Intervalian. Baada ya hapo, hakuna kitakachorekodiwa.</li>
+    <li><strong>Kufuta rekodi:</strong> Zifute katika programu ya Health. Kufuta historia yako kwenye Intervalian hakufuti rekodi zilizo katika programu ya Health.</li>
+  </ul>
+  <p>Intervalian haisomi data nyingine yoyote ya afya iliyo katika programu ya Health. Kwa maelezo zaidi, angalia sehemu ya 2.4 ya <a href="privacy-en.html">Sera ya Faragha (kwa Kiingereza)</a>.</p>
+
+  <h2>Kuhusu Intervalian</h2>
+  <p>Intervalian ni kipima muda cha vipindi kinachokuambia kwa sauti zoezi linalofuata na muda uliobaki. Kwenye katalogi, chagua menyu ya HIIT, Tabata, mazoezi ya nguvu au kutembea. Unaweza pia kutengeneza menyu yako mwenyewe na kupanga muda wake kwa usahihi wa sekunde.</p>
+  <p class="badges"><a href="https://apps.apple.com/app/id6795600024" rel="noopener">Tazama kwenye App Store</a></p>
+  <p>Una maswali? Tutumie barua pepe kwa <a href="mailto:info@hlabsworks.com">info@hlabsworks.com</a>.</p>
+
+  <p class="small">Picha za skrini zilipigwa tarehe 2 Januari 2027 kwenye kiigaji (simulator) cha iOS 27. Majina na mahali yanapoonekana yanaweza kubadilika iOS inaposasishwa. iPhone, iPad, Apple Watch na Apple Health ni alama za biashara au huduma za Apple Inc. Intervalian haitolewi na Apple.</p>
+
+  <div class="footer">
+    <p><a href="index-en.html">Intervalian</a> — © 2026 H Labs Works</p>
+  </div>
+</body>
+</html>

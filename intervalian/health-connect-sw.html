@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jinsi ya kuona mazoezi ya Intervalian kwenye Google Fit, Google Health na Samsung Health (usawazishaji wa Health Connect)</title>
+  <meta name="description" content="Tumia Health Connect kusawazisha mazoezi unayomaliza katika Intervalian, ili uyaone kwenye Google Fit, Google Health au Samsung Health. Maelekezo ya hatua kwa hatua yenye picha za skrini, pamoja na mambo ya kukagua ikiwa zoezi halionekani.">
+  <link rel="canonical" href="https://hlabsworks.com/docs/intervalian/health-connect-sw.html">
+  <link rel="alternate" hreflang="ja" href="https://hlabsworks.com/docs/intervalian/health-connect.html">
+  <link rel="alternate" hreflang="en" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="alternate" hreflang="id" href="https://hlabsworks.com/docs/intervalian/health-connect-id.html">
+  <link rel="alternate" hreflang="de" href="https://hlabsworks.com/docs/intervalian/health-connect-de.html">
+  <link rel="alternate" hreflang="es" href="https://hlabsworks.com/docs/intervalian/health-connect-es.html">
+  <link rel="alternate" hreflang="fr" href="https://hlabsworks.com/docs/intervalian/health-connect-fr.html">
+  <link rel="alternate" hreflang="it" href="https://hlabsworks.com/docs/intervalian/health-connect-it.html">
+  <link rel="alternate" hreflang="sw" href="https://hlabsworks.com/docs/intervalian/health-connect-sw.html">
+  <link rel="alternate" hreflang="pt" href="https://hlabsworks.com/docs/intervalian/health-connect-pt.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://hlabsworks.com/docs/intervalian/health-connect-pt-PT.html">
+  <link rel="alternate" hreflang="vi" href="https://hlabsworks.com/docs/intervalian/health-connect-vi.html">
+  <link rel="alternate" hreflang="ru" href="https://hlabsworks.com/docs/intervalian/health-connect-ru.html">
+  <link rel="alternate" hreflang="ar" href="https://hlabsworks.com/docs/intervalian/health-connect-ar.html">
+  <link rel="alternate" hreflang="hi" href="https://hlabsworks.com/docs/intervalian/health-connect-hi.html">
+  <link rel="alternate" hreflang="th" href="https://hlabsworks.com/docs/intervalian/health-connect-th.html">
+  <link rel="alternate" hreflang="my" href="https://hlabsworks.com/docs/intervalian/health-connect-my.html">
+  <link rel="alternate" hreflang="ko" href="https://hlabsworks.com/docs/intervalian/health-connect-ko.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hlabsworks.com/docs/intervalian/health-connect-zh-Hans.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hlabsworks.com/docs/intervalian/health-connect-zh-Hant.html">
+  <link rel="alternate" hreflang="x-default" href="https://hlabsworks.com/docs/intervalian/health-connect-en.html">
+  <link rel="stylesheet" href="health-guide.css">
+  <noscript><style>.switch { display: none; }</style></noscript>
+  <script src="health-guide.js" defer></script>
+</head>
+<body>
+  <div class="switch">
+    <label>Kifaa<select name="device" autocomplete="off"><option value="health-connect-sw.html" selected>Android</option><option value="apple-health-sw.html">iPhone</option></select></label>
+    <label>Lugha (Language)<select name="language" autocomplete="off"><option value="health-connect-en.html?lang=en" lang="en">English</option><option value="health-connect-id.html" lang="id">Bahasa Indonesia</option><option value="health-connect-de.html" lang="de">Deutsch</option><option value="health-connect-es.html" lang="es">Español</option><option value="health-connect-fr.html" lang="fr">Français</option><option value="health-connect-it.html" lang="it">Italiano</option><option value="health-connect-sw.html" lang="sw" selected>Kiswahili</option><option value="health-connect-pt.html" lang="pt-BR">Português (Brasil)</option><option value="health-connect-pt-PT.html" lang="pt-PT">Português (Portugal)</option><option value="health-connect-vi.html" lang="vi">Tiếng Việt</option><option value="health-connect-ru.html" lang="ru">Русский</option><option value="health-connect-ar.html" lang="ar">العربية</option><option value="health-connect-hi.html" lang="hi">हिन्दी</option><option value="health-connect-th.html" lang="th">ไทย</option><option value="health-connect-my.html" lang="my">မြန်မာဘာသာ</option><option value="health-connect-ko.html" lang="ko">한국어</option><option value="health-connect.html" lang="ja">日本語</option><option value="health-connect-zh-Hans.html" lang="zh-Hans">简体中文</option><option value="health-connect-zh-Hant.html" lang="zh-Hant">繁體中文</option></select></label>
+  </div>
+  <noscript><p class="lang-switch"><a href="apple-health-sw.html">iPhone</a> <a href="health-connect-en.html?lang=en" hreflang="en" lang="en">English</a> <a href="health-connect-id.html" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="health-connect-de.html" hreflang="de" lang="de">Deutsch</a> <a href="health-connect-es.html" hreflang="es" lang="es">Español</a> <a href="health-connect-fr.html" hreflang="fr" lang="fr">Français</a> <a href="health-connect-it.html" hreflang="it" lang="it">Italiano</a> <a href="health-connect-pt.html" hreflang="pt" lang="pt-BR">Português (Brasil)</a> <a href="health-connect-pt-PT.html" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a> <a href="health-connect-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="health-connect-ru.html" hreflang="ru" lang="ru">Русский</a> <a href="health-connect-ar.html" hreflang="ar" lang="ar">العربية</a> <a href="health-connect-hi.html" hreflang="hi" lang="hi">हिन्दी</a> <a href="health-connect-th.html" hreflang="th" lang="th">ไทย</a> <a href="health-connect-my.html" hreflang="my" lang="my">မြန်မာဘာသာ</a> <a href="health-connect-ko.html" hreflang="ko" lang="ko">한국어</a> <a href="health-connect.html" hreflang="ja" lang="ja">日本語</a> <a href="health-connect-zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="health-connect-zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p></noscript>
+
+  <h1>Ona mazoezi yako ya Intervalian kwenye Google&nbsp;Fit, Google&nbsp;Health au Samsung&nbsp;Health</h1>
+
+  <p>Washa kipengele cha “Usawazishaji wa programu ya afya” katika Intervalian, na mazoezi unayomaliza yatarekodiwa kwenye Health Connect ya Android. Kisha unaweza kuyaangalia kwenye Google Fit, Google Health au Samsung Health, pamoja na idadi ya hatua zako na uzito wako. Kuna mambo mawili tu ya kufanya.</p>
+  <ol>
+    <li><a href="#intervalian">Washa usawazishaji wa programu ya afya katika Intervalian</a></li>
+    <li>Ruhusu programu utakayotumia kuona mazoezi yako isome data ya Health Connect</li>
+  </ol>
+  <ul class="jump" role="list">
+    <li><a href="#google-fit">Google Fit</a></li>
+    <li><a href="#google-health">Google Health (zamani ikiitwa Fitbit)</a></li>
+    <li><a href="#samsung-health">Samsung Health</a></li>
+    <li><a href="#trouble">Ikiwa zoezi halionekani</a></li>
+  </ul>
+  <p class="small">Mishale iliyo kando ya picha za skrini inaonyesha mahali pa kugusa au kuangalia. Unahitaji Intervalian 1.1.0 au toleo jipya zaidi, na Android 9 au toleo jipya zaidi. Kipengele hiki kinapatikana pia kwenye toleo la bila malipo. Unatumia iPhone? Soma <a href="apple-health-sw.html">jinsi ya kuona mazoezi yako katika programu ya Apple Health</a>.</p>
+
+  <h2 id="intervalian">1. Washa usawazishaji wa programu ya afya katika Intervalian</h2>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Katika Intervalian, gusa aikoni ya gia iliyo juu kulia ili ufungue “Mipangilio”. Chini ya “Usawazishaji wa programu ya afya”, gusa <strong>“Health Connect”</strong>.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/iv-settings.webp" alt="Mipangilio ya Intervalian. “Health Connect” iko chini ya “Usawazishaji wa programu ya afya”" width="540" height="210" loading="lazy"><i class="l" style="top:71.8%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Washa <strong>“Rekodi mazoezi yaliyokamilika”</strong>. Skrini ya ruhusa iliyoonyeshwa kwenye hatua inayofuata itafunguka.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/iv-switch.webp" alt="Skrini ya Health Connect katika Intervalian, ambapo “Rekodi mazoezi yaliyokamilika” na “Jumuisha makadirio ya kalori” zimewashwa" width="540" height="364" loading="lazy"><i class="l" style="top:35.2%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Washa <strong>“Ruhusu zote”</strong>, kisha uguse “Ruhusu”.</p>
+        <p>Ikiwa hii ni mara yako ya kwanza kutumia Health Connect, skrini ya “Anza kutumia Health Connect” itafunguka kwanza. Gusa “Anza” ili uendelee.</p>
+        <p>Ili kurekodi kalori pia, rudi kwenye Intervalian na uwashe “Jumuisha makadirio ya kalori”. Skrini ya ruhusa itakapofunguka tena, toa ruhusa kwa njia ileile.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/iv-perm.webp" alt="Skrini inayouliza kama unaruhusu Intervalian ifikie data yako, yenye swichi ya “Ruhusu zote”" width="540" height="670" loading="lazy"><i class="l" style="top:93.2%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Fanya zoezi moja hadi mwisho. Ukiona <strong>“Imerekodiwa kwenye Health Connect”</strong>, umekamilisha sehemu ya 1.</p>
+        <p>Ikiwa menyu bado haina aina ya mazoezi, kwa mfano menyu uliyotengeneza mwenyewe, utaona swali “Je, ungependa kurekodi zoezi hili kwenye Health Connect?”. Chagua aina, kisha uguse “Rekodi”. Kuanzia mara ijayo, zoezi litarekodiwa kiotomatiki. Ukifunga swali bila kuchagua, zoezi hilo halitarekodiwa.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/iv-done.webp" alt="Skrini ya mwisho wa zoezi ikionyesha “Imerekodiwa kwenye Health Connect”" width="540" height="427" loading="lazy"><i class="l" style="top:88.7%" aria-hidden="true"></i></div>
+    </li>
+  </ol>
+  <p class="note">Kwenye Android 13 au matoleo ya awali, unahitaji programu ya Health Connect. Ikiwa haipo kwenye simu yako, fungua skrini ya “Health Connect” katika Intervalian, kisha uguse “Fungua Google Play” ili uisakinishe.</p>
+
+  <h2 id="apps">2. Ruhusu programu yako ya afya isome data ya Health Connect</h2>
+  <p>Fuata tu sehemu inayohusu programu unayotumia.</p>
+
+  <h3 id="google-fit">Google Fit</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Fungua Google Fit, gusa “Wasifu” katika sehemu ya chini kulia, kisha uguse aikoni ya gia iliyo juu kulia. Washa <strong>“Sawazisha programu ya Fit na Health Connect”</strong>.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/fit-set.webp" alt="Mipangilio ya Google Fit. Swichi ya “Sawazisha programu ya Fit na Health Connect” iko chini ya “Health Connect”" width="540" height="380" loading="lazy"><i class="l" style="top:46.1%" aria-hidden="true"></i></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>Kwenye skrini ya ruhusa, washa <strong>“Ruhusu zote”</strong>, kisha uguse “Ruhusu”.</p>
+        <p>Ikiwa unataka Google Fit isome mazoezi yako pekee, usiwashe “Ruhusu zote”. Badala yake, washa “Mazoezi” na “Jumla ya kalori ulizotumia” tu kwenye orodha ya ruhusa za kusoma.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Mazoezi yako yataonekana kwenye <strong>“Shajara”</strong> kwa jina la menyu uliyotumia katika Intervalian.</p>
+        <p class="small">Katika picha hii ya skrini, menyu ilihifadhiwa kwa jina la Kijapani.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/fit-result.webp" alt="Zoezi la Tabata kutoka Intervalian kwenye Google Fit, pamoja na tarehe, saa na aikoni ya Intervalian" width="540" height="270" loading="lazy"></div>
+    </li>
+  </ol>
+  <p class="small">Google inasema kuwa mwaka wa 2027 itaunganisha programu zake za afya ya mtu binafsi katika Google Health (<a href="https://developer.android.com/health-and-fitness/health-connect/ui/promote" rel="noopener">tangazo la Google, kwa Kiingereza</a>). Ikiwa unaanza sasa, ni bora utumie Google Health.</p>
+
+  <h3 id="google-health">Google Health (zamani ikiitwa Fitbit)</h3>
+  <p class="note">Google Health haipatikani kwa Kiswahili, kwa hivyo skrini zake huonekana kwa Kiingereza. Majina yaliyo hapa chini ndiyo utakayoyaona.</p>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Fungua Google Health, kisha uguse <strong>aikoni iliyo juu kushoto</strong>.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/en/gh-open.webp" alt="Aikoni ya miunganisho iliyo juu kushoto kwenye Google Health" width="400" height="150" loading="lazy"><i class="l" style="top:29.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Gusa <strong>“Partner apps”</strong>.</p>
+        <p>Gusa <strong>“Sync your favorite health apps”</strong>, kisha uguse “Set up” → “Accept”. Ukiulizwa unachotaka kusawazisha, chagua data yako ya mazoezi, kisha uguse “Continue”.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/en/gh-partner.webp" alt="Skrini ya “Connections”. “Partner apps” iko chini ya “Apps and services”" width="540" height="700" loading="lazy"><i class="l" style="top:74.6%" aria-hidden="true"></i></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p>Kwenye skrini ya ruhusa, washa <strong>“Ruhusu zote”</strong>, kisha uguse “Ruhusu”. Kwenye skrini inayofuata, washa <strong>“Kufikia data ya awali”</strong>, kisha uguse “Ruhusu”.</p>
+        <p>Ikiwa unataka Google Health isome mazoezi yako pekee, usiwashe “Ruhusu zote” kwenye skrini ya kwanza. Badala yake, washa “Mazoezi” tu kwenye orodha ya ruhusa za kusoma.</p>
+        <p>Tulipogusa “Usiruhusu” kwenye skrini ya pili, hatukuweza kukamilisha mipangilio. Si lazima uwashe “Kufikia data chinichini”; mazoezi yako yataonekana hata bila hiyo.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Gusa “Done”, na Google Health itakuwa imeunganishwa. Ili kuona mazoezi yako, nenda kwenye skrini ya “Today”, kisha uguse “Data” → “Fitness &amp; activity” → <strong>“Exercise Days”</strong>.</p>
+        <p>Utaona aina, wakati wa kuanza na muda wa kila zoezi. Tulipojaribu, jina la menyu na kalori havikuonekana.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/en/gh-result.webp" alt="Skrini ya “Exercise” kwenye Google Health, ikionyesha mazoezi mawili ya HIIT" width="540" height="860" loading="lazy"></div>
+    </li>
+  </ol>
+
+  <h3 id="samsung-health">Samsung Health</h3>
+  <ol class="steps" role="list">
+    <li>
+      <div class="text">
+        <p>Fungua Samsung Health, gusa “⋮” iliyo juu kulia, kisha uguse <strong>“Mipangilio”</strong>.</p>
+      </div>
+      <div class="shot narrow"><img src="images/health-connect/sw/sh-menu.webp" alt="Menyu ya chaguo zaidi iliyo juu kulia kwenye Samsung Health. “Mipangilio” iko chini kabisa" width="540" height="598" loading="lazy"><i class="l" style="top:89.0%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Katika sehemu ya “Faragha”, angalia kama swichi ya <strong>“Consent to the processing of health and wellness data”</strong> imewashwa. Ikiwa imezimwa, soma maelezo yake, kisha uiwashe ikiwa unakubali. Tulipojaribu huku swichi hii ikiwa imezimwa, hakuna mazoezi yaliyoingia kwenye Samsung Health.</p>
+        <p>Kisha, kwenye skrini hiyohiyo, gusa <strong>“Kiunganishi cha Afya”</strong> (Health Connect).</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/sh-settings.webp" alt="Mipangilio ya Samsung Health, ikionyesha “Kiunganishi cha Afya” na swichi ya “Consent to the processing of health and wellness data”" width="540" height="493" loading="lazy"><i class="l" style="top:17.7%" aria-hidden="true"></i><i class="l" style="top:86.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Katika Health Connect, gusa “Ruhusa za programu” → “Samsung Health”, kisha uwashe <strong>“Ruhusu zote”</strong>.</p>
+        <p>Ikiwa unataka Samsung Health isome mazoezi yako pekee, usiwashe “Ruhusu zote”. Badala yake, washa ruhusa hizi saba tu kwenye orodha ya ruhusa za kusoma. Ikiwa hata moja kati ya hizo imezimwa, mazoezi hayataingia kwenye Samsung Health.</p>
+        <p>Umbali / Mazoezi / Mapigo ya moyo / Nishati / Kasi / Jumla ya kalori ulizotumia / Kiwango cha juu zaidi cha VO2</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/sh-allow.webp" alt="Skrini ya “Ufikiaji wa programu” ya Samsung Health kwenye Health Connect, yenye swichi ya “Ruhusu zote”" width="540" height="450" loading="lazy"><i class="l" style="top:50.3%" aria-hidden="true"></i></div>
+    </li>
+    <li>
+      <div class="text">
+        <p>Maliza zoezi moja katika Intervalian, kisha ufunge kabisa Samsung Health na uifungue tena. Subiri takriban dakika moja, kisha uguse aikoni ya mtu anayekimbia, iliyo katika sehemu ya juu ya skrini ya Mwanzo ya Samsung Health. Utaona zoezi hilo chini ya <strong>“Mazoezi ya wiki hii”</strong>.</p>
+        <p>Mazoezi ya HIIT huonyeshwa kama “Mazoezi mengine”, na maelezo yake huonyesha “Data hii inatoka Intervalian.”</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/sh-result.webp" alt="Zoezi kwenye Samsung Health: “Mazoezi mengine”, 04:10, kalori 30, “Data hii inatoka Intervalian.”" width="540" height="780" loading="lazy"></div>
+    </li>
+  </ol>
+  <div class="note">
+    <ul>
+      <li>Mazoezi unayomaliza baada ya kutoa ruhusa huingia kwenye Samsung Health. Tulipojaribu, yale ya awali hayakuingia.</li>
+      <li>Si lazima uwashe “Sawazisha na Samsung Cloud”.</li>
+    </ul>
+  </div>
+
+  <h2 id="trouble">Ikiwa zoezi halionekani</h2>
+  <p>Kagua mambo haya moja baada ya jingine.</p>
+  <ol class="steps" role="list">
+    <li class="wide">
+      <div class="text">
+        <p><strong>Je, Intervalian ilirekodi zoezi hilo?</strong></p>
+        <p>Angalia skrini inayoonekana unapomaliza zoezi. Inapaswa kuonyesha “Imerekodiwa kwenye Health Connect”. Ikiwa inaonyesha “Haikurekodiwa kwenye Health Connect”, gusa “Angalia mipangilio”, kisha uruhusu Intervalian kuongeza mazoezi.</p>
+      </div>
+    </li>
+    <li>
+      <div class="text">
+        <p><strong>Je, zoezi hilo liko kwenye Health Connect?</strong></p>
+        <p>Fungua programu ya Mipangilio kwenye simu yako, tafuta “Health Connect”, kisha uifungue. Gusa “Data na ufikiaji” → “Mazoezi”. Ikiwa mazoezi yako ya Intervalian yanaonekana kwenye “Vipengee”, basi yanarekodiwa vizuri.</p>
+        <p>Ikiwa huoni “Vipengee” (kwa mfano, kwenye Android 13), gusa “Data na ufikiaji” → “Shughuli” → “Mazoezi” → “Angalia data yote”.</p>
+        <p class="small">Katika picha hii ya skrini, menyu ilihifadhiwa kwa jina la Kiingereza.</p>
+      </div>
+      <div class="shot"><img src="images/health-connect/sw/hc-entries.webp" alt="Skrini ya “Mazoezi” kwenye Health Connect. Zoezi la HIIT kutoka Intervalian linaonekana kwenye “Vipengee”" width="540" height="531" loading="lazy"></div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>Je, programu yako ya afya inaruhusiwa kusoma mazoezi?</strong></p>
+        <p>Kwenye skrini hiyohiyo ya “Mazoezi”, gusa “Idhini”, kisha uhakikishe kuwa programu yako ya afya iko kwenye orodha ya “Zinazoweza kusoma mazoezi”. (Ikiwa huoni “Idhini”, orodha hiyo iko kwenye skrini ya “Mazoezi” yenyewe.) Ikiwa programu yako haipo kwenye orodha, rudi kwenye <a href="#apps">“2. Ruhusu programu yako ya afya isome data ya Health Connect”</a>.</p>
+      </div>
+    </li>
+    <li class="wide">
+      <div class="text">
+        <p><strong>Fungua tena programu yako ya afya</strong></p>
+        <p>Programu hiyo hupakia mazoezi mapya unapoifungua. Ifunge kabisa, uifungue tena, kisha usubiri takriban dakika moja.</p>
+      </div>
+    </li>
+  </ol>
+  <dl>
+    <dt>Mazoezi yasiyorekodiwa</dt>
+    <dd>Mazoezi ya chini ya dakika 1; mazoezi ya chini ya dakika 3 ikiwa uliyamaliza mapema au uliruka baadhi ya sehemu; menyu ambazo si mazoezi (masomo, Pomodoro, kupumua); na historia ya kabla ya kuwasha usawazishaji wa programu ya afya.</dd>
+    <dt>Kalori hazionekani</dt>
+    <dd>Kalori huongezwa tu ikiwa “Jumuisha makadirio ya kalori” imewashwa na umekamilisha hadi mwisho menyu ya katalogi yenye makadirio ya kalori. Tulipojaribu, Google Health haikuzionyesha hata katika hali hiyo.</dd>
+    <dt>Kuona mazoezi katika programu nyingine</dt>
+    <dd>Programu nyingine zinaweza kuonyesha mazoezi yako ikiwa zinasoma data ya “Mazoezi” kutoka Health Connect. Kila programu husoma data tofauti, kwa hivyo angalia maelezo ya usaidizi ya programu husika.</dd>
+    <dt>Zoezi lilelile linaonekana mara mbili</dt>
+    <dd>Ikiwa saa yako au programu nyingine pia inarekodi zoezi lilelile, rekodi zote mbili zinaweza kuonekana. Zima kipengele cha kurekodi kwenye mojawapo.</dd>
+  </dl>
+
+  <h2 id="stop">Kuzima usawazishaji au kufuta rekodi</h2>
+  <ul>
+    <li><strong>Kuzima usawazishaji:</strong> Zima “Rekodi mazoezi yaliyokamilika” katika Intervalian. Baada ya hapo, hakuna kitakachorekodiwa.</li>
+    <li><strong>Kuacha kuonyesha mazoezi kwenye programu nyingine:</strong> Katika Health Connect, fungua “Ruhusa za programu”, kisha uzime ruhusa za programu hiyo.</li>
+    <li><strong>Kufuta rekodi:</strong> Zifute kwenye Health Connect. Kufuta historia yako kwenye Intervalian hakufuti rekodi zilizo kwenye Health Connect. Nakala zilizo kwenye programu nyingine, zifute kwenye programu hizo.</li>
+  </ul>
+  <p>Intervalian haisomi data nyingine yoyote ya afya iliyo kwenye Health Connect. Kwa maelezo zaidi, angalia sehemu ya 2.4 ya <a href="privacy-en.html">Sera ya Faragha (kwa Kiingereza)</a>.</p>
+
+  <h2>Kuhusu Intervalian</h2>
+  <p>Intervalian ni kipima muda cha vipindi kinachokuambia kwa sauti zoezi linalofuata na muda uliobaki. Kwenye katalogi, chagua menyu ya HIIT, Tabata, mazoezi ya nguvu au kutembea. Unaweza pia kutengeneza menyu yako mwenyewe na kupanga muda wake kwa usahihi wa sekunde.</p>
+  <p class="badges"><a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_health_connect" rel="noopener">Tazama kwenye Google Play</a></p>
+  <p>Una maswali? Tutumie barua pepe kwa <a href="mailto:info@hlabsworks.com">info@hlabsworks.com</a>.</p>
+
+  <p class="small">Picha za skrini zilipigwa kuanzia tarehe 29 Desemba 2026 hadi tarehe 2 Januari 2027. Tulitumia Galaxy Note20 Ultra (Android 13) na Android 16 iliyoendeshwa kwenye kompyuta. Majina na mahali yanapoonekana yanaweza kubadilika programu zinaposasishwa. Kurasa za usaidizi za kila kampuni: <a href="https://support.google.com/fit/answer/12830119?hl=en" rel="noopener">Google Fit (kwa Kiingereza)</a> / <a href="https://support.google.com/googlehealth/answer/14506680?hl=en" rel="noopener">Google Health (kwa Kiingereza)</a> / <a href="https://developer.samsung.com/health/health-connect-faq.html" rel="noopener">Samsung Health (kwa Kiingereza)</a>. Android ni alama ya biashara ya Google LLC. Google Fit, Google Health, Fitbit na Samsung Health ni alama za biashara za wamiliki husika. Intervalian haitolewi na kampuni hizi.</p>
+
+  <div class="footer">
+    <p><a href="index-en.html">Intervalian</a> — © 2026 H Labs Works</p>
+  </div>
+</body>
+</html>

@@ -54,5 +54,22 @@ jobs:
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: .
+      - name: Wait until the artifact is listed
+        # deploy-pages reads the list of artifacts once, right after the upload,
+        # and fails when the upload is not in it yet (2026-12-30, 2027-01-02).
+        # Three reads in a row, because a later read can still be stale.
+        # Per https://github.com/actions/deploy-pages/issues/451 (fetched 2027-01-02)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          seen=0
+          for _ in $(seq 1 60); do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" --jq .total_count) || count=0
+            if [ "$count" = 1 ]; then seen=$((seen + 1)); else seen=0; fi
+            if [ "$seen" = 3 ]; then exit 0; fi
+            sleep 2
+          done
+          echo "::error::The uploaded artifact was not listed within 2 minutes."
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
